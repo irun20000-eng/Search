@@ -2,6 +2,71 @@
   "generated": "2026-08-08",
   "guides": [
     {
+      "slug": "pickle-ai-assistant",
+      "title": "피클(Pickle) AI 비서 활용하기 — 무료와 유료의 차이, 내 작업에 붙일 자리",
+      "date": "2026-11-30",
+      "level": "입문",
+      "minutes": 50,
+      "tags": [
+        "피클",
+        "Pickle",
+        "AI비서",
+        "AI에이전트",
+        "전화대행",
+        "사용량한도",
+        "요금제",
+        "메일정리",
+        "예약실행",
+        "개인정보"
+      ],
+      "summary": "휴대폰 AI 비서 피클을 초대 링크로 설치해 공개 범위와 연결 앱을 최소로 정하고, 전화 없는 일과 전화 있는 일을 하나씩 맡겨 보는 입문 가이드. 무료와 유료의 차이는 공식 도움말로 정리했다 — 한국 계정은 2026년 11월 30일 현재(베타) 무료이고 하루 한도(새벽 4시 초기화)와 초기화 티켓이 있으며, 영문 도움말 기준으로는 주간 크레딧 요금제 네 단계다. 도움말이 밝힌 요금제 간 차이는 양뿐이다. 구독 지출 집계·아침 브리핑·소식 모으기 예약·노션 기록처럼 리서치·정리 작업에 붙일 자리와, 근거가 필요한 조사·돈이 바로 움직이는 일처럼 맡기지 않을 자리를 가른다. 6단계.",
+      "videos": [
+        {
+          "id": "Gbj_dWfvprM",
+          "title": "피클 핵심 가이드: 쿠팡, KTX, 정부24까지 맡기는 AI 에이전트",
+          "channel": "Jay Choi | 인디해커 라이프",
+          "duration": 499,
+          "published": "2026-11-05"
+        },
+        {
+          "id": "-v-rFRmlljM",
+          "title": "피클 AI 사용법 : 14가지 기능 핵심 가이드 | 삶의 질 100배 수직 상승 시켜주는 무료 AI 비서",
+          "channel": "NEWISE | 뉴와이즈",
+          "duration": 942,
+          "published": "2026-11-22"
+        },
+        {
+          "id": "MySR8GpdkmY",
+          "title": "이게 요즘 난리인 이유 (피클 3주 사용기)",
+          "channel": "피프",
+          "duration": 865,
+          "published": "2026-11-26"
+        },
+        {
+          "id": "QZYe_NdRMWs",
+          "title": "비싼 유료 AI 쓰지 마세요! 앱스토어 1위 무료 AI 비서 피클 활용법 (예약, 주문, 전화, 구독 정리)",
+          "channel": "홍아린 AI",
+          "duration": 543,
+          "published": "2026-11-19"
+        },
+        {
+          "id": "Nw3TGtj5VN0",
+          "title": "무료 AI 비서 피클, 카톡에 전화까지 맡겨 봤더니",
+          "channel": "코난쌤 conanssam",
+          "duration": 539,
+          "published": "2026-11-12"
+        },
+        {
+          "id": "scjfSlGz44s",
+          "title": "피클 AI 실전 활용법 3가지 | PC 연결·노션 기록·카드 가계부",
+          "channel": "실전압축 AI 방현",
+          "duration": 557,
+          "published": "2026-11-20"
+        }
+      ],
+      "path": "pickle-ai-assistant/guide.md"
+    },
+    {
       "slug": "ego-lite-vs-aside",
       "title": "ego lite와 Aside 비교해 고르기 — 사용법, 장단점, 상황별 추천",
       "date": "2026-11-01",
