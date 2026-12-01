@@ -521,6 +521,7 @@
 - 무환각 처리: 국내 투자광고 수익률 표시 조항은 `law.kofia.or.kr`·`law.go.kr` 이 이 세션 egress 에서 끊겨 **열지 못했고, 그래서 본문에 쓰지 않았다**(검색 요약만으로 조문을 적지 않았고, 그 사실을 §11 한계와 검증 메모에 적었다). GIPS 의 「Geometrically link…」 조항 번호도 추출 실패라 번호 없이 인용했다(확인한 것은 1.A.35 · 2.A.42 뿐). 출처와 재계산이 어긋난 한 곳(논문 −0.005016 대 재계산 −0.00501256)은 단정하지 않고 양쪽을 병기했다.
 - 막힌 길과 살아 있던 입구: `curl` 과 `WebFetch` 가 둘 다 막힌 호스트에서 **Firecrawl 은 받아졌다**(sec.gov 146쪽 PDF · gipsstandards.org · koreascience PDF · fund.nps.or.kr · index.go.kr · en.wikipedia.org). 2026-10-08 「같은 도구의 다른 입구가 살아 있다」가 또 값을 했다. 반대로 `law.kofia.or.kr` 은 Firecrawl 도 터널에서 끊겼다 — 그쪽은 진짜 막힌 것이다.
 - 머지 뒤에 드러난 것: squash 머지 본문이 기본값으로 채워지며 렌더 봇 커밋의 `[skip ci]` 를 물고 들어가 **머지 SHA 에서 `서가 게이트`(main push)와 `cardnews-sync` 가 아예 돌지 않았다.** 라이브(manifest 2종 · 컷 · 개념 한 장 · 노트 본문)는 `curl` 로 전부 200 을 받아 확인했고, 러너 확인은 **이 교훈 PR 의 main push 게이트**로 대신 받는다.
+- 함께 드러난 것 — **`workflow_dispatch` 가 이번에는 통했다.** 루틴 §5.5 는 「✗ `workflow_dispatch` 로 gates.yml 을 돌리는 길은 막혀 있다 — 403」(2026-10-01 시험)이라 적어 두었는데, 위 `[skip ci]` 누수로 `cardnews-sync` 가 안 돈 것을 메우려고 `gh api -X POST …/workflows/cardnews-sync.yml/dispatches -f ref=main` 을 던지니 **받아졌고 머지 SHA 에서 success** 로 끝났다. 2026-10-01 자신이 남긴 「환경 제약을 적은 문장은 날짜가 지나면 『먼저 시도하라』로 바꾼다」가 바로 그 문장에 적용된 셈이다. → **루틴 §5.5 의 ✗ 두 줄은 「막혀 있다」가 아니라 「막히면 이렇게 대신한다」로 고치는 편이 낫다**(계약문서라 제안으로 남긴다).
 - 다음 방지 규칙: 위 체크리스트 4건(서가 수식 렌더러 → 게이트화 · 일괄 치환 · 개념풀 「다음」 손잡이 · squash 머지의 `[skip ci]` 누수).
 
 ## 2026-11-20 · 영상 노트 3편 (brief 회차 · 2~3라운드 검수)
