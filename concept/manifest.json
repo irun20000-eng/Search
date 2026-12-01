@@ -1,6 +1,30 @@
 {
- "count": 28,
+ "count": 29,
  "notes": [
+  {
+   "slug": "geometric-mean-returns",
+   "title": "수익률의 평균(Geometric Mean of Returns) — 이해편(입문·딥)",
+   "date": "2026-12-01",
+   "depth": "deep",
+   "level": "이해편(입문·딥)",
+   "tags": [
+    "통계",
+    "기하평균",
+    "산술평균",
+    "수익률",
+    "연평균수익률",
+    "복리",
+    "CAGR",
+    "변동성",
+    "투자",
+    "숫자노트",
+    "이해편"
+   ],
+   "cardnews": "숫자 노트 10편 · +50% 뒤 -50%는 본전이 아니다",
+   "chars": 10400,
+   "pic": null,
+   "path": "concept/notes/geometric-mean-returns.md"
+  },
   {
    "slug": "pigeonhole-principle",
    "title": "비둘기집 원리(Pigeonhole principle) — 이해편(입문·딥)",
