@@ -54,6 +54,33 @@ G = {
     "src_fgn_min":  3,     # 실측 min 3
 }
 
+
+# ── 수식 렌더러가 없는 서가다 — `$…$` 를 막는다 (2026-12-01) ──────────
+# CLAUDE.md 는 「math/ 에서만 KaTeX 허용」이라 적고 평문을 쓸 서가로 reports·videos·
+# guides 셋만 나열한다. concept/ 가 그 목록에 빠져 있었고, 실제로 `concept/index.html`
+# 에는 katex 가 한 줄도 없다(`grep -c katex` = 0). 옵시디언은 `$…$` 를 렌더하므로
+# 그대로 올리면 **볼트와 웹이 달라 보이는** 바로 그 사고가 난다 — LaTeX 금지 규칙의
+# 근본 원인이다. 사람이 기억할 일이 아니게 게이트로 내린다.
+#
+# 달러 금액($1,000)을 오탐하지 않으려고 **안쪽이 수식처럼 보일 때만** 잡는다 —
+# 역슬래시 명령(\prod)이나 위첨자·아래첨자(^ _)가 있을 때다. 코드 스팬과 코드블록은
+# 벗겨 내고 본다(`x_G = (P_n / P_0)^(1/n)` 처럼 평문으로 적은 것이 정답이기 때문).
+_MATHY = re.compile(r"[\\^_]")
+
+
+def latex_spans(body: str):
+    """코드 밖의 LaTeX 인라인/디스플레이 수식을 돌려준다."""
+    stripped = re.sub(r"(?ms)^```.*?^```", "", body)      # 펜스 코드블록
+    stripped = re.sub(r"`[^`\n]*`", "", stripped)          # 인라인 코드 스팬
+    found = []
+    for m in re.finditer(r"\$\$(.+?)\$\$", stripped, re.S):
+        found.append("$$" + m.group(1)[:40] + "$$")
+    for m in re.finditer(r"\$([^$\n]{1,200})\$", stripped):
+        if _MATHY.search(m.group(1)):
+            found.append("$" + m.group(1)[:40] + "$")
+    return found
+
+
 MUST_HAVE = ["TL;DR", "핵심 포인트", "다음 읽을 것", "출처", "검증 메모"]
 
 # 부모 노트는 학습자료를 만들지 않는다 — 경험 기반 조언 · 심리 연구 재현성 문제
@@ -116,6 +143,12 @@ def check(path: Path, cardnews_series=None):
     for _ln, want, got, row in MT.defects(body, "gfm"):
         errs.append("표 행이 머리행과 칸 수가 다름 (%d칸이어야 하는데 %d칸): %s — %s"
                     % (want, got, row[:60], MT.advice("gfm")))
+
+    # 이 서가에는 수식 렌더러가 없다 — 평문 유니코드로 쓸 것 (위 latex_spans 머리말)
+    for span in latex_spans(body):
+        errs.append("LaTeX 수식 %s — concept/index.html 에 KaTeX 가 없어 날문자로 "
+                    "보인다(옵시디언은 렌더해 볼트와 웹이 갈린다). 평문이나 코드 "
+                    "스팬으로 적을 것 — 예: `x_G = (P_n / P_0)^(1/n)`" % span)
 
     dom, fgn, src_nums, fmt = sources(body)
     stat["국내"], stat["해외"] = dom, fgn
