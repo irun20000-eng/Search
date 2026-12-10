@@ -1,6 +1,25 @@
 {
- "count": 29,
+ "count": 30,
  "notes": [
+  {
+   "slug": "pareto-principle",
+   "title": "파레토 원리(Pareto Principle) — 이해편(입문·딥)",
+   "date": "2026-12-10",
+   "depth": "deep",
+   "level": "이해편(입문·딥)",
+   "tags": [
+    "중점관리",
+    "품질관리",
+    "거듭제곱법칙",
+    "귀속",
+    "일머리",
+    "이해편"
+   ],
+   "cardnews": "일머리 노트 12편 · 이름은 파레토인데 붙인 사람은 주란이다",
+   "chars": 11788,
+   "pic": "pareto-principle.png",
+   "path": "concept/notes/pareto-principle.md"
+  },
   {
    "slug": "geometric-mean-returns",
    "title": "수익률의 평균(Geometric Mean of Returns) — 이해편(입문·딥)",
