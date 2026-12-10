@@ -2,6 +2,73 @@
   "generated": "2026-08-08",
   "guides": [
     {
+      "slug": "claude-duet-work",
+      "title": "클로드 듀엣(Claude Duet) 활용하기 — 먼저 챙기는 업무 에이전트를 내 일에 붙이는 법",
+      "date": "2026-12-10",
+      "level": "입문",
+      "minutes": 60,
+      "tags": [
+        "클로드듀엣",
+        "ClaudeDuet",
+        "앤트로픽",
+        "AI에이전트",
+        "능동형에이전트",
+        "아침브리프",
+        "승인카드",
+        "루틴",
+        "사용량한도",
+        "업무적용",
+        "ClaudeCode",
+        "개인정보"
+      ],
+      "summary": "앤트로픽의 능동형 업무 에이전트 클로드 듀엣을 설치해 연결 범위를 좁히고, 아침 브리프·승인 카드·루틴·작업 탭을 직접 다뤄 보는 입문 가이드. 2026년 12월 10일 정식 출시로 한국 결제 Pro·Max·Ultra·Team 요금제에서 추가 비용 없이 쓰며, 사용량은 Claude Code와 같은 풀에서 나가고 백그라운드 일은 주간 한도에 들어간다는 점을 공식 도움말로 정리했다. 채팅·Cowork·Claude Code와의 차이, 업무 유형별로 맡길 일과 사람이 할 일, 이 서가 작업(휴대폰에서 Claude Code 세션 시작·리서치 단서 루틴·볼트 읽기 전용·한도 관리·서가별 채널)에 붙이는 자리, 맡기지 않을 일과 4주 도입 순서, 공식 요청문과 요청 틀까지 담았다. 6단계.",
+      "videos": [
+        {
+          "id": "2Ui9siC91fg",
+          "title": "클로드 듀엣 출시, 묻기 전에 챙겨 주는 AI 비서 총정리",
+          "channel": "윤자동",
+          "duration": 286,
+          "published": "2026-10-22"
+        },
+        {
+          "id": "w5hSE3Mkbtw",
+          "title": "[속보]클로드 듀엣 출시 한국어로 핵심 3분 정리｜스스로 결제까지?!",
+          "channel": "코난쌤 conanssam",
+          "duration": 200,
+          "published": "2026-10-21"
+        },
+        {
+          "id": "u_HmfNtVv_Q",
+          "title": "클로드 듀엣(Claude Duet) 총정리! 먼저 말 걸어오는 AI 비서? 실사용 리뷰",
+          "channel": "부업플랜-AI로 1인기업 준비하기",
+          "duration": 521,
+          "published": "2026-10-22"
+        },
+        {
+          "id": "zU0jqYKTgMs",
+          "title": "Claude Duet Can Control Your Entire Computer (Full Guide)",
+          "channel": "Riley Brown",
+          "duration": 752,
+          "published": "2026-11-08"
+        },
+        {
+          "id": "mOMf5Oar2Jw",
+          "title": "Claude Duet Tutorial: Channels, Groups & Tasks in 5 Minutes",
+          "channel": "Vidyuth Subbaiah",
+          "duration": 300,
+          "published": "2026-11-05"
+        },
+        {
+          "id": "rwmvqjZ7tHM",
+          "title": "How to Set Up Claude Duet: Anthropic's Proactive AI Agent",
+          "channel": "Mike Murphy | AI Handyman",
+          "duration": 651,
+          "published": "2026-11-25"
+        }
+      ],
+      "path": "claude-duet-work/guide.md"
+    },
+    {
       "slug": "pickle-ai-assistant",
       "title": "피클(Pickle) AI 비서 활용하기 — 무료와 유료의 차이, 내 작업에 붙일 자리",
       "date": "2026-11-30",
