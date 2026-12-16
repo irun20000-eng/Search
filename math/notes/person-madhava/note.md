@@ -17,7 +17,7 @@
   사망: 1425
   출생지: 케랄라의 상가마그라마 — [4] 는 「코친 부근」으로 적고 [6] 은 그 통설(이린잘라쿠다)의 근거가 빈약하다며 쿠달루르를 민다. 생몰 연도도 직접 기록이 아니라 정황으로 정해진 값이다
 
-기여개념: [concept-series]
+기여개념: [concept-series, concept-trigonometry-advanced]
 
 이미지:
   - 파일: assets/figures/madhava-correction-term.svg

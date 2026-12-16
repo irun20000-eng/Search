@@ -6,6 +6,8 @@
 별칭: [삼각법, 삼각함수의 역사, trigonometry, 사인의 어원, sine, 현의 표, 반현]
 볼트파일명: 개념_삼각법
 트랙: 이해편
+짝문서: concept-trigonometry-advanced
+후속개념: [concept-trigonometry-advanced, concept-complex-number, concept-series]
 세기: [-2, 2, 6, 10, 13, 15, 16, 17, 18]
 분야: [삼각법, 기하학, 천문학]
 교과: [대수]
@@ -44,7 +46,6 @@
     출처: 2
 
 선행개념: []
-후속개념: [concept-complex-number, concept-series]
 기여인물: [person-hipparchus, person-ptolemy, person-al-tusi, person-regiomontanus, person-euler]
 
 이미지:
@@ -227,6 +228,7 @@ MacTutor 는 탄젠트와 코탄젠트가 **현과는 다른 길**로 왔다고 
 
 ## 이어서 읽을 것
 
+- [[삼각법 (확장편)]] — 현의 표와 sin 1°를 실제로 어떻게 계산했을까
 - [[히파르코스]] — 첫 현의 표, 그리고 남지 않은 열두 권
 - [[알렉산드리아의 메넬라오스]] — 남은 가장 이른 구면삼각법
 - [[클라우디오스 프톨레마이오스]] — 『알마게스트』의 현의 표와 1° 의 현
