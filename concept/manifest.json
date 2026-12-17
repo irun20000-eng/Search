@@ -1,6 +1,30 @@
 {
- "count": 30,
+ "count": 31,
  "notes": [
+  {
+   "slug": "coastline-paradox",
+   "title": "해안선 역설(Coastline paradox) — 이해편(입문·딥)",
+   "date": "2026-12-17",
+   "depth": "deep",
+   "level": "이해편(입문·딥)",
+   "tags": [
+    "수학",
+    "프랙탈",
+    "해안선역설",
+    "프랙탈차원",
+    "맨델브로",
+    "리처드슨",
+    "측정",
+    "축척",
+    "국립해양조사원",
+    "발견노트",
+    "이해편"
+   ],
+   "cardnews": "발견 노트 11편 · 자를 짧게 쥘수록 해안선이 길어진다",
+   "chars": 13170,
+   "pic": null,
+   "path": "concept/notes/coastline-paradox.md"
+  },
   {
    "slug": "pareto-principle",
    "title": "파레토 원리(Pareto Principle) — 이해편(입문·딥)",
