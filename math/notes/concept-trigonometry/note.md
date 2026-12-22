@@ -45,7 +45,7 @@
 
 선행개념: []
 후속개념: [concept-complex-number, concept-series]
-기여인물: [person-hipparchus, person-ptolemy, person-al-tusi, person-regiomontanus, person-euler]
+기여인물: [person-hipparchus, person-ptolemy, person-aryabhata, person-al-tusi, person-regiomontanus, person-euler]
 
 이미지:
   - 파일: assets/figures/trigonometry-chord-and-half-chord.svg
