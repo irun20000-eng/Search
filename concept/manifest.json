@@ -1,6 +1,30 @@
 {
- "count": 31,
+ "count": 32,
  "notes": [
+  {
+   "slug": "series-reliability",
+   "title": "연쇄 확률(Series Reliability) — 이해편(입문·딥)",
+   "date": "2026-12-22",
+   "depth": "deep",
+   "level": "이해편(입문·딥)",
+   "tags": [
+    "확률",
+    "연쇄확률",
+    "직렬신뢰도",
+    "곱셈정리",
+    "독립시행",
+    "신뢰도",
+    "결함수분석",
+    "사건수분석",
+    "방호계층",
+    "숫자노트",
+    "이해편"
+   ],
+   "cardnews": "숫자 노트 11편 · 단계마다 괜찮은데 전체가 안 괜찮은 까닭",
+   "chars": 13240,
+   "pic": null,
+   "path": "concept/notes/series-reliability.md"
+  },
   {
    "slug": "coastline-paradox",
    "title": "해안선 역설(Coastline paradox) — 이해편(입문·딥)",
