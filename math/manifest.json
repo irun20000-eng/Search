@@ -386,7 +386,223 @@
     17,
     19
    ],
-   "자수": 7971,
+   "자수": 7982,
+   "시각화": 6
+  },
+  {
+   "유형": "개념",
+   "제목": "집합과 명제",
+   "슬러그": "concept-sets-propositions",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "집합",
+    "명제",
+    "드모르간의 법칙",
+    "벤 다이어그램",
+    "대우",
+    "귀류법",
+    "필요충분조건",
+    "충분조건과 필요조건"
+   ],
+   "볼트파일명": "개념_집합과_명제",
+   "트랙": "이해편",
+   "세기": [
+    -3,
+    18,
+    19,
+    20
+   ],
+   "분야": [
+    "논리학",
+    "집합론",
+    "수학기초론"
+   ],
+   "교과": [
+    "공통수학2"
+   ],
+   "난이도": "표준",
+   "요약": "교과서에서는 집합이 먼저이고 명제가 나중이다. 역사는 거꾸로다. 고대의 「이면」 논쟁에서 불과 드모르간의 계산, 벤의 그림, 칸토어의 정의까지, 묶는 말과 따지는 말이 한 언어가 된 길을 따라간다.",
+   "태그": [
+    "수학사",
+    "집합",
+    "명제",
+    "논리",
+    "드모르간의 법칙",
+    "벤 다이어그램",
+    "오일러 다이어그램",
+    "불",
+    "칸토어",
+    "러셀의 역설",
+    "대우",
+    "귀류법"
+   ],
+   "발전단계": [
+    {
+     "세기": -3,
+     "인물": "필론",
+     "변화": "「이면」으로 이은 명제는 앞이 참이고 뒤가 거짓일 때에만 거짓이라는 기준을 내놓았다.",
+     "출처": 2
+    },
+    {
+     "세기": 18,
+     "인물": "오일러",
+     "변화": "1768년에 나온 『독일 공주에게 보내는 편지』 둘째 권에서 개념을 원으로 그리고, 원의 포함과 분리로 명제를 나타냈다.",
+     "출처": 9
+    },
+    {
+     "세기": 19,
+     "인물": "드모르간",
+     "변화": "1847년 『형식논리학』에서 반대를 만들면 「그리고」와 「또는」이 자리를 바꾼다고 적었다.",
+     "출처": 7
+    },
+    {
+     "세기": 19,
+     "인물": "조지 불",
+     "변화": "1854년 『사고의 법칙』에서 모임을 문자로, 없음과 전체를 0과 1로 놓고 여집합을 1 − x로 적었다.",
+     "출처": 6
+    },
+    {
+     "세기": 19,
+     "인물": "벤",
+     "변화": "1880년 가능한 조합을 모두 그려 두고 명제를 하나씩 더해 가는 그림을 발표했다.",
+     "출처": 9
+    },
+    {
+     "세기": 19,
+     "인물": "칸토어",
+     "변화": "1895년 집합을 우리의 직관이나 사고의 확정되고 구별되는 대상들을 하나의 전체로 모은 것이라고 정의했다.",
+     "출처": 16
+    },
+    {
+     "세기": 20,
+     "인물": "체르멜로",
+     "변화": "1908년의 집합론에서 성질은 이미 있는 집합 안에서 부분집합을 정한다고 하여 러셀의 역설을 피했다.",
+     "출처": 13
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [
+    "concept-function"
+   ],
+   "기여인물": [
+    "person-euler",
+    "person-cantor",
+    "person-dedekind"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/euler-venn-two-ways.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "두 줄 두 칸으로 네 그림이 있다. 왼쪽 칸은 오일러의 방식, 오른쪽 칸은 벤의 방식이다. 윗줄은 모든 A는 B이다로, 오일러 쪽은 작은 원 A가 큰 원 B 안에 들어 있고, 벤 쪽은 겹친 두 원에서 A에만 속하는 초승달 모양이 칠해져 있다. 아랫줄은 어떤 A도 B가 아니다로, 오일러 쪽은 두 원이 떨어져 있고, 벤 쪽은 겹친 두 원에서 가운데 겹친 부분이 칠해져 있다. 맨 아래에 벤의 그림에서 칠한 곳은 비어 있다는 뜻이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "교육부, 수학과 교육과정(2022 개정, 별책 8) — 공통수학2 「집합과 명제」의 성취기준 10공수2-02-01~08과 용어·기호 목록, 드모르간의 법칙은 벤 다이어그램으로 확인하는 정도로 다룬다는 해설",
+     "URL": "https://ncic.re.kr/inv/org/download.do?orgType=ogi4&seq=10003559&year=2022",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "Stanford Encyclopedia of Philosophy, Ancient Logic — 명제를 단위로 한 디오도로스와 필론의 논리, 「이면」의 두 기준, 스토아의 「p이고 q 아님은 아니다」, 아리스토텔레스의 불가능으로 이끄는 증명",
+     "URL": "https://plato.stanford.edu/entries/logic-ancient/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (C) — contrapositive 항목의 보에티우스 인용과 1551년 윌슨, converse 가 1570년 빌링즐리의 『원론』 영역본에 처음 보인다는 것",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/c/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "D. Joyce, Euclid’s Elements, Book I, Proposition 6 — I.5의 역, 『원론』의 첫 귀류법, 역이 성립하지 않는 보기 III.5",
+     "URL": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI6.html",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "유클리드 『원론』 IX.20, 히스 영역본 — 소수는 정해 놓은 어떤 개수보다 많다",
+     "URL": "https://geometor.github.io/euclid/heath/volume_II/book_ix/propositions/20/index.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 6,
+     "제목": "G. Boole, An Investigation of the Laws of Thought (1854) — 논의 영역, xx = x, 0은 없음이고 1은 전체, 1 − x는 x에 들지 않는 모든 것",
+     "URL": "https://archive.org/details/in.ernet.dli.2015.46372",
+     "유형": "1차"
+    },
+    {
+     "번호": 7,
+     "제목": "A. De Morgan, Formal Logic (1847, 1926년 판) — 원판 116쪽 「반대에서는 연언과 선언이 자리를 바꾼다」와 원판 118~119쪽의 PQ와 P,Q의 반대",
+     "URL": "https://archive.org/details/formallogic18470000demo",
+     "유형": "1차"
+    },
+    {
+     "번호": 8,
+     "제목": "Wikipedia, De Morgan’s laws — 1847년 책의 명시적 진술, 아리스토텔레스와 중세의 앞선 관찰, 오컴과 뷔리당",
+     "URL": "https://en.wikipedia.org/wiki/De_Morgan%27s_laws",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "On the Origin of Venn Diagrams, Global Philosophy (2022) — 오일러의 방법과 약점, 벤의 1880년 논문, 벤이 불의 명제를 옛 방식으로 그리려다 실패했다는 회고. 본문에 오일러의 책이 1867년으로 적힌 곳이 있으나 참고문헌은 1768년이다",
+     "URL": "https://link.springer.com/article/10.1007/s10516-022-09642-2",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Stanford Encyclopedia of Philosophy, Diagrams — 벤이 빈 곳을 칠해 지우는 방법을 들여온 것(1881)과 퍼스의 확장",
+     "URL": "https://plato.stanford.edu/entries/diagrams/",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "수학동아 2016년 2월호, 아이스크림 닮은 벤 다이어그램이 있다고?! — 벤의 1880년 논문과 그보다 약 100년 앞선 오일러의 그림",
+     "URL": "http://dl.dongascience.com/dl/magazine/detail/M201602N010",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "MacTutor(J. Miller), Earliest Uses of Symbols of Set Theory and Logic — 집합과 논리 기호의 첫 사용, 베유의 회고",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathsym/set/",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "대한수학회 수학백과, 집합 — 칸토어의 정의, 빈 통도 통이라는 비유, 러셀의 패러독스, 성질은 주어진 집합의 부분집합을 정한다는 체르멜로의 해법",
+     "URL": "https://terms.naver.com/%EC%88%98%ED%95%99/%EC%A7%91%ED%95%A9-36aeHcYIDCTKpqO4VgDBea",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "Stanford Encyclopedia of Philosophy, The Early Development of Set Theory — 칸토어와 데데킨트가 만든 이론이라는 체르멜로의 말, 볼차노의 위치, 1895년 정의의 뜻",
+     "URL": "https://plato.stanford.edu/entries/settheory-early/",
+     "유형": "2차"
+    },
+    {
+     "번호": 15,
+     "제목": "Stanford Encyclopedia of Philosophy, Russell’s Paradox — 1901년 늦봄의 발견과 러셀 자신의 엇갈리는 회고",
+     "URL": "https://plato.stanford.edu/entries/russell-paradox/",
+     "유형": "2차"
+    },
+    {
+     "번호": 16,
+     "제목": "G. Cantor, Contributions to the Founding of the Theory of Transfinite Numbers, 주르댕 영역(1915) 85쪽 — 1895년 논문의 집합 정의",
+     "URL": "https://archive.org/details/contributionstof00cant_0",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/concept-sets-propositions/note.md",
+   "세기전체": [
+    -3,
+    18,
+    19,
+    20
+   ],
+   "자수": 7825,
    "시각화": 6
   },
   {
@@ -1036,6 +1252,164 @@
     -2
    ],
    "자수": 7900,
+   "시각화": 6
+  },
+  {
+   "유형": "개념",
+   "제목": "행렬",
+   "슬러그": "concept-matrix",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "행렬의 역사",
+    "행렬의 곱셈",
+    "행렬 곱셈",
+    "단위행렬",
+    "영행렬"
+   ],
+   "볼트파일명": "개념_행렬",
+   "트랙": "이해편",
+   "세기": [
+    -2,
+    17,
+    19
+   ],
+   "분야": [
+    "대수학",
+    "선형대수학"
+   ],
+   "교과": [
+    "공통수학1"
+   ],
+   "난이도": "표준",
+   "요약": "행렬의 덧셈은 같은 자리끼리 더하면 되는데 곱셈은 왜 행과 열을 엇갈려 곱할까. 산가지로 놓던 표가 이름을 얻고, 마침내 하나의 수처럼 더하고 곱하는 대상이 되기까지를 따라간다.",
+   "태그": [
+    "수학사",
+    "행렬",
+    "행렬의 곱셈",
+    "구장산술",
+    "방정술",
+    "행렬식",
+    "실베스터",
+    "케일리",
+    "연립일차방정식",
+    "일차변환"
+   ],
+   "발전단계": [
+    {
+     "세기": -2,
+     "인물": "『구장산술』의 저자들",
+     "변화": "연립일차방정식의 계수를 셈판 위에 표로 늘어놓고, 줄끼리 곱하고 빼서 풀었다.",
+     "출처": 2
+    },
+    {
+     "세기": 17,
+     "인물": "라이프니츠",
+     "변화": "1693년 로피탈에게 보낸 편지에서 계수를 두 숫자로 적었다. 앞 숫자는 몇째 식인지, 뒤 숫자는 어느 문자에 붙는지를 나타낸다.",
+     "출처": 2
+    },
+    {
+     "세기": 19,
+     "인물": "가우스",
+     "변화": "1801년 이차형식의 계수를 네모난 표로 놓고, 오늘의 행렬 곱셈에 해당하는 합성을 설명했다.",
+     "출처": 2
+    },
+    {
+     "세기": 19,
+     "인물": "실베스터",
+     "변화": "1850년 행렬식들을 뽑아낼 수 있는 직사각형 배열에 matrix 라는 이름을 붙였다.",
+     "출처": 5
+    },
+    {
+     "세기": 19,
+     "인물": "케일리",
+     "변화": "1858년 회고록에서 행렬을 하나의 양처럼 더하고 곱하는 규칙을 세우고, 곱셈의 순서를 일반적으로 바꿀 수 없다고 적었다.",
+     "출처": 7
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [],
+   "기여인물": [
+    "person-leibniz",
+    "person-gauss",
+    "person-cauchy"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/matrix-order-matters.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "위아래 두 줄에 좌표평면이 세 개씩 있고, 글자 F가 화살표를 따라 움직인다. 윗줄은 AB로, 먼저 B로 가로축에 대해 뒤집고 다음에 A로 시계 반대 방향 90° 돌린다. 처음 오른쪽 위에 있던 F가 오른쪽 아래로 갔다가 다시 오른쪽 위로 오는데, 처음 모양과 달리 누워 있다. 아랫줄은 BA로, 먼저 A로 돌리고 다음에 B로 뒤집는다. F가 왼쪽 위로 갔다가 왼쪽 아래로 간다. 두 줄은 같은 F에서 출발하지만 끝 자리가 다르다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "교육부, 수학과 교육과정(2022 개정, 별책 8) — 공통수학1 「행렬」의 성취기준 10공수1-04-01·02, 행과 열이 각각 2를 넘지 않는 범위의 곱셈, 다루는 용어",
+     "URL": "https://ncic.re.kr/inv/org/download.do?orgType=ogi4&seq=10003559&year=2022",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Matrices and determinants — 『구장산술』의 셈판, 세키(1683)와 라이프니츠(1693), 크라메르(1750), 가우스(1801), 코시(1812·1826), 아이젠슈타인(1844), 실베스터(1850), 케일리(1858), 프로베니우스(1878·1896)",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "한국민족문화대백과사전, 구장산술 — 「방정장」이 3원 이상의 연립일차방정식을 행렬로 나타내고 가우스–조르단 소거법으로 알려진 방법으로 푼다는 것, 음의 유리수와 그 연산",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0006006",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "이상구, 초기 선형대수학의 역사 (2013 학술대회 발표 자료) — 셈판의 배열과 오늘의 첨가행렬의 관계, 「방정장」의 문제는 모두 해가 하나뿐이라는 것, 행렬이 행렬식보다 훨씬 나중에 소개되었다는 것",
+     "URL": "http://matrix.skku.ac.kr/2013-Album/2013-S-KSME-KSHM-talk-SGLee-v1.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (M) — 실베스터의 1850년 원문 인용, 케일리의 1855·1858년 논문, 도지슨이 block 을 더 좋아한 까닭, 행렬역학",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/m/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Wikipedia, Matrix (mathematics) — 실베스터의 1851년 문장 「공통된 어버이의 자궁에서」 인용, 컬리스의 1913년 대괄호 표기",
+     "URL": "https://en.wikipedia.org/wiki/Matrix_(mathematics)",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "A. Cayley, A Memoir on the Theory of Matrices, Phil. Trans. 148 (1858) — 1857년 12월 10일 접수·1858년 1월 14일 낭독, 덧셈·합성의 규칙, 교환되지 않음, 영행렬과 단위행렬, 곱이 0인 경우, 3차에서 확인한 정리와 증명을 생략한다는 문장",
+     "URL": "https://archive.org/details/philtrans05474612",
+     "유형": "1차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Arthur Cayley — 1855년 프랑스어 소개 논문에 대한 펠드먼의 평가, 하이젠베르크의 양자역학과의 관계",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Cayley/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "FAU DCN-AvH, In search of the origins of matrix multiplication — 행렬식 책에 먼저 나온 곱셈 규칙(스포티스우드 1851), 케일리의 정의는 3×3으로 적혔다는 것",
+     "URL": "https://dcn.nat.fau.eu/in-search-of-the-origins-of-matrix-multiplication/",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "MacTutor, Takakazu Seki — 1683년에 행렬식을 처음 연구한 사람이며 라이프니츠보다 열 해 앞서고 더 일반적이라는 평가",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Seki/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-matrix/note.md",
+   "세기전체": [
+    -2,
+    17,
+    19
+   ],
+   "자수": 8398,
    "시각화": 6
   },
   {
@@ -5901,7 +6275,7 @@
     17,
     19
    ],
-   "자수": 10797,
+   "자수": 10801,
    "시각화": 8
   },
   {
@@ -8807,7 +9181,7 @@
     19,
     20
    ],
-   "자수": 11018,
+   "자수": 11025,
    "시각화": 4
   },
   {
@@ -11794,7 +12168,8 @@
     "concept-series",
     "concept-differential-equation",
     "concept-logarithm-advanced",
-    "concept-differentiation-advanced"
+    "concept-differentiation-advanced",
+    "concept-matrix"
    ],
    "관련일화": [
     "episode-priority-dispute"
@@ -14307,7 +14682,8 @@
     "concept-differential-equation-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "concept-sets-propositions"
    ],
    "관련인물": [
     "person-lagrange",
@@ -14591,7 +14967,8 @@
     "concept-probability-advanced",
     "concept-analytic-geometry-advanced",
     "concept-complex-number",
-    "concept-normal-distribution"
+    "concept-normal-distribution",
+    "concept-matrix"
    ],
    "관련일화": [],
    "관련인물": [
@@ -15835,7 +16212,8 @@
    },
    "기여개념": [
     "concept-analysis-rigor",
-    "concept-analysis-rigor-advanced"
+    "concept-analysis-rigor-advanced",
+    "concept-sets-propositions"
    ],
    "관련일화": [
     "episode-cantor-letter-1877"
@@ -15946,7 +16324,8 @@
    },
    "기여개념": [
     "concept-analysis-rigor",
-    "concept-analysis-rigor-advanced"
+    "concept-analysis-rigor-advanced",
+    "concept-matrix"
    ],
    "관련일화": [
     "episode-prague-1834"
@@ -16053,7 +16432,8 @@
    "기여개념": [
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced",
-    "concept-sequence-induction"
+    "concept-sequence-induction",
+    "concept-sets-propositions"
    ],
    "관련일화": [
     "episode-cantor-letter-1877",
@@ -18700,6 +19080,7 @@
    "-3": [
     "century-bc3",
     "concept-integration",
+    "concept-sets-propositions",
     "person-apollonius",
     "person-archimedes",
     "person-eratosthenes",
@@ -18707,6 +19088,7 @@
    ],
    "-2": [
     "century-bc2",
+    "concept-matrix",
     "concept-trigonometry",
     "person-apollonius",
     "person-hipparchus"
@@ -18818,6 +19200,7 @@
     "concept-integration",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-matrix",
     "concept-probability",
     "concept-probability-advanced",
     "concept-sequence-induction",
@@ -18870,6 +19253,7 @@
     "concept-probability-advanced",
     "concept-series",
     "concept-series-advanced",
+    "concept-sets-propositions",
     "concept-trigonometry",
     "episode-bernoulli-tomb",
     "episode-priority-dispute",
@@ -18906,11 +19290,13 @@
     "concept-graph-theory",
     "concept-integration",
     "concept-integration-advanced",
+    "concept-matrix",
     "concept-normal-distribution",
     "concept-probability-advanced",
     "concept-sequence-induction",
     "concept-series",
     "concept-series-advanced",
+    "concept-sets-propositions",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
     "episode-prague-1834",
@@ -18949,6 +19335,7 @@
     "concept-normal-distribution",
     "concept-probability-advanced",
     "concept-series-advanced",
+    "concept-sets-propositions",
     "episode-koenigsberg-1930",
     "episode-lebesgue-coins",
     "episode-namdaemun-1947",
@@ -19135,6 +19522,7 @@
     "concept-complex-number-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-matrix",
     "concept-sequence-induction",
     "episode-namdaemun-1947",
     "person-abel",
@@ -19260,6 +19648,7 @@
    "집합론": [
     "century-19c",
     "concept-function",
+    "concept-sets-propositions",
     "episode-cantor-letter-1877",
     "person-cantor",
     "person-godel"
@@ -19274,6 +19663,7 @@
     "concept-differentiation-advanced",
     "concept-logarithm-advanced",
     "concept-sequence-induction",
+    "concept-sets-propositions",
     "episode-dedekind-nov24",
     "episode-koenigsberg-1930",
     "episode-prague-1834",
@@ -19289,6 +19679,7 @@
    ],
    "논리학": [
     "century-20c",
+    "concept-sets-propositions",
     "episode-koenigsberg-1930",
     "person-bolzano",
     "person-godel",
@@ -19332,6 +19723,9 @@
    "계산법": [
     "concept-logarithm",
     "person-napier"
+   ],
+   "선형대수학": [
+    "concept-matrix"
    ],
    "통계학": [
     "concept-normal-distribution",
@@ -19516,6 +19910,7 @@
     "concept-complex-number-advanced",
     "concept-function",
     "concept-logarithm",
+    "concept-matrix",
     "person-abel",
     "person-al-khwarizmi",
     "person-cardano",
@@ -19549,6 +19944,7 @@
    ],
    "공통수학2": [
     "concept-analytic-geometry",
+    "concept-sets-propositions",
     "person-cantor",
     "person-descartes",
     "person-euclid",
@@ -19685,12 +20081,14 @@
     "concept-integration-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-matrix",
     "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
     "concept-sequence-induction",
     "concept-series",
     "concept-series-advanced",
+    "concept-sets-propositions",
     "concept-trigonometry",
     "concept-trigonometry-advanced"
    ],
@@ -19824,12 +20222,14 @@
     "concept-integration-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-matrix",
     "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
     "concept-sequence-induction",
     "concept-series",
     "concept-series-advanced",
+    "concept-sets-propositions",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
     "episode-bernoulli-tomb",
@@ -20343,6 +20743,7 @@
     "century-19c",
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced",
+    "concept-sets-propositions",
     "episode-cantor-letter-1877",
     "person-heine",
     "person-kronecker"
@@ -20494,6 +20895,7 @@
    "구장산술": [
     "century-3c",
     "century-bc2",
+    "concept-matrix",
     "person-liu-hui"
    ],
    "산술": [
@@ -20999,6 +21401,30 @@
     "person-apollonius",
     "person-saint-vincent"
    ],
+   "행렬": [
+    "concept-matrix"
+   ],
+   "행렬의 곱셈": [
+    "concept-matrix"
+   ],
+   "방정술": [
+    "concept-matrix"
+   ],
+   "행렬식": [
+    "concept-matrix"
+   ],
+   "실베스터": [
+    "concept-matrix"
+   ],
+   "케일리": [
+    "concept-matrix"
+   ],
+   "연립일차방정식": [
+    "concept-matrix"
+   ],
+   "일차변환": [
+    "concept-matrix"
+   ],
    "통계": [
     "concept-normal-distribution"
    ],
@@ -21105,6 +21531,36 @@
    "해석적정수론": [
     "concept-series-advanced",
     "person-dirichlet"
+   ],
+   "집합": [
+    "concept-sets-propositions"
+   ],
+   "명제": [
+    "concept-sets-propositions"
+   ],
+   "논리": [
+    "concept-sets-propositions"
+   ],
+   "드모르간의 법칙": [
+    "concept-sets-propositions"
+   ],
+   "벤 다이어그램": [
+    "concept-sets-propositions"
+   ],
+   "오일러 다이어그램": [
+    "concept-sets-propositions"
+   ],
+   "불": [
+    "concept-sets-propositions"
+   ],
+   "러셀의 역설": [
+    "concept-sets-propositions"
+   ],
+   "대우": [
+    "concept-sets-propositions"
+   ],
+   "귀류법": [
+    "concept-sets-propositions"
    ],
    "사인": [
     "concept-trigonometry"
@@ -22306,6 +22762,7 @@
    "person-cantor": [
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced",
+    "concept-sets-propositions",
     "episode-cantor-letter-1877",
     "person-dedekind",
     "person-frege",
@@ -22319,6 +22776,7 @@
     "concept-differentiation-advanced",
     "concept-fundamental-theorem",
     "concept-integration-advanced",
+    "concept-matrix",
     "concept-series-advanced",
     "episode-prague-1834",
     "person-abel",
@@ -22331,6 +22789,7 @@
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced",
     "concept-sequence-induction",
+    "concept-sets-propositions",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
     "person-cantor",
@@ -22391,6 +22850,7 @@
     "concept-analytic-geometry-advanced",
     "concept-complex-number",
     "concept-complex-number-advanced",
+    "concept-matrix",
     "concept-normal-distribution",
     "concept-probability-advanced",
     "person-abel",
@@ -22444,6 +22904,7 @@
     "concept-logarithm-advanced",
     "concept-series",
     "concept-series-advanced",
+    "concept-sets-propositions",
     "concept-trigonometry",
     "person-jakob-bernoulli",
     "person-lagrange"
@@ -22543,6 +23004,7 @@
     "concept-graph-theory",
     "concept-integration",
     "concept-logarithm-advanced",
+    "concept-matrix",
     "concept-series",
     "episode-priority-dispute",
     "person-huygens",
@@ -22658,6 +23120,15 @@
    "메르카토르": [
     "concept-logarithm-advanced"
    ],
+   "『구장산술』의 저자들": [
+    "concept-matrix"
+   ],
+   "실베스터": [
+    "concept-matrix"
+   ],
+   "케일리": [
+    "concept-matrix"
+   ],
    "고셋": [
     "concept-normal-distribution"
    ],
@@ -22701,7 +23172,8 @@
     "concept-probability-advanced"
    ],
    "드모르간": [
-    "concept-sequence-induction"
+    "concept-sequence-induction",
+    "concept-sets-propositions"
    ],
    "레비 벤 게르손": [
     "concept-sequence-induction"
@@ -22724,6 +23196,18 @@
     "person-cauchy",
     "person-gauss",
     "person-weierstrass"
+   ],
+   "벤": [
+    "concept-sets-propositions"
+   ],
+   "조지 불": [
+    "concept-sets-propositions"
+   ],
+   "체르멜로": [
+    "concept-sets-propositions"
+   ],
+   "필론": [
+    "concept-sets-propositions"
    ],
    "person-al-tusi": [
     "concept-trigonometry"
@@ -23424,6 +23908,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-zhang-heng",
      "제목": "장형",
      "유형": "인물",
@@ -23712,6 +24202,12 @@
     {
      "슬러그": "concept-logarithm-advanced",
      "제목": "로그 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
      "유형": "개념",
      "경로": "기여인물"
     },
@@ -24176,6 +24672,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-liu-hui",
      "제목": "유휘",
      "유형": "인물",
@@ -24270,6 +24772,12 @@
     {
      "슬러그": "concept-series-advanced",
      "제목": "무한급수 확장편",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
      "유형": "개념",
      "경로": "본문"
     },
@@ -25962,6 +26470,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "concept-trigonometry",
      "제목": "삼각법",
      "유형": "개념",
@@ -26516,6 +27030,12 @@
      "제목": "로그 (확장편)",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "후속개념"
     },
     {
      "슬러그": "person-dedekind",
@@ -27196,6 +27716,12 @@
     {
      "슬러그": "concept-complex-number-advanced",
      "제목": "복소수 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
      "유형": "개념",
      "경로": "기여인물"
     },
@@ -28064,6 +28590,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "episode-cantor-letter-1877",
      "제목": "보고 있지만 믿을 수가 없어요",
      "유형": "일화",
@@ -28236,6 +28768,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "episode-prague-1834",
      "제목": "1834년 프라하",
      "유형": "일화",
@@ -28296,6 +28834,12 @@
      "제목": "미적분학의 기본정리",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "기여인물"
     },
     {
      "슬러그": "concept-series-advanced",
@@ -28498,6 +29042,12 @@
      "제목": "미분법 (확장편)",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "기여인물"
     },
     {
      "슬러그": "episode-cantor-letter-1877",
@@ -28813,6 +29363,12 @@
      "슬러그": "century-20c",
      "제목": "20세기",
      "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
      "경로": "본문"
     },
     {
@@ -29582,6 +30138,38 @@
      "경로": "본문"
     }
    ],
+   "concept-matrix": [
+    {
+     "슬러그": "concept-algebra-notation-advanced",
+     "제목": "대수 기호법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analytic-geometry-advanced",
+     "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-cauchy",
+     "제목": "오귀스탱루이 코시",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-leibniz",
+     "제목": "고트프리트 라이프니츠",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
    "concept-logarithm-advanced": [
     {
      "슬러그": "concept-algebra-notation-advanced",
@@ -29650,6 +30238,12 @@
      "제목": "해석학의 엄밀화 (확장편)",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-cantor",
@@ -30428,6 +31022,32 @@
      "경로": "본문"
     }
    ],
+   "concept-sets-propositions": [
+    {
+     "슬러그": "concept-integration",
+     "제목": "적분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
    "concept-normal-distribution": [
     {
      "슬러그": "concept-integration",
@@ -30512,10 +31132,22 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-series",
      "제목": "무한급수",
      "유형": "개념",
      "경로": "선행개념"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "episode-bernoulli-tomb",
@@ -30576,6 +31208,44 @@
     {
      "슬러그": "person-pitiscus",
      "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-jacobi": [
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-abel",
+     "제목": "닐스 헨리크 아벨",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-dirichlet",
+     "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-kummer",
+     "제목": "에른스트 쿠머",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "본문"
     }
@@ -30744,38 +31414,6 @@
      "제목": "클라우디오스 프톨레마이오스",
      "유형": "인물",
      "경로": "기여개념"
-    }
-   ],
-   "person-jacobi": [
-    {
-     "슬러그": "person-abel",
-     "제목": "닐스 헨리크 아벨",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-dirichlet",
-     "제목": "페터 구스타프 르죈 디리클레",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-gauss",
-     "제목": "카를 프리드리히 가우스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-kummer",
-     "제목": "에른스트 쿠머",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-legendre",
-     "제목": "아드리앵마리 르장드르",
-     "유형": "인물",
-     "경로": "본문"
     }
    ],
    "person-kepler": [
@@ -31229,6 +31867,16 @@
   "쌍곡선 넓이": "concept-logarithm-advanced",
   "음수의 로그": "concept-logarithm-advanced",
   "자연로그의 유래": "concept-logarithm-advanced",
+  "concept-matrix": "concept-matrix",
+  "개념_행렬": "concept-matrix",
+  "단위행렬": "concept-matrix",
+  "영행렬": "concept-matrix",
+  "행렬": "concept-matrix",
+  "행렬 곱셈": "concept-matrix",
+  "행렬 이해편": "concept-matrix",
+  "행렬의 곱셈": "concept-matrix",
+  "행렬의 역사": "concept-matrix",
+  "행렬이해편": "concept-matrix",
   "concept-normal-distribution": "concept-normal-distribution",
   "개념_정규분포와_통계": "concept-normal-distribution",
   "스튜던트 t분포": "concept-normal-distribution",
@@ -31288,6 +31936,19 @@
   "발산급수": "concept-series-advanced",
   "오일러 곱셈공식": "concept-series-advanced",
   "총합법": "concept-series-advanced",
+  "concept-sets-propositions": "concept-sets-propositions",
+  "개념_집합과_명제": "concept-sets-propositions",
+  "귀류법": "concept-sets-propositions",
+  "대우": "concept-sets-propositions",
+  "드모르간의 법칙": "concept-sets-propositions",
+  "명제": "concept-sets-propositions",
+  "벤 다이어그램": "concept-sets-propositions",
+  "집합": "concept-sets-propositions",
+  "집합과 명제": "concept-sets-propositions",
+  "집합과 명제 이해편": "concept-sets-propositions",
+  "집합과 명제이해편": "concept-sets-propositions",
+  "충분조건과 필요조건": "concept-sets-propositions",
+  "필요충분조건": "concept-sets-propositions",
   "concept-trigonometry": "concept-trigonometry",
   "sine": "concept-trigonometry",
   "trigonometry": "concept-trigonometry",

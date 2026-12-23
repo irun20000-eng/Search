@@ -16,7 +16,7 @@
   사망: 1918
   출생지: 러시아 상트페테르부르크
 
-기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced]
+기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced, concept-sets-propositions]
 
 관련일화: [episode-cantor-letter-1877]
 이미지:
