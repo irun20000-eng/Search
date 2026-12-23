@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" role="img" aria-label="그림 위쪽에 「차분을 쌓으면 반현의 길이 — 처음 네 칸」이라는 표제가 있고 반지름을 3438 로 잡은 사분원을 24 등분해 한 칸이 3°45′ 라고 적혀 있다. 아래에 가로 막대 네 개가 있다. 3°45′ 막대는 225, 7°30′ 막대는 225 와 224 를 이어 449, 11°15′ 막대는 225 · 224 · 222 를 이어 671, 15° 막대는 225 · 224 · 222 · 219 를 이어 890 이다. 새로 더한 조각은 갈색, 앞에서 가져온 부분은 옅은 색이다. 맨 아래에 단서가 두 개 있다. 첫째, 막대 길이는 적힌 수에 비례하며 오늘의 사인값은 이 길이를 3438 로 나눈 것이다. 둘째, 차분과 반지름과 누적한 합은 2번 Strick 의 글을 따랐고 막대 그림은 이 노트가 만들었다">
+<style>text{font-family:EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif;fill:#2b2620;font-variant-numeric:lining-nums}</style>
+<rect width="700" height="340" fill="#fffdf8"/>
+<text x="40" y="40" font-size="18">차분을 쌓으면 반현의 길이 — 처음 네 칸</text>
+<text x="40" y="64" font-size="12">반지름 3438 인 사분원을 24 등분 · 한 칸은 3°45′</text>
+<text x="86" y="111" font-size="13" text-anchor="end">3°45′</text>
+<rect x="100.00" y="92" width="126.00" height="28" fill="#c98a5a" stroke="#8a5a34" stroke-width="1"/>
+<text x="163.00" y="111" font-size="12" text-anchor="middle">225</text>
+<text x="236.00" y="111" font-size="13">= 225</text>
+<text x="86" y="157" font-size="13" text-anchor="end">7°30′</text>
+<rect x="100.00" y="138" width="126.00" height="28" fill="#efe0cd" stroke="#8a5a34" stroke-width="1"/>
+<text x="163.00" y="157" font-size="12" text-anchor="middle">225</text>
+<rect x="226.00" y="138" width="125.44" height="28" fill="#c98a5a" stroke="#8a5a34" stroke-width="1"/>
+<text x="288.72" y="157" font-size="12" text-anchor="middle">224</text>
+<text x="361.44" y="157" font-size="13">= 449</text>
+<text x="86" y="203" font-size="13" text-anchor="end">11°15′</text>
+<rect x="100.00" y="184" width="126.00" height="28" fill="#efe0cd" stroke="#8a5a34" stroke-width="1"/>
+<text x="163.00" y="203" font-size="12" text-anchor="middle">225</text>
+<rect x="226.00" y="184" width="125.44" height="28" fill="#efe0cd" stroke="#8a5a34" stroke-width="1"/>
+<text x="288.72" y="203" font-size="12" text-anchor="middle">224</text>
+<rect x="351.44" y="184" width="124.32" height="28" fill="#c98a5a" stroke="#8a5a34" stroke-width="1"/>
+<text x="413.60" y="203" font-size="12" text-anchor="middle">222</text>
+<text x="485.76" y="203" font-size="13">= 671</text>
+<text x="86" y="249" font-size="13" text-anchor="end">15°</text>
+<rect x="100.00" y="230" width="126.00" height="28" fill="#efe0cd" stroke="#8a5a34" stroke-width="1"/>
+<text x="163.00" y="249" font-size="12" text-anchor="middle">225</text>
+<rect x="226.00" y="230" width="125.44" height="28" fill="#efe0cd" stroke="#8a5a34" stroke-width="1"/>
+<text x="288.72" y="249" font-size="12" text-anchor="middle">224</text>
+<rect x="351.44" y="230" width="124.32" height="28" fill="#efe0cd" stroke="#8a5a34" stroke-width="1"/>
+<text x="413.60" y="249" font-size="12" text-anchor="middle">222</text>
+<rect x="475.76" y="230" width="122.64" height="28" fill="#c98a5a" stroke="#8a5a34" stroke-width="1"/>
+<text x="537.08" y="249" font-size="12" text-anchor="middle">219</text>
+<text x="608.40" y="249" font-size="13">= 890</text>
+<text x="40" y="296" font-size="11">⚠ 막대 길이는 적힌 수에 비례한다. 오늘의 사인값은 이 길이를 3438 로 나눈 것이다.</text>
+<text x="40" y="316" font-size="11">⚠ 차분·반지름·누적한 합은 [2] Strick 의 글을 따랐고, 막대 그림은 이 노트가 만들었다.</text>
+</svg>
