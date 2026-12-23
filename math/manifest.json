@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-05",
+ "generated": "2026-12-23",
  "notes": [
   {
    "유형": "세기",
@@ -1052,6 +1052,7 @@
    ],
    "볼트파일명": "개념_삼각법",
    "트랙": "이해편",
+   "짝문서": "concept-trigonometry-advanced",
    "세기": [
     -2,
     2,
@@ -1137,6 +1138,7 @@
    ],
    "선행개념": [],
    "후속개념": [
+    "concept-trigonometry-advanced",
     "concept-complex-number",
     "concept-series"
    ],
@@ -1223,7 +1225,7 @@
     17,
     18
    ],
-   "자수": 8530,
+   "자수": 8576,
    "시각화": 7
   },
   {
@@ -1826,6 +1828,200 @@
    "시각화": 6
   },
   {
+   "유형": "개념",
+   "제목": "삼각법 (확장편)",
+   "슬러그": "concept-trigonometry-advanced",
+   "날짜": "2026-12-16",
+   "별칭": [
+    "삼각법 확장편",
+    "사인표 계산",
+    "현의 표 계산",
+    "sin 1도"
+   ],
+   "볼트파일명": "개념_삼각법_확장편",
+   "트랙": "확장편",
+   "짝문서": "concept-trigonometry",
+   "세기": [
+    2,
+    5,
+    14,
+    15,
+    16,
+    17
+   ],
+   "분야": [
+    "삼각법",
+    "기하학",
+    "수치계산"
+   ],
+   "교과": [
+    "대수",
+    "미적분Ⅰ"
+   ],
+   "난이도": "심화",
+   "요약": "계산기가 없던 시대에 사인 한 칸을 어떻게 채웠을까. 현의 반각과 부등식, 삼차방정식과 반복, 덧셈표, 무한급수를 따라가며 각 방법의 기준 반지름과 근삿값을 구별한다.",
+   "태그": [
+    "수학사",
+    "삼각법",
+    "사인표",
+    "현의 표",
+    "반각",
+    "알카시",
+    "뷔르기",
+    "마다바",
+    "무한급수",
+    "근사"
+   ],
+   "발전단계": [
+    {
+     "세기": 2,
+     "인물": "프톨레마이오스",
+     "변화": "정다각형에서 출발해 현의 합차와 반각을 계산하고, 작은 각에는 부등식을 이용해 현의 표를 채웠다.",
+     "출처": 2
+    },
+    {
+     "세기": 5,
+     "인물": "아리아바타",
+     "변화": "인도의 반현 표를 제시했다. 오늘날 사인값으로 읽으려면 표의 길이를 기준 반지름으로 나눈다.",
+     "출처": 5
+    },
+    {
+     "세기": 14,
+     "인물": "상가마그라마의 마다바",
+     "변화": "케랄라 학파의 후대 문헌은 사인 급수와 관련된 결과를 마다바에게 돌린다.",
+     "출처": 9
+    },
+    {
+     "세기": 15,
+     "인물": "잠시드 알카시",
+     "변화": "sin 1도 문제를 삼차방정식과 근삿값 계산으로 다루었다. 그의 방법은 뒤에 전해진 주석을 통해 연구된다.",
+     "출처": 7
+    },
+    {
+     "세기": 16,
+     "인물": "요스트 뷔르기",
+     "변화": "반복해서 더하는 사인표 계산법을 설명한 원고가 알려졌고, 그 절차가 현대에 연구되었다.",
+     "출처": 3
+    },
+    {
+     "세기": 17,
+     "인물": "아이작 뉴턴",
+     "변화": "뉴턴도 사인과 코사인의 급수 전개를 계산했다. 케랄라 학파와 유럽의 결과는 직접 전파를 가정하지 않고 구별한다.",
+     "출처": 10
+    }
+   ],
+   "선행개념": [
+    "concept-trigonometry"
+   ],
+   "후속개념": [],
+   "기여인물": [
+    "person-ptolemy",
+    "person-al-kashi",
+    "person-burgi",
+    "person-madhava",
+    "person-newton"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/trigonometry-advanced-chord-one-degree.svg",
+     "출처": "기존 CC0 도해를 이 노트에 맞게 출처 표기 수정",
+     "라이선스": "CC0",
+     "설명": "그림 위쪽에 「1° 의 현 — 위아래에서 조이기」라는 표제가 있고 그 아래에 1½° 의 호를 3등분해야 하는 ½° 의 현은 작도로 안 나와서 먼저 1° 의 현을 이웃한 두 현으로 양쪽에서 막았다고 적혀 있다. 그 아래 읽는 법 두 줄이 있다. Crd θ 는 지름을 120 으로 잡은 원에서 중심각 θ 가 마주하는 현의 길이이고 오늘 식으로 120·sin(θ/2) 이며, 1;34,15 는 60진법 수로 세미콜론 앞이 정수이고 뒤로 1/60, 1/3600 자리라서 1 + 34/60 + 15/3600, 약 1.5708 이라고 적혀 있다. 가운데에 가로축이 있고 1;2,50 둘레를 크게 늘려 왼쪽부터 1;2,49,40, 1;2,50, 1;2,50,20, 1;2,50,40 눈금이 있다. 축 위쪽에 갈색 점 두 개가 옅은 띠로 이어져 있다. 왼쪽 점은 1;2,50 눈금 위에 있고 아래 경계 1;2,50, ⅔ 곱하기 Crd 1½°, 1;34,15라고 적혀 있다. 오른쪽 점은 1;2,50,40 눈금 위에 있고 위 경계 1;2,50,40, 4/3 곱하기 Crd ¾°, 0;47,8이라고 적혀 있다. 띠 아래에 두 경계의 차는 셋째 자리로 40이고 둘째 자리까지는 같다고 적혀 있다. 축 아래 1;2,49,40 과 1;2,50 사이에 푸른 점이 있고 오늘 값 120·sin 0.5° 약 1;2,49,52라고 적혀 있다. 그 아래에 표에 적은 값이 Crd 1° 약 1;2,50, Crd ½° 약 0;31,25이고 지름을 120으로 잡는다고 적혀 있다. 맨 아래에 단서가 네 개 있다. 첫째, 가로축은 1;2,50 둘레의 셋째 60진 자리만 크게 늘렸고 눈금 한 칸이 셋째 자리로 20이다. 둘째, 오늘 값이 아래 경계보다 조금 작은 것은 두 입력 0;47,8과 1;34,15가 반올림된 값이라서이고, 반올림 전 값으로 셈하면 두 경계는 1;2,49,48과 1;2,49,53이며 오늘 값은 그 사이에 든다. 셋째, 두 경계의 꼴과 1;2,50, 0;31,25는 원 도해가 참고한 『알마게스트』 I.10 투머 번역을 따랐다. 넷째, 그는 위 경계도 약 1;2,50으로 적으며, 위 경계 1;2,50,40과 오늘 값과 반올림 전 경계는 이 노트가 셈했다"
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, The trigonometric functions — 현과 사인의 환산, 프톨레마이오스의 현표, 인도의 반현과 사인표",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "일본 국립국회도서관, Trigonometric Tables — 반지름 60인 현과 사인의 환산 및 현표의 계산",
+     "URL": "https://ndl.go.jp/math/e/s1/c8.html",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Folkerts·Launert·Thom, Jost Bürgi’s Method for Calculating Sines — 고대 현표와 뷔르기 원고의 덧셈 계산 절차 및 수학적 분석",
+     "URL": "https://arxiv.org/html/1510.03180v2",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "중앙일보, 수학이 뭐길래 삼각함수 — 천문학에서 각을 계산하는 필요와 현표의 반각·합차 설명",
+     "URL": "https://www.joongang.co.kr/article/21877798",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor, Aryabhata the Elder — 아리아바타와 아리아바티야",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, al-Kashi — 1도 사인과 삼차방정식 및 반복법, 현과 사인에 관한 저작의 전승",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "Montelle·Plofker·Van Brummelen, From Samarqand to Jaipur — 1도 사인 문제의 사료 전승과 자릿수를 차례로 구하는 알카시의 근사법",
+     "URL": "https://content.e-bookshelf.de/media/reading/L-26243888-b7e7fbc14a.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Madhava of Sangamagrama — 마다바의 사인 급수와 남아 있지 않은 수학 저작",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Ranjan Roy, Series and Products in the Development of Mathematics, 제1장 — 케랄라 학파 사인 급수와 후대 문헌의 귀속",
+     "URL": "https://assets.cambridge.org/97811087/09453/excerpt/9781108709453_excerpt.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "MacTutor, A history of the calculus — 뉴턴의 사인·코사인 급수 전개",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "대한수학회 수학백과, 사인 — 사인의 정의와 모든 실수에 대한 멱급수",
+     "URL": "https://terms.naver.com/%EC%88%98%ED%95%99/%EC%82%AC%EC%9D%B8-64onJtQafpVatyQJj2Okvz",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "네이버 지식백과 수학산책, 삼각함수 — 현과 사인의 관계 및 테일러 급수를 이용한 계산 예",
+     "URL": "https://terms.naver.com/%EC%88%98%ED%95%99/%EC%82%BC%EA%B0%81%ED%95%A8%EC%88%98-1QINS4vUOScQEdvWR6svPZ",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "MacTutor, Jost Bürgi — 출판되지 않고 사라진 것으로 보이는 사인표 Canon Sinuum",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Burgi/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-trigonometry-advanced/note.md",
+   "세기전체": [
+    2,
+    5,
+    14,
+    15,
+    16,
+    17
+   ],
+   "자수": 11229,
+   "시각화": 5
+  },
+  {
    "유형": "인물",
    "제목": "클라우디오스 프톨레마이오스",
    "슬러그": "person-ptolemy",
@@ -1869,6 +2065,9 @@
     "사망": 170,
     "출생지": "이집트(활동지 알렉산드리아) — 출생지는 확실하지 않다. 생몰은 투머(100~170 무렵)를 따랐고 85~165 무렵으로 적는 자료도 있다"
    },
+   "기여개념": [
+    "concept-trigonometry-advanced"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/ptolemy-chord-one-degree.svg",
@@ -4161,6 +4360,9 @@
     "사망": 1429,
     "출생지": "카샨"
    },
+   "기여개념": [
+    "concept-trigonometry-advanced"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/alkashi-his-results-their-names.svg",
@@ -4283,7 +4485,8 @@
     "출생지": "케랄라의 상가마그라마 — [4] 는 「코친 부근」으로 적고 [6] 은 그 통설(이린잘라쿠다)의 근거가 빈약하다며 쿠달루르를 민다. 생몰 연도도 직접 기록이 아니라 정황으로 정해진 값이다"
    },
    "기여개념": [
-    "concept-series"
+    "concept-series",
+    "concept-trigonometry-advanced"
    ],
    "관련일화": [],
    "관련인물": [],
@@ -6046,6 +6249,9 @@
     "사망": 1632,
     "출생지": "토겐부르크 리히텐슈타이크"
    },
+   "기여개념": [
+    "concept-trigonometry-advanced"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/burgi-computed-first-printed-late.svg",
@@ -11273,7 +11479,8 @@
     "concept-differentiation",
     "concept-integration",
     "concept-fundamental-theorem",
-    "concept-differential-equation"
+    "concept-differential-equation",
+    "concept-trigonometry-advanced"
    ],
    "관련일화": [
     "episode-newton-apple",
@@ -17823,6 +18030,7 @@
    "2": [
     "century-2c",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-menelaus",
     "person-nicomachus",
     "person-ptolemy",
@@ -17840,6 +18048,7 @@
     "person-theon"
    ],
    "5": [
+    "concept-trigonometry-advanced",
     "person-zu-chongzhi"
    ],
    "6": [
@@ -17862,6 +18071,7 @@
    "14": [
     "century-14c",
     "concept-series",
+    "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-madhava",
     "person-oresme"
@@ -17869,6 +18079,7 @@
    "15": [
     "century-15c",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-copernicus",
     "person-madhava",
@@ -17882,6 +18093,7 @@
     "concept-logarithm",
     "concept-probability",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-briggs",
     "person-burgi",
     "person-cardano",
@@ -17916,6 +18128,7 @@
     "concept-probability-advanced",
     "concept-series",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "episode-descartes-fly",
     "episode-huygens-anagram",
     "episode-newton-apple",
@@ -18076,6 +18289,7 @@
     "century-9c",
     "century-bc2",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-al-tusi",
     "person-briggs",
@@ -18247,6 +18461,7 @@
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "episode-bernoulli-tomb",
     "episode-descartes-fly",
     "person-apollonius",
@@ -18416,6 +18631,7 @@
     "person-legendre"
    ],
    "수치계산": [
+    "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-briggs",
     "person-burgi"
@@ -18610,6 +18826,7 @@
     "concept-analysis-rigor-advanced",
     "concept-differentiation",
     "concept-differentiation-advanced",
+    "concept-trigonometry-advanced",
     "person-bolzano",
     "person-cauchy",
     "person-dedekind",
@@ -18663,6 +18880,7 @@
     "concept-logarithm",
     "concept-logarithm-advanced",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-fibonacci",
     "person-hipparchus",
     "person-legendre",
@@ -18755,7 +18973,8 @@
     "concept-probability-advanced",
     "concept-series",
     "concept-series-advanced",
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "concept-trigonometry-advanced"
    ],
    "일화": [
     "episode-bernoulli-tomb",
@@ -18890,6 +19109,7 @@
     "concept-series",
     "concept-series-advanced",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "episode-bernoulli-tomb",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
@@ -19040,6 +19260,7 @@
    ],
    "마다바": [
     "century-14c",
+    "concept-trigonometry-advanced",
     "person-madhava"
    ],
    "케랄라학파": [
@@ -19055,6 +19276,7 @@
     "century-14c",
     "concept-series",
     "concept-series-advanced",
+    "concept-trigonometry-advanced",
     "person-gregory",
     "person-madhava"
    ],
@@ -19104,12 +19326,14 @@
    ],
    "알카시": [
     "century-15c",
+    "concept-trigonometry-advanced",
     "person-al-kashi"
    ],
    "삼각법": [
     "century-15c",
     "century-16c",
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-al-tusi",
     "person-copernicus",
     "person-hipparchus",
@@ -19997,6 +20221,7 @@
    ],
    "뷔르기": [
     "concept-logarithm",
+    "concept-trigonometry-advanced",
     "person-burgi"
    ],
    "상용로그": [
@@ -20112,6 +20337,7 @@
    ],
    "현의 표": [
     "concept-trigonometry",
+    "concept-trigonometry-advanced",
     "person-hipparchus",
     "person-ptolemy"
    ],
@@ -20130,6 +20356,17 @@
    "피티스쿠스": [
     "concept-trigonometry",
     "person-stevin"
+   ],
+   "사인표": [
+    "concept-trigonometry-advanced",
+    "person-burgi",
+    "person-madhava"
+   ],
+   "반각": [
+    "concept-trigonometry-advanced"
+   ],
+   "근사": [
+    "concept-trigonometry-advanced"
    ],
    "로그나선": [
     "episode-bernoulli-tomb"
@@ -20387,10 +20624,6 @@
    "프라하": [
     "person-burgi",
     "person-saint-vincent"
-   ],
-   "사인표": [
-    "person-burgi",
-    "person-madhava"
    ],
    "쿤스트베크": [
     "person-burgi"
@@ -21493,6 +21726,7 @@
     "concept-fundamental-theorem",
     "concept-integration",
     "concept-integration-advanced",
+    "concept-trigonometry-advanced",
     "episode-newton-apple",
     "episode-priority-dispute",
     "person-barrow",
@@ -21584,7 +21818,8 @@
     "concept-logarithm-advanced"
    ],
    "person-burgi": [
-    "concept-logarithm"
+    "concept-logarithm",
+    "concept-trigonometry-advanced"
    ],
    "person-briggs": [
     "concept-logarithm"
@@ -21620,7 +21855,8 @@
     "concept-probability-advanced"
    ],
    "person-madhava": [
-    "concept-series"
+    "concept-series",
+    "concept-trigonometry-advanced"
    ],
    "person-oresme": [
     "concept-series"
@@ -21638,16 +21874,21 @@
     "concept-trigonometry"
    ],
    "person-ptolemy": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "concept-trigonometry-advanced"
    ],
    "person-regiomontanus": [
     "concept-trigonometry"
    ],
    "아리아바타": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "concept-trigonometry-advanced"
    ],
    "피티스쿠스": [
     "concept-trigonometry"
+   ],
+   "person-al-kashi": [
+    "concept-trigonometry-advanced"
    ],
    "person-godel": [
     "episode-koenigsberg-1930",
@@ -22285,6 +22526,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "person-al-kashi",
      "제목": "잠시드 알카시",
      "유형": "인물",
@@ -22399,6 +22646,12 @@
      "제목": "삼각법",
      "유형": "개념",
      "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-euler",
@@ -22775,6 +23028,12 @@
      "제목": "삼각법",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
     },
     {
      "슬러그": "person-al-tusi",
@@ -24057,6 +24316,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "episode-newton-apple",
      "제목": "뉴턴의 사과",
      "유형": "일화",
@@ -24873,6 +25138,12 @@
      "제목": "무한급수 확장편",
      "유형": "개념",
      "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "episode-dedekind-nov24",
@@ -28453,6 +28724,12 @@
      "제목": "로그",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
     }
    ],
    "person-legendre": [
@@ -28491,6 +28768,12 @@
     {
      "슬러그": "concept-series",
      "제목": "무한급수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
      "유형": "개념",
      "경로": "기여인물"
     }
@@ -28543,6 +28826,82 @@
     {
      "슬러그": "person-legendre",
      "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "concept-trigonometry-advanced": [
+    {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "person-al-kashi",
+     "제목": "잠시드 알카시",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-burgi",
+     "제목": "요스트 뷔르기",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-madhava",
+     "제목": "상가마그라마의 마다바",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-newton",
+     "제목": "아이작 뉴턴",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-ptolemy",
+     "제목": "클라우디오스 프톨레마이오스",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
+   "concept-trigonometry": [
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "person-al-tusi",
+     "제목": "나시르 알딘 알투시",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-hipparchus",
+     "제목": "히파르코스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-menelaus",
+     "제목": "알렉산드리아의 메넬라오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-ptolemy",
+     "제목": "클라우디오스 프톨레마이오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-regiomontanus",
+     "제목": "레기오몬타누스",
      "유형": "인물",
      "경로": "본문"
     }
@@ -28601,38 +28960,6 @@
     {
      "슬러그": "person-legendre",
      "제목": "아드리앵마리 르장드르",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
-   "concept-trigonometry": [
-    {
-     "슬러그": "person-al-tusi",
-     "제목": "나시르 알딘 알투시",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-hipparchus",
-     "제목": "히파르코스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-menelaus",
-     "제목": "알렉산드리아의 메넬라오스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-ptolemy",
-     "제목": "클라우디오스 프톨레마이오스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-regiomontanus",
-     "제목": "레기오몬타누스",
      "유형": "인물",
      "경로": "본문"
     }
@@ -29138,6 +29465,15 @@
   "삼각법이해편": "concept-trigonometry",
   "삼각함수의 역사": "concept-trigonometry",
   "현의 표": "concept-trigonometry",
+  "concept-trigonometry-advanced": "concept-trigonometry-advanced",
+  "sin 1도": "concept-trigonometry-advanced",
+  "개념_삼각법_확장편": "concept-trigonometry-advanced",
+  "사인표 계산": "concept-trigonometry-advanced",
+  "삼각법 (확장편)": "concept-trigonometry-advanced",
+  "삼각법 (확장편) 확장편": "concept-trigonometry-advanced",
+  "삼각법 (확장편)확장편": "concept-trigonometry-advanced",
+  "삼각법 확장편": "concept-trigonometry-advanced",
+  "현의 표 계산": "concept-trigonometry-advanced",
   "Eadem mutata resurgo": "episode-bernoulli-tomb",
   "episode-bernoulli-tomb": "episode-bernoulli-tomb",
   "spira mirabilis": "episode-bernoulli-tomb",
