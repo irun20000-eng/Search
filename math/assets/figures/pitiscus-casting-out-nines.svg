@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" role="img" aria-label="그림 위쪽에 「뜻을 몰랐던 줄 — 구거법, 9를 버리는 검산」이라는 표제가 있고 15° 표의 첫 두 줄에서 앞 일곱 자리라고 적혀 있다. 위의 갈색 줄은 검산 줄로 0, 5, 6, 4, 1, 4, 3 이고 아래의 옅은 줄은 30° 의 현으로 0, 5, 1, 7, 6, 3, 8 이다. 넷째 칸이 굵은 테두리로 표시되고 오른쪽에 왼쪽 6 더하기 아래 7 은 13, 9 로 나눈 나머지는 4 라고 적혀 있다. 아래쪽에는 끝 숫자만 모은 칸이 셋 있다. 한 배는 6, 두 배는 6×2=12 에서 3, 세 배는 6×3=18 에서 0 이다. 맨 아래에 단서가 두 개 있다. 첫째, 끝 숫자가 맞지 않으면 곱셈이나 검산 줄 어딘가가 틀린 것이지만 맞는다고 반드시 옳은 것은 아니다. 둘째, 숫자와 규칙은 3번 로겔의 글을 따랐고 그림은 이 노트가 만들었다">
+<style>text{font-family:EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif;fill:#2b2620;font-variant-numeric:lining-nums}</style>
+<rect width="700" height="360" fill="#fffdf8"/>
+<text x="40" y="40" font-size="18">뜻을 몰랐던 줄 — 구거법, 9를 버리는 검산</text>
+<text x="40" y="64" font-size="12">15° 표의 첫 두 줄에서 앞 일곱 자리</text>
+<text x="118" y="113" font-size="13" text-anchor="end">검산 줄</text><text x="118" y="157" font-size="13" text-anchor="end">30° 의 현</text>
+<rect x="132" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="152" y="114" font-size="17" text-anchor="middle">0</text>
+<rect x="132" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="152" y="158" font-size="17" text-anchor="middle">0</text>
+<rect x="176" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="196" y="114" font-size="17" text-anchor="middle">5</text>
+<rect x="176" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="196" y="158" font-size="17" text-anchor="middle">5</text>
+<rect x="220" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="240" y="114" font-size="17" text-anchor="middle">6</text>
+<rect x="220" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="240" y="158" font-size="17" text-anchor="middle">1</text>
+<rect x="264" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="3"/><text x="284" y="114" font-size="17" text-anchor="middle">4</text>
+<rect x="264" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="284" y="158" font-size="17" text-anchor="middle">7</text>
+<rect x="308" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="328" y="114" font-size="17" text-anchor="middle">1</text>
+<rect x="308" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="328" y="158" font-size="17" text-anchor="middle">6</text>
+<rect x="352" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="372" y="114" font-size="17" text-anchor="middle">4</text>
+<rect x="352" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="372" y="158" font-size="17" text-anchor="middle">3</text>
+<rect x="396" y="90" width="40" height="36" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="416" y="114" font-size="17" text-anchor="middle">3</text>
+<rect x="396" y="134" width="40" height="36" fill="#f6ecdf" stroke="#8a5a34" stroke-width="1"/><text x="416" y="158" font-size="17" text-anchor="middle">8</text>
+<text x="462" y="104" font-size="13">굵은 칸 4 는 이렇게 나온다</text><text x="462" y="130" font-size="13">왼쪽 6 + 아래 7 = 13</text><text x="462" y="156" font-size="13">13 을 9 로 나눈 나머지 4</text>
+<text x="40" y="210" font-size="13">검산 줄의 끝 숫자만 모으면</text>
+<text x="40" y="252" font-size="13">한 배</text><rect x="78" y="229" width="36" height="34" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="96" y="252" font-size="17" text-anchor="middle">6</text><text x="124" y="252" font-size="13">처음 끝 숫자</text>
+<text x="250" y="252" font-size="13">두 배</text><rect x="288" y="229" width="36" height="34" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="306" y="252" font-size="17" text-anchor="middle">3</text><text x="334" y="252" font-size="13">6 × 2 = 12 → 3</text>
+<text x="460" y="252" font-size="13">세 배</text><rect x="498" y="229" width="36" height="34" fill="#e2b48d" stroke="#8a5a34" stroke-width="1"/><text x="516" y="252" font-size="17" text-anchor="middle">0</text><text x="544" y="252" font-size="13">6 × 3 = 18 → 0</text>
+<text x="40" y="304" font-size="11">⚠ 끝 숫자가 맞지 않으면 곱셈이나 검산 줄 어딘가가 틀린 것이지만, 맞는다고 반드시 옳은 것은 아니다.</text>
+<text x="40" y="326" font-size="11">⚠ 숫자와 규칙은 [3] 로겔의 글을 따랐고, 그림은 이 노트가 만들었다.</text>
+</svg>
