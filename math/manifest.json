@@ -4240,6 +4240,194 @@
   },
   {
    "유형": "개념",
+   "제목": "수열과 수학적 귀납법",
+   "슬러그": "concept-sequence-induction",
+   "날짜": "2026-12-23",
+   "별칭": [
+    "수열",
+    "수학적 귀납법",
+    "등차수열",
+    "등비수열",
+    "수열의 귀납적 정의",
+    "점화식"
+   ],
+   "볼트파일명": "개념_수열과_수학적_귀납법",
+   "트랙": "이해편",
+   "세기": [
+    14,
+    16,
+    17,
+    19
+   ],
+   "분야": [
+    "대수학",
+    "정수론",
+    "수학기초론"
+   ],
+   "교과": [
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "1부터 홀수를 차례로 더하면 늘 제곱수가 된다. 몇 번을 확인해야 「늘」이라고 말할 수 있을까. 빵을 나누던 수열에서 출발해, 끝없는 확인을 두 줄로 바꾼 논법이 언제 어떻게 적혔는지 따라간다.",
+   "태그": [
+    "수학사",
+    "수열",
+    "수학적 귀납법",
+    "등차수열",
+    "등비수열",
+    "린드 파피루스",
+    "마우롤리코",
+    "파스칼",
+    "드모르간",
+    "데데킨트",
+    "페아노"
+   ],
+   "발전단계": [
+    {
+     "세기": 14,
+     "인물": "레비 벤 게르손",
+     "변화": "1321년에 마친 『계산의 기술』에서 귀납법을 증명에 썼다. 이 논법을 쓴 가장 이른 책 가운데 하나로 꼽힌다.",
+     "출처": 7
+    },
+    {
+     "세기": 16,
+     "인물": "마우롤리코",
+     "변화": "처음 홀수 n개의 합이 n번째 제곱수임을, 제곱수에서 다음 제곱수로 넘어가는 명제를 써서 증명했다. 1557년에 쓰고 1575년에 펴냈다.",
+     "출처": 6
+    },
+    {
+     "세기": 17,
+     "인물": "파스칼",
+     "변화": "산술삼각형의 성질을 증명하며 「둘째 줄에서 성립한다」와 「어느 줄에서 성립하면 다음 줄에서도 성립한다」는 두 보조정리로 논법의 얼개를 드러내 적었다.",
+     "출처": 9
+    },
+    {
+     "세기": 19,
+     "인물": "드모르간",
+     "변화": "1838년 백과사전 글에서 successive induction 이라는 이름을 썼다. 이 글에 두 단계 원리의 진술은 없고, 그 이름은 하나씩 차례로 증명해 가는 방식을 가리킨다는 견해가 있다.",
+     "출처": 10
+    },
+    {
+     "세기": 19,
+     "인물": "데데킨트",
+     "변화": "1888년 자연수의 구조를 세우며 귀납법 증명과 재귀적 정의를 정당화했다. 이듬해 페아노의 공리에 귀납법이 들어갔다.",
+     "출처": 12
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [
+    "concept-series"
+   ],
+   "기여인물": [
+    "person-pascal",
+    "person-dedekind"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/induction-odd-sum.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "왼쪽에는 한 변이 5칸인 정사각형이 있다. 왼쪽 아래 구석의 한 칸에서 시작해 ㄱ자 모양 띠가 차례로 둘러싸며, 띠마다 칸 수가 1, 3, 5, 7, 9라고 적혀 있다. 아래에 1 + 3 + 5 + 7 + 9 = 25 = 5²이라고 적혀 있다. 오른쪽에는 한 변이 k인 정사각형 k²이 있고, 위와 오른쪽에 두께 1인 띠가 붙어 있다. 위쪽 띠에 k, 오른쪽 띠에 k, 모서리 한 칸에 1이라고 적혀 있다. 아래에 k² + (2k + 1) = (k + 1)²이라고 적혀 있다. 맨 아래에 왼쪽은 다섯 번 확인한 것이고 오른쪽은 한 번에 모든 k를 넘기는 것이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "대한수학회 수학백과, 수학적 귀납법 — 도미노와 사물함 비유, 경험적 귀납과의 구별, 그라스만(1861)·데데킨트(1888)·페아노(1889), 집합론을 쓰면 증명할 수 있다는 것",
+     "URL": "https://terms.naver.com/%EC%88%98%ED%95%99/%EC%88%98%ED%95%99%EC%A0%81-%EA%B7%80%EB%82%A9%EB%B2%95-4sEac9eBzOi8IZyjVXMDgf",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "The difference 5½ in a problem of rations from the Rhind mathematical papyrus, Historia Mathematica (2008) — 린드 파피루스 40번의 번역과 등차수열 해석, 차 5½로 시작하는 계산",
+     "URL": "https://www.sciencedirect.com/science/article/pii/S0315086008000311",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "R. Gardner, Egypt: A Curious Problem in the Rhind Papyrus — 79번의 두 계산(2801 × 7, 다섯 수의 덧셈)과 합 19607",
+     "URL": "https://faculty.etsu.edu/gardnerr/3040/Notes-Eves6/Eves6-2-10.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "유클리드 『원론』 IX.35, 히스 영역본과 주석 — 연속비례하는 수들의 합과 오늘의 등비수열 합 공식",
+     "URL": "https://geometor.github.io/euclid/heath/volume_II/book_ix/propositions/35/index.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "M. Deakin, Proving infinitely many things for the price of two, Parabola 49-3 (2013) — 홀수의 합, 원의 영역 반례, 마우롤리코와 바카·카조리, 그리스 논쟁(웅구루·파울러·타히르), 「모든 수는 같다」",
+     "URL": "https://www.parabola.unsw.edu.au/sites/default/files/2024-04/vol49_no3_1.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, Francisco Maurolico — 『산술 두 권』을 1557년에 쓰고 『수학 소품집』(1575)과 함께 펴냈다는 것, 명제 13과 명제 15",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Maurolico/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor, Levi ben Gerson — 1321년에 마친 『계산의 기술』이 귀납법을 쓴 가장 이른 책 가운데 하나라는 것",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Levi/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "Wikipedia, Mathematical induction — 알카라지의 논증에 대한 카츠의 평가, 게르소니데스와 파스칼, 페르마의 무한강하법, 19세기의 정식화",
+     "URL": "https://en.wikipedia.org/wiki/Mathematical_induction",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "B. Pascal, Traité du triangle arithmétique, R. Pulskamp 영역 — 1654년 인쇄·1665년 간행, 열두째 귀결과 두 보조정리",
+     "URL": "https://www.probabilityandfinance.com/pulskamp/Pascal/Sources/arith_triangle.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 10,
+     "제목": "W. Hodges, The influence of Augustus De Morgan (2015 강연 자료) — 드모르간의 1838년 글에 귀납법 원리의 진술이 없다는 것, 이름은 백과사전 편집자에게서 온 듯하다는 견해",
+     "URL": "http://wilfridhodges.co.uk/history22.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (M) — mathematical induction 과 successive induction, 독일의 완전귀납법",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/m/",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "Stanford Encyclopedia of Philosophy, Dedekind’s Contributions to the Foundations of Mathematics — 데데킨트·페아노 공리, 귀납법 증명과 재귀적 정의의 정당화",
+     "URL": "https://plato.stanford.edu/entries/dedekind-foundations/",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "Wikipedia, Arithmetic progression — 가우스 어린 시절 일화의 불확실성과 그보다 앞선 합 규칙들",
+     "URL": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "Wikipedia, Fibonacci sequence — 핑갈라 이래 인도 운율학의 수열과 1202년 『산반서』의 토끼 문제",
+     "URL": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-sequence-induction/note.md",
+   "세기전체": [
+    14,
+    16,
+    17,
+    19
+   ],
+   "자수": 7952,
+   "시각화": 6
+  },
+  {
+   "유형": "개념",
    "제목": "무한급수",
    "슬러그": "concept-series",
    "날짜": "2026-08-24",
@@ -4315,7 +4503,8 @@
     }
    ],
    "선행개념": [
-    "concept-integration"
+    "concept-integration",
+    "concept-sequence-induction"
    ],
    "후속개념": [
     "concept-complex-number",
@@ -6101,7 +6290,8 @@
    ],
    "선행개념": [],
    "후속개념": [
-    "concept-probability-advanced"
+    "concept-probability-advanced",
+    "concept-normal-distribution"
    ],
    "기여인물": [
     "person-cardano",
@@ -10536,7 +10726,8 @@
    },
    "기여개념": [
     "concept-probability-advanced",
-    "concept-complex-number-advanced"
+    "concept-complex-number-advanced",
+    "concept-normal-distribution"
    ],
    "관련일화": [
     "episode-priority-dispute"
@@ -11851,7 +12042,8 @@
     "출생지": "프랑스 클레르몽"
    },
    "기여개념": [
-    "concept-probability"
+    "concept-probability",
+    "concept-sequence-induction"
    ],
    "관련일화": [
     "episode-pascal-fermat-letters"
@@ -13235,6 +13427,203 @@
   },
   {
    "유형": "개념",
+   "제목": "정규분포와 통계",
+   "슬러그": "concept-normal-distribution",
+   "날짜": "2026-12-23",
+   "별칭": [
+    "정규분포",
+    "정규곡선",
+    "표준편차",
+    "평균인",
+    "스튜던트 t분포",
+    "표본평균"
+   ],
+   "볼트파일명": "개념_정규분포와_통계",
+   "트랙": "이해편",
+   "세기": [
+    18,
+    19,
+    20
+   ],
+   "분야": [
+    "통계학",
+    "확률론"
+   ],
+   "교과": [
+    "확률과 통계"
+   ],
+   "난이도": "표준",
+   "요약": "별을 잴 때 생기는 오차의 곡선이 어쩌다 사람의 키와 가슴둘레를 재는 곡선이 되었을까. 군복 치수표에서 맥주 공장의 작은 표본까지, 정규분포가 통계의 말이 된 길을 숫자로 따라간다.",
+   "태그": [
+    "수학사",
+    "통계",
+    "정규분포",
+    "표준편차",
+    "케틀레",
+    "골턴",
+    "피어슨",
+    "고셋",
+    "피셔",
+    "표본"
+   ],
+   "발전단계": [
+    {
+     "세기": 18,
+     "인물": "드무아브르",
+     "변화": "1733년 소책자에서 동전 던지기의 큰 이항계수를 어림하는 식을 얻었다. 다만 그는 이것을 오늘과 같은 확률분포로 보지 않았다는 지적이 있다.",
+     "출처": 14
+    },
+    {
+     "세기": 19,
+     "인물": "가우스",
+     "변화": "1809년 관측 오차가 따르는 법칙으로 이 곡선을 내놓았다.",
+     "출처": 14
+    },
+    {
+     "세기": 19,
+     "인물": "케틀레",
+     "변화": "병사 5738명의 가슴둘레를 오차의 곡선에 견주고, 사람들이 한 전형을 중심으로 흩어진다고 보았다.",
+     "출처": 4
+    },
+    {
+     "세기": 19,
+     "인물": "골턴",
+     "변화": "스위트피 실험에서 회귀를 찾고 부모와 자식의 키로 넓혔으며, 그 결과를 1889년 『자연적 유전』에 모았다.",
+     "출처": 6
+    },
+    {
+     "세기": 19,
+     "인물": "피어슨",
+     "변화": "1893년 강연에서 표준편차라는 말을 들여오고, 1894년 논문에서 σ 와 함께 썼다.",
+     "출처": 8
+    },
+    {
+     "세기": 20,
+     "인물": "고셋",
+     "변화": "1908년 「스튜던트」라는 필명으로 작은 표본의 평균을 다루는 분포를 발표했다.",
+     "출처": 10
+    },
+    {
+     "세기": 20,
+     "인물": "피셔",
+     "변화": "스튜던트의 통계량을 자유도에 바탕을 둔 t 로 다시 짜서 널리 쓰이게 했다.",
+     "출처": 8
+    }
+   ],
+   "선행개념": [
+    "concept-probability"
+   ],
+   "후속개념": [],
+   "기여인물": [
+    "person-de-moivre",
+    "person-gauss",
+    "person-laplace"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/quetelet-chest-normal.svg",
+     "출처": "직접 제작 (도수는 스티글러 2019의 표)",
+     "라이선스": "CC0",
+     "설명": "가로축은 가슴둘레 33인치부터 48인치까지, 세로는 사람 수이다. 갈색 막대는 케틀레가 1846년 책에 실은 5738명의 도수로, 40인치의 1079명이 가장 높고 양쪽으로 낮아진다. 푸른 점은 1817년 원자료에서 다시 센 5732명의 도수이다. 검은 곡선은 막대의 평균 39.83인치와 표준편차 2.05인치로 그린 정규곡선이다. 막대와 점은 대부분 가깝지만 43인치에서는 막대 370명, 점 313명이고 44인치에서는 막대 92명, 점 168명으로 어긋난다고 적혀 있다. 맨 아래에 곡선과 평균과 표준편차는 이 노트가 계산했다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "대한수학회 수학백과, 가우스 적분 — 정규분포를 드무아브르가 1733년 처음 발표했고 케틀레가 처음 사회학에 적용했다는 역사 대목",
+     "URL": "https://terms.naver.com/%EC%88%98%ED%95%99/%EA%B0%80%EC%9A%B0%EC%8A%A4-%EC%A0%81%EB%B6%84-6OyWjCxQiyksAt4vIsDMwt",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Adolphe Quetelet — 정규곡선을 오차 법칙이 아닌 데에 처음 쓴 사람이라는 평가, 1835년의 책과 평균인, 논란",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Quetelet/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "S. Stigler, Data Have a Limited Shelf Life, Harvard Data Science Review 1-2 (2019) — 1846년 표의 출처인 1817년 의학 학술지, 11개 민병대와 군복 납품업자, 다시 센 표",
+     "URL": "https://hdsr.mitpress.mit.edu/pub/iu26pfw1",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "F. Hankins, Adolphe Quetelet as Statistician (1908) — 한 사람을 되풀이해 잰 값과 여러 사람을 잰 값의 비교, 검투사 조각상, 프랑스 징집 대상자의 키",
+     "URL": "https://archive.org/details/adolphequeteleta00hank",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Was Quetelet’s Average Man Normal?, The American Statistician 74-3 (2020) 초록 — 정규성 검정 여덟 가지의 엇갈린 결과와 인치 반올림의 영향",
+     "URL": "https://www.tandfonline.com/doi/abs/10.1080/00031305.2019.1706635",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, Francis Galton — 스위트피 실험과 회귀, 1884~85년 계측실, 『자연적 유전』(1889), 우생학",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Galton/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (N) — normal 이라는 이름의 세 갈래 첫 사용과 골턴·피어슨의 역할",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/n/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (S) — standard deviation(1893 강연, 1894 논문)과 스튜던트의 z, 피셔의 t",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/s/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "MacTutor, Karl Pearson — 카이제곱 검정(1900)의 의도, 『바이오메트리카』 창간, 우생학 지지",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Pearson/",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Student, The Probable Error of a Mean, Biometrika 6 (1908), 발췌본 — 큰 표본과 작은 표본의 경계 문제, 범죄자 3000명의 카드 실험",
+     "URL": "https://jhanley.biostat.mcgill.ca/Student/ExcerptsStudent1908Bka.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 11,
+     "제목": "E. Lehmann, “Student” and Small-Sample Theory, Statistical Science 14-4 (1999) — 필명의 까닭과 작은 표본 이론의 의의, 정규성 가정",
+     "URL": "https://projecteuclid.org/journals/statistical-science/volume-14/issue-4/Student-and-small-sample-theory/10.1214/ss/1009212520.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "MacTutor, William Sealy Gosset — 기네스 입사와 1906~07년 피어슨 연구실",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Gosset/",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "MacTutor, Ronald Fisher — 로담스테드에서의 실험 계획과 분산분석, 『연구자를 위한 통계적 방법』(1925), 우생학에 대한 관심",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "Wikipedia, Normal distribution — 드무아브르가 확률밀도 개념을 갖지 않았다는 스티글러의 지적, 가우스(1809), 피어슨의 1920년 회고, 오늘의 식 꼴",
+     "URL": "https://en.wikipedia.org/wiki/Normal_distribution",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-normal-distribution/note.md",
+   "세기전체": [
+    18,
+    19,
+    20
+   ],
+   "자수": 7897,
+   "시각화": 6
+  },
+  {
+   "유형": "개념",
    "제목": "무한급수 확장편",
    "슬러그": "concept-series-advanced",
    "날짜": "2026-08-24",
@@ -14179,7 +14568,8 @@
     "concept-complex-number-advanced",
     "concept-probability-advanced",
     "concept-analytic-geometry-advanced",
-    "concept-complex-number"
+    "concept-complex-number",
+    "concept-normal-distribution"
    ],
    "관련일화": [],
    "관련인물": [
@@ -14433,7 +14823,8 @@
    "기여개념": [
     "concept-probability-advanced",
     "concept-probability",
-    "concept-differential-equation-advanced"
+    "concept-differential-equation-advanced",
+    "concept-normal-distribution"
    ],
    "관련일화": [],
    "관련인물": [
@@ -15625,7 +16016,8 @@
    },
    "기여개념": [
     "concept-analysis-rigor",
-    "concept-analysis-rigor-advanced"
+    "concept-analysis-rigor-advanced",
+    "concept-sequence-induction"
    ],
    "관련인물": [
     "person-cantor",
@@ -18314,6 +18706,7 @@
    ],
    "14": [
     "century-14c",
+    "concept-sequence-induction",
     "concept-series",
     "concept-trigonometry-advanced",
     "person-al-kashi",
@@ -18336,6 +18729,7 @@
     "concept-complex-number",
     "concept-logarithm",
     "concept-probability",
+    "concept-sequence-induction",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
     "person-briggs",
@@ -18371,6 +18765,7 @@
     "concept-logarithm-advanced",
     "concept-probability",
     "concept-probability-advanced",
+    "concept-sequence-induction",
     "concept-series",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
@@ -18415,6 +18810,7 @@
     "concept-graph-theory",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
     "concept-series",
@@ -18455,7 +18851,9 @@
     "concept-graph-theory",
     "concept-integration",
     "concept-integration-advanced",
+    "concept-normal-distribution",
     "concept-probability-advanced",
+    "concept-sequence-induction",
     "concept-series",
     "concept-series-advanced",
     "episode-cantor-letter-1877",
@@ -18493,6 +18891,7 @@
     "concept-differentiation-advanced",
     "concept-fundamental-theorem",
     "concept-integration-advanced",
+    "concept-normal-distribution",
     "concept-probability-advanced",
     "concept-series-advanced",
     "episode-koenigsberg-1930",
@@ -18681,6 +19080,7 @@
     "concept-complex-number-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-sequence-induction",
     "episode-namdaemun-1947",
     "person-abel",
     "person-al-khwarizmi",
@@ -18750,6 +19150,7 @@
     "century-18c",
     "century-20c",
     "concept-integration-advanced",
+    "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
     "episode-pascal-fermat-letters",
@@ -18785,6 +19186,7 @@
    "정수론": [
     "century-18c",
     "century-3c",
+    "concept-sequence-induction",
     "concept-series-advanced",
     "person-dedekind",
     "person-diophantus",
@@ -18816,6 +19218,7 @@
     "concept-analysis-rigor-advanced",
     "concept-differentiation-advanced",
     "concept-logarithm-advanced",
+    "concept-sequence-induction",
     "episode-dedekind-nov24",
     "episode-koenigsberg-1930",
     "episode-prague-1834",
@@ -18876,6 +19279,7 @@
     "person-napier"
    ],
    "통계학": [
+    "concept-normal-distribution",
     "concept-probability-advanced",
     "person-halley",
     "person-legendre"
@@ -19132,6 +19536,7 @@
    "대수": [
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-sequence-induction",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
     "person-aryabhata",
@@ -19142,6 +19547,7 @@
     "person-ptolemy"
    ],
    "확률과 통계": [
+    "concept-normal-distribution",
     "concept-probability",
     "person-bayes",
     "person-de-moivre",
@@ -19224,8 +19630,10 @@
     "concept-integration-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
+    "concept-sequence-induction",
     "concept-series",
     "concept-series-advanced",
     "concept-trigonometry",
@@ -19361,8 +19769,10 @@
     "concept-integration-advanced",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
+    "concept-sequence-induction",
     "concept-series",
     "concept-series-advanced",
     "concept-trigonometry",
@@ -19869,6 +20279,7 @@
    "데데킨트": [
     "century-19c",
     "concept-analysis-rigor",
+    "concept-sequence-induction",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
     "person-dirichlet"
@@ -20533,6 +20944,35 @@
     "person-apollonius",
     "person-saint-vincent"
    ],
+   "통계": [
+    "concept-normal-distribution"
+   ],
+   "정규분포": [
+    "concept-normal-distribution",
+    "concept-probability-advanced",
+    "person-de-moivre"
+   ],
+   "표준편차": [
+    "concept-normal-distribution"
+   ],
+   "케틀레": [
+    "concept-normal-distribution"
+   ],
+   "골턴": [
+    "concept-normal-distribution"
+   ],
+   "피어슨": [
+    "concept-normal-distribution"
+   ],
+   "고셋": [
+    "concept-normal-distribution"
+   ],
+   "피셔": [
+    "concept-normal-distribution"
+   ],
+   "표본": [
+    "concept-normal-distribution"
+   ],
    "기댓값": [
     "concept-probability"
    ],
@@ -20544,6 +20984,7 @@
    ],
    "파스칼": [
     "concept-probability",
+    "concept-sequence-induction",
     "episode-pascal-fermat-letters",
     "person-pascal"
    ],
@@ -20564,9 +21005,29 @@
     "person-gauss",
     "person-legendre"
    ],
-   "정규분포": [
-    "concept-probability-advanced",
-    "person-de-moivre"
+   "수열": [
+    "concept-sequence-induction"
+   ],
+   "수학적 귀납법": [
+    "concept-sequence-induction"
+   ],
+   "등차수열": [
+    "concept-sequence-induction"
+   ],
+   "등비수열": [
+    "concept-sequence-induction"
+   ],
+   "린드 파피루스": [
+    "concept-sequence-induction"
+   ],
+   "마우롤리코": [
+    "concept-sequence-induction"
+   ],
+   "드모르간": [
+    "concept-sequence-induction"
+   ],
+   "페아노": [
+    "concept-sequence-induction"
    ],
    "급수": [
     "concept-series"
@@ -21814,6 +22275,7 @@
    "person-dedekind": [
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced",
+    "concept-sequence-induction",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
     "person-cantor",
@@ -21867,6 +22329,7 @@
     "concept-analytic-geometry-advanced",
     "concept-complex-number",
     "concept-complex-number-advanced",
+    "concept-normal-distribution",
     "concept-probability-advanced",
     "person-abel",
     "person-dedekind",
@@ -21960,6 +22423,7 @@
    ],
    "person-de-moivre": [
     "concept-complex-number-advanced",
+    "concept-normal-distribution",
     "concept-probability-advanced",
     "episode-priority-dispute",
     "person-bayes",
@@ -22054,6 +22518,7 @@
    ],
    "person-laplace": [
     "concept-differential-equation-advanced",
+    "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
     "person-bayes",
@@ -22128,6 +22593,21 @@
    "메르카토르": [
     "concept-logarithm-advanced"
    ],
+   "고셋": [
+    "concept-normal-distribution"
+   ],
+   "골턴": [
+    "concept-normal-distribution"
+   ],
+   "케틀레": [
+    "concept-normal-distribution"
+   ],
+   "피셔": [
+    "concept-normal-distribution"
+   ],
+   "피어슨": [
+    "concept-normal-distribution"
+   ],
    "person-kolmogorov": [
     "concept-probability",
     "concept-probability-advanced",
@@ -22136,6 +22616,7 @@
    ],
    "person-pascal": [
     "concept-probability",
+    "concept-sequence-induction",
     "episode-pascal-fermat-letters",
     "person-fermat",
     "person-huygens"
@@ -22154,6 +22635,15 @@
    ],
    "person-halley": [
     "concept-probability-advanced"
+   ],
+   "드모르간": [
+    "concept-sequence-induction"
+   ],
+   "레비 벤 게르손": [
+    "concept-sequence-induction"
+   ],
+   "마우롤리코": [
+    "concept-sequence-induction"
    ],
    "person-madhava": [
     "concept-series",
@@ -22369,6 +22859,12 @@
     {
      "슬러그": "concept-algebra-notation",
      "제목": "대수 기호법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
      "유형": "개념",
      "경로": "본문"
     },
@@ -22955,6 +23451,12 @@
      "경로": "선행개념"
     },
     {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
      "슬러그": "concept-series-advanced",
      "제목": "무한급수 확장편",
      "유형": "개념",
@@ -23247,6 +23749,12 @@
     {
      "슬러그": "concept-analytic-geometry-advanced",
      "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
      "유형": "개념",
      "경로": "본문"
     },
@@ -24027,6 +24535,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "episode-pascal-fermat-letters",
      "제목": "파스칼–페르마 서신",
      "유형": "일화",
@@ -24277,6 +24791,12 @@
      "제목": "확률론",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "episode-pascal-fermat-letters",
@@ -25719,6 +26239,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
      "슬러그": "concept-probability-advanced",
      "제목": "확률론 확장편",
      "유형": "개념",
@@ -25789,6 +26315,12 @@
     {
      "슬러그": "concept-differential-equation-advanced",
      "제목": "미분방정식 확장편",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
      "유형": "개념",
      "경로": "본문"
     },
@@ -25931,6 +26463,12 @@
     {
      "슬러그": "concept-differential-equation-advanced",
      "제목": "미분방정식 확장편",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
      "유형": "개념",
      "경로": "기여인물"
     },
@@ -26539,6 +27077,12 @@
      "제목": "미분법 (확장편)",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "기여인물"
     },
     {
      "슬러그": "episode-cantor-letter-1877",
@@ -28289,10 +28833,22 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "concept-probability-advanced",
      "제목": "확률론 확장편",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-abel",
@@ -28399,6 +28955,12 @@
      "제목": "미분방정식 확장편",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-frege",
@@ -28701,6 +29263,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "concept-probability-advanced",
      "제목": "확률론 확장편",
      "유형": "개념",
@@ -28959,6 +29527,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-probability-advanced",
      "제목": "확률론 확장편",
      "유형": "개념",
@@ -29081,6 +29655,32 @@
      "경로": "본문"
     }
    ],
+   "concept-normal-distribution": [
+    {
+     "슬러그": "concept-probability",
+     "제목": "확률론",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "person-de-moivre",
+     "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-laplace",
+     "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
    "person-legendre": [
     {
      "슬러그": "concept-probability-advanced",
@@ -29111,6 +29711,26 @@
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "concept-sequence-induction": [
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "기여개념"
     }
    ],
    "person-madhava": [
@@ -29794,6 +30414,17 @@
   "쌍곡선 넓이": "concept-logarithm-advanced",
   "음수의 로그": "concept-logarithm-advanced",
   "자연로그의 유래": "concept-logarithm-advanced",
+  "concept-normal-distribution": "concept-normal-distribution",
+  "개념_정규분포와_통계": "concept-normal-distribution",
+  "스튜던트 t분포": "concept-normal-distribution",
+  "정규곡선": "concept-normal-distribution",
+  "정규분포": "concept-normal-distribution",
+  "정규분포와 통계": "concept-normal-distribution",
+  "정규분포와 통계 이해편": "concept-normal-distribution",
+  "정규분포와 통계이해편": "concept-normal-distribution",
+  "평균인": "concept-normal-distribution",
+  "표본평균": "concept-normal-distribution",
+  "표준편차": "concept-normal-distribution",
   "concept-probability": "concept-probability",
   "개념_확률론": "concept-probability",
   "기댓값": "concept-probability",
@@ -29813,6 +30444,17 @@
   "확률론 확장편 확장편": "concept-probability-advanced",
   "확률론 확장편확장편": "concept-probability-advanced",
   "확률의 공리": "concept-probability-advanced",
+  "concept-sequence-induction": "concept-sequence-induction",
+  "개념_수열과_수학적_귀납법": "concept-sequence-induction",
+  "등비수열": "concept-sequence-induction",
+  "등차수열": "concept-sequence-induction",
+  "수열": "concept-sequence-induction",
+  "수열과 수학적 귀납법": "concept-sequence-induction",
+  "수열과 수학적 귀납법 이해편": "concept-sequence-induction",
+  "수열과 수학적 귀납법이해편": "concept-sequence-induction",
+  "수열의 귀납적 정의": "concept-sequence-induction",
+  "수학적 귀납법": "concept-sequence-induction",
+  "점화식": "concept-sequence-induction",
   "concept-series": "concept-series",
   "개념_무한급수": "concept-series",
   "급수": "concept-series",

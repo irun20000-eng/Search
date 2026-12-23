@@ -17,7 +17,7 @@
   사망: 1662
   출생지: 프랑스 클레르몽
 
-기여개념: [concept-probability]
+기여개념: [concept-probability, concept-sequence-induction]
 관련일화: [episode-pascal-fermat-letters]
 관련인물: [person-fermat, person-huygens]
 

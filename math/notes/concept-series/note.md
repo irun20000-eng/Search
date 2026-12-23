@@ -40,7 +40,7 @@
     변화: 한 세기 가까이 버틴 바젤 문제를 풀어 제곱의 역수를 모두 더하면 π²/6 이 된다는 것을 얻었다(1735). 원과 무관해 보이는 합에서 π가 나왔다.
     출처: 6
 
-선행개념: [concept-integration]
+선행개념: [concept-integration, concept-sequence-induction]
 후속개념: [concept-complex-number, concept-analysis-rigor]
 기여인물: [person-madhava, person-oresme, person-gregory, person-leibniz, person-euler, person-jakob-bernoulli]
 

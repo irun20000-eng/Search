@@ -37,7 +37,7 @@
     출처: 9
 
 선행개념: []
-후속개념: [concept-probability-advanced]
+후속개념: [concept-probability-advanced, concept-normal-distribution]
 기여인물: [person-cardano, person-pascal, person-fermat, person-huygens, person-jakob-bernoulli, person-laplace, person-kolmogorov]
 
 이미지:
