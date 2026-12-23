@@ -17,7 +17,7 @@
   사망: 1754
   출생지: 프랑스 샹파뉴 비트리르프랑수아
 
-기여개념: [concept-probability-advanced, concept-complex-number-advanced]
+기여개념: [concept-probability-advanced, concept-complex-number-advanced, concept-normal-distribution]
 관련인물: [person-bayes, person-laplace, person-newton, person-johann-bernoulli]
 관련일화: [episode-priority-dispute]
 

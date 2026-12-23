@@ -17,7 +17,7 @@
   사망: 1855
   출생지: 브라운슈바이크볼펜뷔텔 공국 브라운슈바이크
 
-기여개념: [concept-complex-number-advanced, concept-probability-advanced, concept-analytic-geometry-advanced, concept-complex-number]
+기여개념: [concept-complex-number-advanced, concept-probability-advanced, concept-analytic-geometry-advanced, concept-complex-number, concept-normal-distribution]
 관련인물: [person-dedekind, person-dirichlet, person-laplace]
 관련일화: []
 

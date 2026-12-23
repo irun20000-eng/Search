@@ -16,7 +16,7 @@
   사망: 1916
   출생지: 독일 브라운슈바이크
 
-기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced]
+기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced, concept-sequence-induction]
 
 이미지:
   - 파일: assets/portraits/dedekind-c1870.webp
