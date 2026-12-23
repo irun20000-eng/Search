@@ -1148,6 +1148,7 @@
     "person-aryabhata",
     "person-al-tusi",
     "person-regiomontanus",
+    "person-pitiscus",
     "person-euler"
    ],
    "이미지": [
@@ -7020,6 +7021,131 @@
    ],
    "자수": 6036,
    "시각화": 4
+  },
+  {
+   "유형": "인물",
+   "제목": "바르톨로메우스 피티스쿠스",
+   "슬러그": "person-pitiscus",
+   "날짜": "2026-12-23",
+   "별칭": [
+    "피티스쿠스",
+    "바르톨로메오 피티스쿠스",
+    "바르톨로메우스 피티스쿠스",
+    "Bartholomaeus Pitiscus",
+    "Bartholomäus Pitiscus",
+    "Bartholomeo Pitiscus",
+    "Petiscus"
+   ],
+   "볼트파일명": "인물_바르톨로메우스 피티스쿠스",
+   "세기": [
+    16,
+    17
+   ],
+   "분야": [
+    "삼각법",
+    "수치계산",
+    "천문학"
+   ],
+   "교과": [
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "1595년 책 제목에 「삼각법(Trigonometria)」이라는 말을 쓴 하이델베르크의 궁정 설교자. 레티쿠스의 삼각함수표에서 틀린 86쪽을 다시 셈했고, 그가 설명 없이 남긴 검산 줄의 규칙은 로겔의 글에 따르면 2010년 그의 동료가 찾아냈다. 소수점을 처음 찍었다는 말은 자료가 갈린다.",
+   "태그": [
+    "수학사",
+    "피티스쿠스",
+    "삼각법",
+    "trigonometria",
+    "삼각함수표",
+    "사인표",
+    "레티쿠스",
+    "오토",
+    "오차",
+    "반올림",
+    "검산",
+    "소수점",
+    "16세기",
+    "17세기"
+   ],
+   "생몰": {
+    "출생": 1561,
+    "사망": 1613,
+    "출생지": "슐레지엔 그륀베르크 또는 그 근처 (오늘날 폴란드 지엘로나구라)"
+   },
+   "기여개념": [
+    "concept-trigonometry"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/pitiscus-casting-out-nines.svg",
+     "설명": "그림 위쪽에 「뜻을 몰랐던 줄 — 구거법, 9를 버리는 검산」이라는 표제가 있고 15° 표의 첫 두 줄에서 앞 일곱 자리라고 적혀 있다. 위의 갈색 줄은 검산 줄로 0, 5, 6, 4, 1, 4, 3 이고 아래의 옅은 줄은 30° 의 현으로 0, 5, 1, 7, 6, 3, 8 이다. 넷째 칸이 굵은 테두리로 표시되고 오른쪽에 왼쪽 6 더하기 아래 7 은 13, 9 로 나눈 나머지는 4 라고 적혀 있다. 아래쪽에는 끝 숫자만 모은 칸이 셋 있다. 한 배는 6, 두 배는 6×2=12 에서 3, 세 배는 6×3=18 에서 0 이다. 맨 아래에 단서가 두 개 있다. 첫째, 끝 숫자가 맞지 않으면 곱셈이나 검산 줄 어딘가가 틀린 것이지만 맞는다고 반드시 옳은 것은 아니다. 둘째, 숫자와 규칙은 3번 로겔의 글을 따랐고 그림은 이 노트가 만들었다",
+     "출처": "직접 제작",
+     "라이선스": "CC0"
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Bartholomeo Pitiscus — 생애와 1603년 교수 임명 서술, 1595년 제목의 첫 등장, 1600년판의 구성, 『오푸스 팔라티눔』 86쪽 수정과 『수학의 보고』",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Pitiscus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "H. L. L. Busard, Pitiscus, Dictionary of Scientific Biography — 판본별 해와 구성, 으뜸 사인 셋, 60도 관계식, 공리라는 이름, 레티쿠스 원고의 내용",
+     "URL": "https://mathshistory.st-andrews.ac.uk/DSB/Pitiscus.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Denis Roegel, A reconstruction of the tables of Pitiscus' Thesaurus mathematicus (1613), LOCOMAT, 2011(2021 개정) — 표의 오차와 판 로먼의 발견, 다시 계산한 범위, 검산 줄의 규칙, 소수점 주장에 대한 반박, 뒷날의 쓰임",
+     "URL": "https://locomat.loria.fr/pitiscus1613/pitiscus1613doc.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Menso Folkerts, Pitiscus, Neue Deutsche Biographie 20, 2001 — 출생지와 사망일, 브레슬라우와 하이델베르크 시절, 궁정 설교자, 책의 판본과 번역",
+     "URL": "https://www.deutsche-biographie.de/sfz96117.html#ndbcontent",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wilhelm Gaß, Pitiscus, Allgemeine Deutsche Biographie 26, 1888 — 시몬 페티스쿠스와의 구별, 7월 3일 사망, 이름의 첫 사용에 대한 추정, 1612년판의 점",
+     "URL": "https://www.deutsche-biographie.de/sfz96117.html#adbcontent",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Wikipedia, Bartholomaeus Pitiscus — 8월 24일이라는 사망일, 소수점 발명설과 그 반론",
+     "URL": "https://en.wikipedia.org/wiki/Bartholomaeus_Pitiscus",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "Wikipedia(독일어), Bartholomäus Pitiscus — 1588년 왕자의 교사, 7월 2일 사망, 소수점은 펠로스가 먼저 썼다는 서술",
+     "URL": "https://de.wikipedia.org/wiki/Bartholom%C3%A4us_Pitiscus",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "위키백과 「삼각법」 — 1595년 피티스쿠스의 책 제목과 그리스어 어원",
+     "URL": "https://ko.wikipedia.org/wiki/%EC%82%BC%EA%B0%81%EB%B2%95",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "MacTutor History Topics, The trigonometric functions — 배각 · 삼배각 공식을 피티스쿠스에게 돌리는 서술과 비에트의 공식",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-pitiscus/note.md",
+   "세기전체": [
+    16,
+    17
+   ],
+   "자수": 8839,
+   "시각화": 8
   },
   {
    "유형": "인물",
@@ -18219,6 +18345,7 @@
     "person-galileo",
     "person-kepler",
     "person-napier",
+    "person-pitiscus",
     "person-recorde",
     "person-stevin",
     "person-tartaglia",
@@ -18270,6 +18397,7 @@
     "person-napier",
     "person-newton",
     "person-pascal",
+    "person-pitiscus",
     "person-saint-vincent",
     "person-stevin",
     "person-wallis"
@@ -18416,6 +18544,7 @@
     "person-copernicus",
     "person-hipparchus",
     "person-madhava",
+    "person-pitiscus",
     "person-ptolemy",
     "person-regiomontanus",
     "person-viete"
@@ -18447,6 +18576,7 @@
     "person-kepler",
     "person-menelaus",
     "person-pappus",
+    "person-pitiscus",
     "person-ptolemy",
     "person-recorde",
     "person-regiomontanus",
@@ -18754,7 +18884,8 @@
     "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-briggs",
-    "person-burgi"
+    "person-burgi",
+    "person-pitiscus"
    ],
    "지리학": [
     "person-al-khwarizmi",
@@ -19007,6 +19138,7 @@
     "person-fibonacci",
     "person-hipparchus",
     "person-legendre",
+    "person-pitiscus",
     "person-ptolemy"
    ],
    "확률과 통계": [
@@ -19176,6 +19308,7 @@
     "person-oresme",
     "person-pappus",
     "person-pascal",
+    "person-pitiscus",
     "person-poincare",
     "person-ptolemy",
     "person-recorde",
@@ -19302,6 +19435,7 @@
     "person-oresme",
     "person-pappus",
     "person-pascal",
+    "person-pitiscus",
     "person-poincare",
     "person-ptolemy",
     "person-recorde",
@@ -19464,6 +19598,7 @@
     "person-aryabhata",
     "person-copernicus",
     "person-hipparchus",
+    "person-pitiscus",
     "person-ptolemy",
     "person-regiomontanus"
    ],
@@ -19507,6 +19642,7 @@
     "person-copernicus",
     "person-kepler",
     "person-napier",
+    "person-pitiscus",
     "person-recorde",
     "person-stevin",
     "person-tartaglia",
@@ -19571,6 +19707,7 @@
     "person-napier",
     "person-newton",
     "person-pascal",
+    "person-pitiscus",
     "person-saint-vincent",
     "person-stevin",
     "person-wallis"
@@ -20484,13 +20621,15 @@
    ],
    "피티스쿠스": [
     "concept-trigonometry",
+    "person-pitiscus",
     "person-stevin"
    ],
    "사인표": [
     "concept-trigonometry-advanced",
     "person-aryabhata",
     "person-burgi",
-    "person-madhava"
+    "person-madhava",
+    "person-pitiscus"
    ],
    "반각": [
     "concept-trigonometry-advanced"
@@ -20810,7 +20949,8 @@
     "person-copernicus"
    ],
    "레티쿠스": [
-    "person-copernicus"
+    "person-copernicus",
+    "person-pitiscus"
    ],
    "오지안더": [
     "person-copernicus"
@@ -21364,6 +21504,28 @@
    "팡세": [
     "person-pascal"
    ],
+   "trigonometria": [
+    "person-pitiscus"
+   ],
+   "삼각함수표": [
+    "person-pitiscus"
+   ],
+   "오토": [
+    "person-pitiscus"
+   ],
+   "오차": [
+    "person-pitiscus"
+   ],
+   "반올림": [
+    "person-pitiscus"
+   ],
+   "검산": [
+    "person-pitiscus"
+   ],
+   "소수점": [
+    "person-pitiscus",
+    "person-stevin"
+   ],
    "3체문제": [
     "person-poincare"
    ],
@@ -21440,9 +21602,6 @@
     "person-saint-vincent"
    ],
    "스테빈": [
-    "person-stevin"
-   ],
-   "소수점": [
     "person-stevin"
    ],
    "십분의 일": [
@@ -22019,14 +22178,14 @@
    "person-hipparchus": [
     "concept-trigonometry"
    ],
+   "person-pitiscus": [
+    "concept-trigonometry"
+   ],
    "person-ptolemy": [
     "concept-trigonometry",
     "concept-trigonometry-advanced"
    ],
    "person-regiomontanus": [
-    "concept-trigonometry"
-   ],
-   "피티스쿠스": [
     "concept-trigonometry"
    ],
    "person-al-kashi": [
@@ -22178,6 +22337,12 @@
     {
      "슬러그": "person-nicomachus",
      "제목": "게라사의 니코마코스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -22414,6 +22579,12 @@
     {
      "슬러그": "person-fibonacci",
      "제목": "피사의 레오나르도",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -23448,6 +23619,12 @@
      "제목": "존 네이피어",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "century-17c": [
@@ -23814,6 +23991,12 @@
     {
      "슬러그": "person-pascal",
      "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -27398,6 +27581,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-ptolemy",
      "제목": "클라우디오스 프톨레마이오스",
      "유형": "인물",
@@ -28884,6 +29073,12 @@
      "제목": "삼각법 (확장편)",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-legendre": [
@@ -29030,6 +29225,14 @@
      "경로": "기여인물"
     }
    ],
+   "person-pitiscus": [
+    {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "기여인물"
+    }
+   ],
    "concept-trigonometry": [
     {
      "슬러그": "concept-trigonometry-advanced",
@@ -29060,6 +29263,12 @@
      "제목": "알렉산드리아의 메넬라오스",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "기여개념"
     },
     {
      "슬러그": "person-ptolemy",
@@ -30232,6 +30441,15 @@
   "블레즈파스칼": "person-pascal",
   "인물_블레즈 파스칼": "person-pascal",
   "파스칼": "person-pascal",
+  "Bartholomaeus Pitiscus": "person-pitiscus",
+  "Bartholomeo Pitiscus": "person-pitiscus",
+  "Bartholomäus Pitiscus": "person-pitiscus",
+  "Petiscus": "person-pitiscus",
+  "person-pitiscus": "person-pitiscus",
+  "바르톨로메오 피티스쿠스": "person-pitiscus",
+  "바르톨로메우스 피티스쿠스": "person-pitiscus",
+  "인물_바르톨로메우스 피티스쿠스": "person-pitiscus",
+  "피티스쿠스": "person-pitiscus",
   "Henri Poincaré": "person-poincare",
   "Poincare": "person-poincare",
   "person-poincare": "person-poincare",

@@ -46,7 +46,7 @@
     출처: 2
 
 선행개념: []
-기여인물: [person-hipparchus, person-ptolemy, person-aryabhata, person-al-tusi, person-regiomontanus, person-euler]
+기여인물: [person-hipparchus, person-ptolemy, person-aryabhata, person-al-tusi, person-regiomontanus, person-pitiscus, person-euler]
 
 이미지:
   - 파일: assets/figures/trigonometry-chord-and-half-chord.svg
