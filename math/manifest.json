@@ -1145,6 +1145,7 @@
    "기여인물": [
     "person-hipparchus",
     "person-ptolemy",
+    "person-aryabhata",
     "person-al-tusi",
     "person-regiomontanus",
     "person-euler"
@@ -3100,6 +3101,121 @@
    ],
    "자수": 6283,
    "시각화": 8
+  },
+  {
+   "유형": "인물",
+   "제목": "아리아바타",
+   "슬러그": "person-aryabhata",
+   "날짜": "2026-12-16",
+   "별칭": [
+    "아리아바타",
+    "아리아바타 1세",
+    "아리아바타 I",
+    "Aryabhata",
+    "Aryabhata I",
+    "Aryabhata the Elder"
+   ],
+   "볼트파일명": "인물_아리아바타",
+   "세기": [
+    5,
+    6
+   ],
+   "분야": [
+    "삼각법",
+    "천문학",
+    "원주율"
+   ],
+   "교과": [
+    "대수",
+    "미적분Ⅰ"
+   ],
+   "난이도": "표준",
+   "요약": "499년 무렵 산스크리트어 운문으로 수학과 천문학을 담은 『아리아바티야』를 쓴 인도 학자. 반현과 사인표, 원주율의 근삿값, 지구 자전을 이용한 하늘의 겉보기 운동을 살핀다. 출생지는 확정하지 않는다.",
+   "태그": [
+    "수학사",
+    "아리아바타",
+    "아리아바티야",
+    "인도 수학",
+    "삼각법",
+    "반현",
+    "사인표",
+    "원주율",
+    "천문학",
+    "지구 자전"
+   ],
+   "생몰": {
+    "출생": 476,
+    "사망": 550,
+    "출생지": "미상 — 쿠수마푸라 등 여러 설이 있으며 확정되지 않았다"
+   },
+   "기여개념": [
+    "concept-trigonometry"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/aryabhata-sine-differences.svg",
+     "설명": "그림 위쪽에 「차분을 쌓으면 반현의 길이 — 처음 네 칸」이라는 표제가 있고 반지름을 3438 로 잡은 사분원을 24 등분해 한 칸이 3°45′ 라고 적혀 있다. 아래에 가로 막대 네 개가 있다. 3°45′ 막대는 225, 7°30′ 막대는 225 와 224 를 이어 449, 11°15′ 막대는 225 · 224 · 222 를 이어 671, 15° 막대는 225 · 224 · 222 · 219 를 이어 890 이다. 새로 더한 조각은 갈색, 앞에서 가져온 부분은 옅은 색이다. 맨 아래에 단서가 두 개 있다. 첫째, 막대 길이는 적힌 수에 비례하며 오늘의 사인값은 이 길이를 3438 로 나눈 것이다. 둘째, 차분과 반지름과 누적한 합은 2번 Strick 의 글을 따랐고 막대 그림은 이 노트가 만들었다",
+     "출처": "직접 제작",
+     "라이선스": "CC0"
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Aryabhata the Elder — 476년 출생 추정의 근거와 출생지 논의, 499년의 『아리아바티야』, 남은 저작과 수학·천문학",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "Heinz Klaus Strick, Aryabhata the Elder — 저작 전승, 반지름 3438과 사인 차분, 3.1416, 지구 자전과 천문학",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Strick/aryabhata.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Ian G. Pearce, The Classical period II — 『아리아바티야』의 주제와 사인표, 원주율, 부정방정식의 풀이 예",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-10/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "네이버 지식백과 「파이」, 『세상의 모든 지식』 — 아리아바타의 62832/20000과 프톨레마이오스·조충지의 원주율 근삿값, 계산 연대는 본문에서 다른 자료와 대조",
+     "URL": "https://terms.naver.com/%EA%B5%90%EC%96%91%EC%9D%B8%EB%AC%B8/%ED%8C%8C%EC%9D%B4-5fPKQn1ITAcmwHYGVt7m56",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "「수학사 28-중국과 인도(2)」 — 보이어와 메르츠바흐의 번역서를 참고한 한국어 요약, 인도 천문 전통과 반현, 499년의 저작 및 원주율 규칙",
+     "URL": "https://mathphysics.tistory.com/1511",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Vijay A. Singh와 Aneesh Kumar, Aryabhata and the Construction of the First Trigonometric Table, At Right Angles, 2024 — 121절로 센 구성과 24등분, 사인 차분에 관한 현대적 재구성",
+     "URL": "https://publications.azimpremjiuniversity.edu.in/5677/1/Aryabhata%20and%20the%20Construction%20of%20the%20First%20Trigonometric%20Table.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor, The trigonometric functions — 프톨레마이오스의 현과 아리아바타의 반현표, jya에서 sinus로 이어지는 이름",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Aryabhata II — 나중의 동명 학자와 『마하싯단타』, 사인표",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_II/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-aryabhata/note.md",
+   "세기전체": [
+    5,
+    6
+   ],
+   "자수": 9285,
+   "시각화": 5
   },
   {
    "유형": "인물",
@@ -18049,10 +18165,12 @@
    ],
    "5": [
     "concept-trigonometry-advanced",
+    "person-aryabhata",
     "person-zu-chongzhi"
    ],
    "6": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "person-aryabhata"
    ],
    "9": [
     "century-9c",
@@ -18292,6 +18410,7 @@
     "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-al-tusi",
+    "person-aryabhata",
     "person-briggs",
     "person-burgi",
     "person-copernicus",
@@ -18314,6 +18433,7 @@
     "person-al-khwarizmi",
     "person-al-tusi",
     "person-apollonius",
+    "person-aryabhata",
     "person-burgi",
     "person-copernicus",
     "person-eratosthenes",
@@ -18644,6 +18764,11 @@
    "원뿔곡선": [
     "person-apollonius"
    ],
+   "원주율": [
+    "person-aryabhata",
+    "person-zhang-heng",
+    "person-zu-chongzhi"
+   ],
    "광학": [
     "person-barrow",
     "person-gregory",
@@ -18777,10 +18902,6 @@
     "person-theon",
     "person-zhao-shuang"
    ],
-   "원주율": [
-    "person-zhang-heng",
-    "person-zu-chongzhi"
-   ],
    "기계": [
     "person-zhang-heng"
    ],
@@ -18827,6 +18948,7 @@
     "concept-differentiation",
     "concept-differentiation-advanced",
     "concept-trigonometry-advanced",
+    "person-aryabhata",
     "person-bolzano",
     "person-cauchy",
     "person-dedekind",
@@ -18881,6 +19003,7 @@
     "concept-logarithm-advanced",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
+    "person-aryabhata",
     "person-fibonacci",
     "person-hipparchus",
     "person-legendre",
@@ -18997,6 +19120,7 @@
     "person-al-tusi",
     "person-apollonius",
     "person-archimedes",
+    "person-aryabhata",
     "person-barrow",
     "person-bayes",
     "person-berkeley",
@@ -19128,6 +19252,7 @@
     "person-al-tusi",
     "person-apollonius",
     "person-archimedes",
+    "person-aryabhata",
     "person-barrow",
     "person-bayes",
     "person-berkeley",
@@ -19290,6 +19415,7 @@
     "century-3c",
     "person-al-kashi",
     "person-archimedes",
+    "person-aryabhata",
     "person-gregory",
     "person-madhava",
     "person-viete",
@@ -19335,6 +19461,7 @@
     "concept-trigonometry",
     "concept-trigonometry-advanced",
     "person-al-tusi",
+    "person-aryabhata",
     "person-copernicus",
     "person-hipparchus",
     "person-ptolemy",
@@ -20342,7 +20469,8 @@
     "person-ptolemy"
    ],
    "반현": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "person-aryabhata"
    ],
    "jyā": [
     "concept-trigonometry"
@@ -20351,7 +20479,8 @@
     "concept-trigonometry"
    ],
    "아리아바타": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "person-aryabhata"
    ],
    "피티스쿠스": [
     "concept-trigonometry",
@@ -20359,6 +20488,7 @@
    ],
    "사인표": [
     "concept-trigonometry-advanced",
+    "person-aryabhata",
     "person-burgi",
     "person-madhava"
    ],
@@ -20565,6 +20695,18 @@
    ],
    "시라쿠사": [
     "person-archimedes"
+   ],
+   "아리아바티야": [
+    "person-aryabhata"
+   ],
+   "인도 수학": [
+    "person-aryabhata"
+   ],
+   "천문학": [
+    "person-aryabhata"
+   ],
+   "지구 자전": [
+    "person-aryabhata"
    ],
    "루카스석좌": [
     "person-barrow"
@@ -21870,6 +22012,10 @@
    "person-al-tusi": [
     "concept-trigonometry"
    ],
+   "person-aryabhata": [
+    "concept-trigonometry",
+    "concept-trigonometry-advanced"
+   ],
    "person-hipparchus": [
     "concept-trigonometry"
    ],
@@ -21879,10 +22025,6 @@
    ],
    "person-regiomontanus": [
     "concept-trigonometry"
-   ],
-   "아리아바타": [
-    "concept-trigonometry",
-    "concept-trigonometry-advanced"
    ],
    "피티스쿠스": [
     "concept-trigonometry"
@@ -22534,6 +22676,12 @@
     {
      "슬러그": "person-al-kashi",
      "제목": "잠시드 알카시",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-aryabhata",
+     "제목": "아리아바타",
      "유형": "인물",
      "경로": "본문"
     },
@@ -27408,6 +27556,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-aryabhata",
+     "제목": "아리아바타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-liu-hui",
      "제목": "유휘",
      "유형": "인물",
@@ -28868,6 +29022,14 @@
      "경로": "기여개념"
     }
    ],
+   "person-aryabhata": [
+    {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "기여인물"
+    }
+   ],
    "concept-trigonometry": [
     {
      "슬러그": "concept-trigonometry-advanced",
@@ -28880,6 +29042,12 @@
      "제목": "나시르 알딘 알투시",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-aryabhata",
+     "제목": "아리아바타",
+     "유형": "인물",
+     "경로": "기여개념"
     },
     {
      "슬러그": "person-hipparchus",
@@ -29598,6 +29766,14 @@
   "아르키메데스": "person-archimedes",
   "아르키메데스의 원리": "person-archimedes",
   "인물_아르키메데스": "person-archimedes",
+  "Aryabhata": "person-aryabhata",
+  "Aryabhata I": "person-aryabhata",
+  "Aryabhata the Elder": "person-aryabhata",
+  "person-aryabhata": "person-aryabhata",
+  "아리아바타": "person-aryabhata",
+  "아리아바타 1세": "person-aryabhata",
+  "아리아바타 I": "person-aryabhata",
+  "인물_아리아바타": "person-aryabhata",
   "Isaac Barrow": "person-barrow",
   "person-barrow": "person-barrow",
   "배로": "person-barrow",
