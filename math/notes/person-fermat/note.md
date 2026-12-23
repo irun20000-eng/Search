@@ -17,7 +17,7 @@
   사망: 1665
   출생지: 프랑스 보몽드로마뉴
 
-기여개념: [concept-differentiation, concept-probability, concept-algebra-notation-advanced]
+기여개념: [concept-differentiation, concept-probability, concept-algebra-notation-advanced, concept-analytic-geometry]
 관련인물: [person-pascal, person-huygens]
 관련일화: [episode-pascal-fermat-letters]
 
@@ -131,7 +131,7 @@ $$(x+e)^2 - x^2 = 2xe + e^2 \;\longrightarrow\; 2x + e \;\longrightarrow\; 2x$$
 
 1654년 여름, 파리의 도박꾼이 던진 질문 하나가 파스칼을 거쳐 페르마에게 왔다. 게임이 중간에 끝났을 때 판돈을 어떻게 나눌 것인가 — **점수 문제**다[6].
 
-페르마의 방법은 단순하고 강력했다. **남은 판을 끝까지 치렀을 때 나올 모든 경우를 나열하고 세는 것.** 오늘날 확률 단원에서 가장 먼저 배우는 방법이 이것이다.
+페르마의 방법은 단순하고 강력했다. **남은 판을 끝까지 치렀을 때 나올 모든 경우를 나열하고 세는 것.** 오늘날 [[확률론|확률]] 단원에서 가장 먼저 배우는 방법이 이것이다.
 
 파스칼은 다른 길로 갔고 같은 답에 도달했다. 두 사람이 서로 다른 방법으로 같은 결론에 이르렀다는 사실이 이 답을 신뢰할 만한 것으로 만들었고, 역사학자들이 **1654년을 근대 확률론의 시작으로 보는 이유**가 여기 있다[8]. 경과는 [[파스칼–페르마 서신]]에 있다.
 

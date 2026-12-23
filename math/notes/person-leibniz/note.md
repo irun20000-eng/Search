@@ -17,7 +17,7 @@
   사망: 1716
   출생지: 작센 라이프치히
 
-기여개념: [concept-function, concept-differentiation, concept-integration, concept-fundamental-theorem, concept-series, concept-differential-equation, concept-logarithm-advanced]
+기여개념: [concept-function, concept-differentiation, concept-integration, concept-fundamental-theorem, concept-series, concept-differential-equation, concept-logarithm-advanced, concept-differentiation-advanced]
 관련인물: [person-newton, person-huygens, person-jakob-bernoulli]
 관련일화: [episode-priority-dispute]
 
@@ -111,7 +111,7 @@
 | 1676~1716 | **하노버 궁정 사서 겸 고문관** — 죽을 때까지 |
 | 1712 | 빈 학술원 설립 구상의 책임자로 임명 |
 
-**파리의 4년이 그를 수학자로 만들었다.** 외교 임무로 갔다가 하위헌스를 만나 본격적으로 수학을 배웠고, 그 시기에 미적분에 도달한다[1].
+**파리의 4년이 그를 수학자로 만들었다.** 외교 임무로 갔다가 [[크리스티안 하위헌스|하위헌스]]를 만나 본격적으로 수학을 배웠고, 그 시기에 미적분에 도달한다[1].
 
 머문 곳과 미적분을 한 축에 놓으면 이렇다. ∫ 는 파리에서 처음 썼고[1], 그 기호가 처음 인쇄된 것은 하노버로 옮기고 열 해 가까이 지난 1686년이다[1].
 

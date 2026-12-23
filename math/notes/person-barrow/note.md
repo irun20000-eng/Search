@@ -19,7 +19,7 @@
 
 기여개념: [concept-differentiation, concept-integration, concept-fundamental-theorem]
 관련인물: [person-gregory, person-newton]
-관련일화: [episode-priority-dispute]
+관련일화: []
 
 출처:
   - 번호: 1

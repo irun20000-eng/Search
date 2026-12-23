@@ -41,7 +41,7 @@
     출처: 13
 
 선행개념: [concept-analytic-geometry]
-후속개념: [concept-calculus-of-variations, concept-integration, concept-fundamental-theorem, concept-differential-equation, concept-analysis-rigor]
+후속개념: [concept-calculus-of-variations, concept-integration, concept-fundamental-theorem, concept-differential-equation, concept-analysis-rigor, concept-differentiation-advanced]
 기여인물: [person-fermat, person-barrow, person-newton, person-leibniz, person-berkeley]
 
 이미지:
@@ -179,7 +179,7 @@ $$(x+e)^2 - x^2 = 2xe + e^2 \;\longrightarrow\; \frac{2xe+e^2}{e} = 2x+e \;\long
 
 뉴턴에게 양은 **시간에 따라 흐르는 것**이었다. 흐르는 양을 유량(fluent), 흐르는 속도를 **유율(fluxion)** 이라 부르고, 유율을 $\dot{x}$처럼 점을 찍어 나타냈다 [9]. 미분을 운동학과 묶은 이 관점이 훗날 『프린키피아』의 물리학을 떠받친다.
 
-문제는 출판이었다. 『유율법』은 1671년에 집필됐으나 뉴턴 사후인 **1736년**에야 출판됐다 [9]. 그 사이에 라이프니츠가 독자적으로 도달해 먼저 발표했고, 이것이 [[우선권 논쟁]]으로 이어진다.
+문제는 출판이었다. 『유율법』은 1671년에 집필됐으나 뉴턴 사후인 **1736년**에야 출판됐다 [9]. 그 사이에 [[고트프리트 라이프니츠|라이프니츠]]가 독자적으로 도달해 먼저 발표했고, 이것이 [[우선권 논쟁]]으로 이어진다.
 
 ## 6. 라이프니츠의 d — 좋은 기호가 절반이다
 
@@ -212,7 +212,7 @@ $$\frac{dy}{dx} = \frac{dy}{du}\cdot\frac{du}{dx}$$
 
 ## 8. 버클리의 반격 — "사라진 양의 유령"
 
-1734년 철학자 조지 버클리가 『해석학자』에서 미적분을 정면으로 공격했다. 그의 표적은 결과가 아니라 **절차의 논리**였다. 증분으로 나눌 때는 0이 아니라고 해놓고 마지막에는 0이라고 버리는 것이 어떻게 정당한가. 버클리는 이 사라지는 증분을 **"떠나간 양의 유령"** 이라 불렀다 [12].
+1734년 철학자 [[조지 버클리]]가 『해석학자』에서 미적분을 정면으로 공격했다. 그의 표적은 결과가 아니라 **절차의 논리**였다. 증분으로 나눌 때는 0이 아니라고 해놓고 마지막에는 0이라고 버리는 것이 어떻게 정당한가. 버클리는 이 사라지는 증분을 **"떠나간 양의 유령"** 이라 불렀다 [12].
 
 수학적으로 그는 옳았다. 미적분은 100년 넘게 **답은 맞지만 이유를 대지 못하는 계산**이었다. 물리학에서 너무 잘 작동했기 때문에 아무도 멈추지 않았을 뿐이다.
 

@@ -18,7 +18,7 @@
   출생지: 브라운슈바이크볼펜뷔텔 공국 브라운슈바이크
 
 기여개념: [concept-complex-number-advanced, concept-probability-advanced, concept-analytic-geometry-advanced, concept-complex-number, concept-normal-distribution]
-관련인물: [person-dedekind, person-dirichlet, person-laplace]
+관련인물: [person-dedekind, person-dirichlet, person-laplace, person-abel, person-heine, person-riemann]
 관련일화: []
 
 이미지:
@@ -243,7 +243,7 @@ MacTutor도 만년의 그를 같은 말로 적는다.
 
 1849년, 헬름슈테트 학위 **오십 주년 기념 강연**을 한다. 주제는 **1799년 학위논문의 변주**였다[1].
 
-**수학계에서 참석한 사람은 야코비와 디리클레뿐이었다**[1]([[페터 구스타프 르죈 디리클레]]). **다만 MacTutor는 곧바로 덧붙인다 — 가우스는 많은 축하 메시지와 영예를 받았다**[1].
+**수학계에서 참석한 사람은 [[카를 구스타프 야코프 야코비|야코비]]와 디리클레뿐이었다**[1]([[페터 구스타프 르죈 디리클레]]). **다만 MacTutor는 곧바로 덧붙인다 — 가우스는 많은 축하 메시지와 영예를 받았다**[1].
 
 말년에는 다시 거의 실용적인 일만 했지만 **리만의 박사논문을 승인하고 그 예비 강연을 들었다**[1]([[해석기하 확장편]]). 1854년 게를링과 **수정한 푸코 진자**를 논의한 것이 마지막 과학적 교류였고, **하노버–괴팅겐 철도 개통식**에 간 것이 마지막 외출이었다[1]. **1855년 2월 23일 이른 아침, 잠결에 죽는다**[1].
 

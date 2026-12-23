@@ -41,7 +41,7 @@
     출처: 6
 
 선행개념: [concept-differentiation, concept-integration]
-후속개념: [concept-function]
+후속개념: [concept-function, concept-differential-equation-advanced]
 기여인물: [person-newton, person-leibniz, person-euler, person-lagrange, person-jakob-bernoulli, person-huygens, person-dalembert, person-fourier, person-johann-bernoulli]
 
 이미지:
@@ -265,7 +265,7 @@ $h$ 가 한 걸음의 크기다. 걸음을 잘게 쪼갤수록 참값에 가까�
 
 18세기에 이 도구는 자연을 서술하는 표준 형식이 된다.
 
-**진동하는 현**의 운동을 달랑베르·오일러·다니엘 베르누이·라그랑주가 연구했고[6], **1746년 달랑베르가 1차원 파동방정식을 발견했으며, 10년 안에 오일러가 3차원 파동방정식에 이르렀다**[6].
+**진동하는 현**의 운동을 [[장 르 롱 달랑베르|달랑베르]]·오일러·다니엘 베르누이·라그랑주가 연구했고[6], **1746년 달랑베르가 1차원 파동방정식을 발견했으며, 10년 안에 오일러가 3차원 파동방정식에 이르렀다**[6].
 
 세기 끝에는 [[조제프루이 라그랑주]]가 『해석 역학』(1788)에서 역학 전체를 이 형식으로 다시 쓴다. [[18세기]] 노트가 "그림을 지우고 식만 남긴 세기"라 부르는 것이 이것이고, 그 "식"이 바로 미분방정식이다.
 

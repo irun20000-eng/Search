@@ -18,7 +18,7 @@
   출생지: 프랑스 낭시
 
 기여개념: [concept-differential-equation-advanced, concept-analytic-geometry-advanced]
-관련인물: [person-hilbert, person-godel, person-laplace, person-frege]
+관련인물: [person-hilbert, person-godel, person-laplace, person-frege, person-klein]
 관련일화: []
 
 이미지:
@@ -225,7 +225,7 @@
 
 | 그가 주장한 것 | 어떻게 됐나 |
 |---|---|
-| **수학적 귀납법의 원리는 논리적으로 연역될 수 없다**[1] | |
+| **[[수학적 귀납법]]의 원리는 논리적으로 연역될 수 없다**[1] | |
 | **수학을 공리화하려는 러셀 같은 이들은 실패할 수밖에 없다**[1] | |
 | **산술을 힐베르트처럼 공리계로 정의하면 그 무모순성은 결코 증명될 수 없다**[1] | **결국 옳음이 드러났다**[1] |
 
