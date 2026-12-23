@@ -33,7 +33,7 @@
     출처: 3
 
 선행개념: [concept-series]
-후속개념: [concept-analysis-rigor]
+후속개념: [concept-analysis-rigor, concept-complex-number-advanced]
 기여인물: [person-cardano, person-euler, person-gauss]
 
 이미지:
@@ -124,7 +124,7 @@ $$x = \sqrt[3]{\frac{q}{2} + \sqrt{\frac{q^2}{4} - \frac{p^3}{27}}} + \sqrt[3]{\
 
 ### 이 공식은 카르다노의 것이 아니다
 
-책 이름 때문에 카르다노 공식이라 부르지만, 해법을 먼저 얻은 사람은 **니콜로 타르탈리아**다.
+책 이름 때문에 카르다노 공식이라 부르지만, 해법을 먼저 얻은 사람은 **[[니콜로 타르탈리아]]**다.
 
 당시 이탈리아에서는 수학자들이 **공개 시합**으로 자리와 명성을 다퉜다. 서로 문제를 내고 더 많이 푸는 쪽이 이긴다. 그래서 **풀이법은 밝히지 않는 것이 정상**이었다 — 알려지는 순간 무기를 잃는다.
 

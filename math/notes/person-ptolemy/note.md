@@ -17,7 +17,7 @@
   사망: 170
   출생지: 이집트(활동지 알렉산드리아) — 출생지는 확실하지 않다. 생몰은 투머(100~170 무렵)를 따랐고 85~165 무렵으로 적는 자료도 있다
 
-기여개념: [concept-trigonometry-advanced]
+기여개념: [concept-trigonometry-advanced, concept-trigonometry]
 
 이미지:
   - 파일: assets/figures/ptolemy-chord-one-degree.svg

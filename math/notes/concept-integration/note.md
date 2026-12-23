@@ -41,7 +41,7 @@
     출처: 11
 
 선행개념: [concept-differentiation]
-후속개념: [concept-calculus-of-variations, concept-fundamental-theorem, concept-series, concept-differential-equation, concept-analysis-rigor]
+후속개념: [concept-calculus-of-variations, concept-fundamental-theorem, concept-series, concept-differential-equation, concept-analysis-rigor, concept-integration-advanced, concept-series-advanced]
 기여인물: [person-archimedes, person-cavalieri, person-wallis, person-barrow, person-newton, person-leibniz, person-riemann]
 
 이미지:
@@ -135,7 +135,7 @@
 
 ## 3. 카발리에리의 불가분량
 
-1635년 카발리에리가 『불가분량의 기하학』을 냈다[5]. 그의 발상은 대담했다.
+1635년 [[보나벤투라 카발리에리|카발리에리]]가 『불가분량의 기하학』을 냈다[5]. 그의 발상은 대담했다.
 
 **면은 무수히 많은 선분의 모임이고, 입체는 무수히 많은 면의 모임이다.** 그렇다면 두 도형의 대응하는 선분들의 길이가 항상 같은 비율이면, 넓이도 그 비율이다.
 
@@ -145,7 +145,7 @@
 
 ## 4. 월리스 — 대수로 옮기다
 
-1656년 존 월리스의 『무한소의 산술』이 나온다[6]. 그가 한 일은 **넓이 문제를 무한급수의 계산으로 바꾼 것**이다.
+1656년 [[존 월리스]]의 『무한소의 산술』이 나온다[6]. 그가 한 일은 **넓이 문제를 [[무한급수]]의 계산으로 바꾼 것**이다.
 
 카발리에리가 여전히 기하학의 언어로 말했다면, 월리스는 그것을 수의 계산으로 옮겼다. 넓이를 구하는 일이 **급수의 합을 구하는 일**이 되면서, 기하학적 직관 없이도 계산을 밀고 나갈 수 있게 되었다.
 
@@ -261,7 +261,7 @@ $$\int e^{-x^2}\,dx, \qquad \int \frac{\sin x}{x}\,dx, \qquad \int \frac{1}{\ln 
 
 치환적분과 [[부분적분]]이 곱의 미분법과 연쇄법칙을 뒤집은 것이라는 점도 같은 맥락이다. **적분 기법의 목록은 사실 미분 규칙의 목록을 거꾸로 읽은 것**이다.
 
-그런데도 $e^{-x^2}$처럼 중요한 함수의 적분이 필요하다. 정규분포의 넓이가 바로 이것이다. 그래서 수치적분이 발달했고, 오늘날 확률·통계 계산의 상당 부분이 이 계보 위에 있다.
+그런데도 $e^{-x^2}$처럼 중요한 함수의 적분이 필요하다. [[정규분포와 통계|정규분포]]의 넓이가 바로 이것이다. 그래서 수치적분이 발달했고, 오늘날 확률·통계 계산의 상당 부분이 이 계보 위에 있다.
 
 ## 13. 남은 문제 — 무엇을 더한다는 것인가
 

@@ -285,7 +285,9 @@
     "concept-fundamental-theorem",
     "concept-series",
     "concept-differential-equation",
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-integration-advanced",
+    "concept-series-advanced"
    ],
    "기여인물": [
     "person-archimedes",
@@ -384,7 +386,7 @@
     17,
     19
    ],
-   "자수": 7934,
+   "자수": 7971,
    "시각화": 6
   },
   {
@@ -501,7 +503,7 @@
     -3,
     -2
    ],
-   "자수": 6273,
+   "자수": 6277,
    "시각화": 5
   },
   {
@@ -1033,7 +1035,7 @@
    "세기전체": [
     -2
    ],
-   "자수": 7896,
+   "자수": 7900,
    "시각화": 6
   },
   {
@@ -1227,7 +1229,7 @@
     17,
     18
    ],
-   "자수": 8576,
+   "자수": 8629,
    "시각화": 7
   },
   {
@@ -1272,6 +1274,9 @@
     "사망": -120,
     "출생지": "비티니아 니카이아(지금의 튀르키예 이즈니크) — 확실한 것은 출생지뿐이고 생몰은 추정이다"
    },
+   "기여개념": [
+    "concept-trigonometry"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/hipparchus-values-that-grew.svg",
@@ -1441,7 +1446,7 @@
     1,
     2
    ],
-   "자수": 7034,
+   "자수": 7038,
    "시각화": 8
   },
   {
@@ -1547,7 +1552,7 @@
     1,
     2
    ],
-   "자수": 7235,
+   "자수": 7239,
    "시각화": 7
   },
   {
@@ -2020,7 +2025,7 @@
     16,
     17
    ],
-   "자수": 11229,
+   "자수": 11233,
    "시각화": 5
   },
   {
@@ -2068,7 +2073,8 @@
     "출생지": "이집트(활동지 알렉산드리아) — 출생지는 확실하지 않다. 생몰은 투머(100~170 무렵)를 따랐고 85~165 무렵으로 적는 자료도 있다"
    },
    "기여개념": [
-    "concept-trigonometry-advanced"
+    "concept-trigonometry-advanced",
+    "concept-trigonometry"
    ],
    "이미지": [
     {
@@ -2311,7 +2317,7 @@
    "세기전체": [
     3
    ],
-   "자수": 10687,
+   "자수": 10691,
    "시각화": 6
   },
   {
@@ -2401,7 +2407,8 @@
    "선행개념": [],
    "후속개념": [
     "concept-analytic-geometry",
-    "concept-complex-number"
+    "concept-complex-number",
+    "concept-algebra-notation-advanced"
    ],
    "기여인물": [
     "person-diophantus",
@@ -2499,7 +2506,7 @@
     16,
     17
    ],
-   "자수": 8323,
+   "자수": 8356,
    "시각화": 7
   },
   {
@@ -3513,7 +3520,7 @@
    "세기전체": [
     9
    ],
-   "자수": 8620,
+   "자수": 8651,
    "시각화": 5
   },
   {
@@ -3650,7 +3657,7 @@
    "세기전체": [
     9
    ],
-   "자수": 7298,
+   "자수": 7317,
    "시각화": 7
   },
   {
@@ -3860,7 +3867,7 @@
    "세기전체": [
     13
    ],
-   "자수": 7939,
+   "자수": 7943,
    "시각화": 7
   },
   {
@@ -3910,6 +3917,9 @@
     "사망": 1274,
     "출생지": "호라산 투스"
    },
+   "기여개념": [
+    "concept-trigonometry"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/tusi-two-tusis-later-name.svg",
@@ -4235,7 +4245,7 @@
    "세기전체": [
     14
    ],
-   "자수": 9998,
+   "자수": 10043,
    "시각화": 6
   },
   {
@@ -4423,7 +4433,7 @@
     17,
     19
    ],
-   "자수": 7952,
+   "자수": 7956,
    "시각화": 6
   },
   {
@@ -4508,7 +4518,10 @@
    ],
    "후속개념": [
     "concept-complex-number",
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-complex-number-advanced",
+    "concept-logarithm-advanced",
+    "concept-series-advanced"
    ],
    "기여인물": [
     "person-madhava",
@@ -4613,7 +4626,7 @@
     18,
     19
    ],
-   "자수": 8668,
+   "자수": 8728,
    "시각화": 5
   },
   {
@@ -4859,7 +4872,7 @@
     14,
     15
    ],
-   "자수": 13969,
+   "자수": 13985,
    "시각화": 8
   },
   {
@@ -4978,7 +4991,7 @@
    "세기전체": [
     14
    ],
-   "자수": 10327,
+   "자수": 10341,
    "시각화": 5
   },
   {
@@ -5216,7 +5229,7 @@
    "세기전체": [
     15
    ],
-   "자수": 12058,
+   "자수": 12062,
    "시각화": 5
   },
   {
@@ -5366,7 +5379,7 @@
     15,
     16
    ],
-   "자수": 11486,
+   "자수": 11490,
    "시각화": 7
   },
   {
@@ -5414,6 +5427,9 @@
     "사망": 1476,
     "출생지": "프랑켄 쾨니히스베르크 근처 운핀덴"
    },
+   "기여개념": [
+    "concept-trigonometry"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/regiomontanus-not-halleys-comet.svg",
@@ -5705,7 +5721,7 @@
    "세기전체": [
     16
    ],
-   "자수": 8792,
+   "자수": 8850,
    "시각화": 6
   },
   {
@@ -5885,7 +5901,7 @@
     17,
     19
    ],
-   "자수": 10768,
+   "자수": 10797,
    "시각화": 8
   },
   {
@@ -5959,7 +5975,8 @@
     "concept-series"
    ],
    "후속개념": [
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-complex-number-advanced"
    ],
    "기여인물": [
     "person-cardano",
@@ -6036,7 +6053,7 @@
     18,
     19
    ],
-   "자수": 8030,
+   "자수": 8034,
    "시각화": 5
   },
   {
@@ -6121,7 +6138,8 @@
    "선행개념": [],
    "후속개념": [
     "concept-series",
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-logarithm-advanced"
    ],
    "기여인물": [
     "person-napier",
@@ -6210,7 +6228,7 @@
     17,
     18
    ],
-   "자수": 7767,
+   "자수": 7797,
    "시각화": 8
   },
   {
@@ -6616,7 +6634,7 @@
     16,
     17
    ],
-   "자수": 6734,
+   "자수": 6751,
    "시각화": 6
   },
   {
@@ -7209,7 +7227,7 @@
     16,
     17
    ],
-   "자수": 6036,
+   "자수": 6056,
    "시각화": 4
   },
   {
@@ -7588,7 +7606,7 @@
     16,
     17
    ],
-   "자수": 6748,
+   "자수": 6766,
    "시각화": 8
   },
   {
@@ -7717,7 +7735,7 @@
    "세기전체": [
     16
    ],
-   "자수": 6563,
+   "자수": 6571,
    "시각화": 5
   },
   {
@@ -8090,7 +8108,7 @@
    "세기전체": [
     17
    ],
-   "자수": 8037,
+   "자수": 8055,
    "시각화": 5
   },
   {
@@ -8175,7 +8193,8 @@
     "concept-differentiation"
    ],
    "후속개념": [
-    "concept-real-analysis"
+    "concept-real-analysis",
+    "concept-analysis-rigor-advanced"
    ],
    "기여인물": [
     "person-cauchy",
@@ -8266,7 +8285,7 @@
     17,
     19
    ],
-   "자수": 9732,
+   "자수": 9740,
    "시각화": 8
   },
   {
@@ -8460,7 +8479,7 @@
     19,
     20
    ],
-   "자수": 13334,
+   "자수": 13338,
    "시각화": 8
   },
   {
@@ -8523,7 +8542,8 @@
    ],
    "후속개념": [
     "concept-function",
-    "concept-differentiation"
+    "concept-differentiation",
+    "concept-analytic-geometry-advanced"
    ],
    "기여인물": [
     "person-descartes",
@@ -8688,7 +8708,6 @@
    ],
    "기여인물": [
     "person-descartes",
-    "person-fermat",
     "person-gauss",
     "person-riemann",
     "person-poincare",
@@ -8788,7 +8807,7 @@
     19,
     20
    ],
-   "자수": 10985,
+   "자수": 11018,
    "시각화": 4
   },
   {
@@ -8930,7 +8949,7 @@
     17,
     18
    ],
-   "자수": 8067,
+   "자수": 8087,
    "시각화": 6
   },
   {
@@ -9013,7 +9032,8 @@
     "concept-integration"
    ],
    "후속개념": [
-    "concept-function"
+    "concept-function",
+    "concept-differential-equation-advanced"
    ],
    "기여인물": [
     "person-newton",
@@ -9084,7 +9104,7 @@
     18,
     19
    ],
-   "자수": 8732,
+   "자수": 8747,
    "시각화": 6
   },
   {
@@ -9169,7 +9189,8 @@
     "concept-integration",
     "concept-fundamental-theorem",
     "concept-differential-equation",
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-differentiation-advanced"
    ],
    "기여인물": [
     "person-fermat",
@@ -9284,7 +9305,7 @@
     18,
     19
    ],
-   "자수": 7750,
+   "자수": 7770,
    "시각화": 5
   },
   {
@@ -9501,7 +9522,7 @@
     19,
     20
    ],
-   "자수": 11929,
+   "자수": 11964,
    "시각화": 8
   },
   {
@@ -9575,7 +9596,8 @@
     "concept-differential-equation"
    ],
    "후속개념": [
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-analysis-rigor-advanced"
    ],
    "기여인물": [
     "person-dirichlet",
@@ -9647,7 +9669,7 @@
     18,
     19
    ],
-   "자수": 7941,
+   "자수": 7989,
    "시각화": 6
   },
   {
@@ -9731,7 +9753,8 @@
     "concept-integration"
    ],
    "후속개념": [
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-integration-advanced"
    ],
    "기여인물": [
     "person-gregory",
@@ -9816,7 +9839,7 @@
     19,
     20
    ],
-   "자수": 8057,
+   "자수": 8084,
    "시각화": 5
   },
   {
@@ -10145,7 +10168,7 @@
     17,
     18
    ],
-   "자수": 11151,
+   "자수": 11193,
    "시각화": 8
   },
   {
@@ -10365,7 +10388,7 @@
     19,
     20
    ],
-   "자수": 12768,
+   "자수": 12781,
    "시각화": 10
   },
   {
@@ -10414,9 +10437,7 @@
     "concept-integration",
     "concept-fundamental-theorem"
    ],
-   "관련일화": [
-    "episode-priority-dispute"
-   ],
+   "관련일화": [],
    "관련인물": [
     "person-gregory",
     "person-newton"
@@ -10674,7 +10695,7 @@
    "세기전체": [
     17
    ],
-   "자수": 10380,
+   "자수": 10384,
    "시각화": 8
   },
   {
@@ -10813,7 +10834,7 @@
     17,
     18
    ],
-   "자수": 8146,
+   "자수": 8191,
    "시각화": 6
   },
   {
@@ -10856,7 +10877,8 @@
    "기여개념": [
     "concept-analytic-geometry",
     "concept-algebra-notation",
-    "concept-algebra-notation-advanced"
+    "concept-algebra-notation-advanced",
+    "concept-analytic-geometry-advanced"
    ],
    "관련일화": [
     "episode-descartes-fly"
@@ -10983,7 +11005,8 @@
    "기여개념": [
     "concept-differentiation",
     "concept-probability",
-    "concept-algebra-notation-advanced"
+    "concept-algebra-notation-advanced",
+    "concept-analytic-geometry"
    ],
    "관련일화": [
     "episode-pascal-fermat-letters"
@@ -11054,7 +11077,7 @@
    "세기전체": [
     17
    ],
-   "자수": 6316,
+   "자수": 6324,
    "시각화": 3
   },
   {
@@ -11101,9 +11124,7 @@
     "concept-series",
     "concept-fundamental-theorem"
    ],
-   "관련일화": [
-    "episode-priority-dispute"
-   ],
+   "관련일화": [],
    "관련인물": [
     "person-barrow"
    ],
@@ -11205,7 +11226,7 @@
    "세기전체": [
     17
    ],
-   "자수": 6055,
+   "자수": 6063,
    "시각화": 5
   },
   {
@@ -11465,7 +11486,7 @@
    "세기전체": [
     17
    ],
-   "자수": 7575,
+   "자수": 7601,
    "시각화": 4
   },
   {
@@ -11595,7 +11616,7 @@
     17,
     18
    ],
-   "자수": 6928,
+   "자수": 6944,
    "시각화": 4
   },
   {
@@ -11643,10 +11664,7 @@
     "concept-calculus-of-variations",
     "concept-differential-equation"
    ],
-   "관련일화": [
-    "episode-priority-dispute",
-    "episode-bernoulli-tomb"
-   ],
+   "관련일화": [],
    "관련인물": [
     "person-jakob-bernoulli",
     "person-de-moivre"
@@ -11726,7 +11744,7 @@
     17,
     18
    ],
-   "자수": 6463,
+   "자수": 6493,
    "시각화": 6
   },
   {
@@ -11775,7 +11793,8 @@
     "concept-fundamental-theorem",
     "concept-series",
     "concept-differential-equation",
-    "concept-logarithm-advanced"
+    "concept-logarithm-advanced",
+    "concept-differentiation-advanced"
    ],
    "관련일화": [
     "episode-priority-dispute"
@@ -11866,7 +11885,7 @@
     17,
     18
    ],
-   "자수": 6111,
+   "자수": 6126,
    "시각화": 5
   },
   {
@@ -11913,7 +11932,8 @@
     "concept-integration",
     "concept-fundamental-theorem",
     "concept-differential-equation",
-    "concept-trigonometry-advanced"
+    "concept-trigonometry-advanced",
+    "concept-differentiation-advanced"
    ],
    "관련일화": [
     "episode-newton-apple",
@@ -12120,7 +12140,7 @@
    "세기전체": [
     17
    ],
-   "자수": 5938,
+   "자수": 5961,
    "시각화": 3
   },
   {
@@ -12253,7 +12273,7 @@
    "세기전체": [
     17
    ],
-   "자수": 7493,
+   "자수": 7509,
    "시각화": 7
   },
   {
@@ -12422,7 +12442,7 @@
    "세기전체": [
     17
    ],
-   "자수": 10185,
+   "자수": 10197,
    "시각화": 9
   },
   {
@@ -12580,7 +12600,7 @@
    "세기전체": [
     17
    ],
-   "자수": 2471,
+   "자수": 2485,
    "시각화": 2
   },
   {
@@ -12696,7 +12716,8 @@
    "사실성근거": "1654년 여름에 오간 서신 자체가 남아 있고 내용이 학술적으로 확인된다[2][3]. 발단이 된 인물(앙투안 공보)과 문제(점수 문제)도 특정된다[2]. 전언이나 회고가 아니라 당사자들의 문서가 근거다.",
    "관련인물": [
     "person-pascal",
-    "person-fermat"
+    "person-fermat",
+    "person-huygens"
    ],
    "관련개념": [
     "concept-probability"
@@ -12745,7 +12766,7 @@
    "세기전체": [
     17
    ],
-   "자수": 1135,
+   "자수": 1143,
    "시각화": 2
   },
   {
@@ -13022,7 +13043,7 @@
    "세기전체": [
     18
    ],
-   "자수": 8067,
+   "자수": 8084,
    "시각화": 6
   },
   {
@@ -13113,7 +13134,6 @@
    "기여인물": [
     "person-gauss",
     "person-euler",
-    "person-lagrange",
     "person-de-moivre",
     "person-riemann"
    ],
@@ -13217,7 +13237,7 @@
     19,
     20
    ],
-   "자수": 10823,
+   "자수": 10870,
    "시각화": 7
   },
   {
@@ -13422,7 +13442,7 @@
     19,
     20
    ],
-   "자수": 12338,
+   "자수": 12348,
    "시각화": 9
   },
   {
@@ -13715,7 +13735,8 @@
     "concept-integration"
    ],
    "후속개념": [
-    "concept-analysis-rigor"
+    "concept-analysis-rigor",
+    "concept-analysis-rigor-advanced"
    ],
    "기여인물": [
     "person-euler",
@@ -13857,7 +13878,7 @@
     19,
     20
    ],
-   "자수": 12427,
+   "자수": 12442,
    "시각화": 6
   },
   {
@@ -13963,7 +13984,7 @@
    "세기전체": [
     18
    ],
-   "자수": 6340,
+   "자수": 6387,
    "시각화": 4
   },
   {
@@ -14227,7 +14248,7 @@
    "세기전체": [
     18
    ],
-   "자수": 6707,
+   "자수": 6736,
    "시각화": 6
   },
   {
@@ -14285,7 +14306,8 @@
     "concept-differential-equation",
     "concept-differential-equation-advanced",
     "concept-logarithm",
-    "concept-logarithm-advanced"
+    "concept-logarithm-advanced",
+    "concept-trigonometry"
    ],
    "관련인물": [
     "person-lagrange",
@@ -14389,7 +14411,7 @@
    "세기전체": [
     18
    ],
-   "자수": 7323,
+   "자수": 7371,
    "시각화": 6
   },
   {
@@ -14511,7 +14533,7 @@
     18,
     19
    ],
-   "자수": 7050,
+   "자수": 7080,
    "시각화": 5
   },
   {
@@ -14575,7 +14597,10 @@
    "관련인물": [
     "person-dedekind",
     "person-dirichlet",
-    "person-laplace"
+    "person-laplace",
+    "person-abel",
+    "person-heine",
+    "person-riemann"
    ],
    "이미지": [
     {
@@ -14646,7 +14671,7 @@
     18,
     19
    ],
-   "자수": 10706,
+   "자수": 10726,
    "시각화": 8
   },
   {
@@ -14773,7 +14798,7 @@
     18,
     19
    ],
-   "자수": 6251,
+   "자수": 6255,
    "시각화": 4
   },
   {
@@ -14916,7 +14941,7 @@
     18,
     19
    ],
-   "자수": 6744,
+   "자수": 6759,
    "시각화": 4
   },
   {
@@ -15060,7 +15085,7 @@
     18,
     19
    ],
-   "자수": 8983,
+   "자수": 9000,
    "시각화": 6
   },
   {
@@ -15097,7 +15122,8 @@
    "사실성": "확실",
    "사실성근거": "그가 로그나선을 묘비에 새겨 달라 청했다는 것과 실제로 새겨진 것이 아르키메데스 나선이라는 것은 MacTutor 의 묘비 전용 문서[1]와 국내 수학백과[3]가 함께 적고, 바젤 성당에 남은 비석 자체가 증거다. 다만 \"석공이 지시를 오해했다\"는 설명의 강도는 갈린다 — MacTutor 는 단정하고[1] 국내 자료는 \"새겼다고 한다\"는 전언으로 적는다[3]. 새겨진 곡선이 무엇인지는 확인되고, 그렇게 된 경위는 통상의 설명이다.",
    "관련인물": [
-    "person-jakob-bernoulli"
+    "person-jakob-bernoulli",
+    "person-archimedes"
    ],
    "관련개념": [],
    "이미지": [
@@ -15144,7 +15170,7 @@
    "세기전체": [
     18
    ],
-   "자수": 2463,
+   "자수": 2479,
    "시각화": 2
   },
   {
@@ -15335,7 +15361,7 @@
    "세기전체": [
     19
    ],
-   "자수": 9847,
+   "자수": 9923,
    "시각화": 8
   },
   {
@@ -15425,8 +15451,6 @@
     "concept-analysis-rigor"
    ],
    "기여인물": [
-    "person-newton",
-    "person-leibniz",
     "person-lebesgue"
    ],
    "이미지": [
@@ -15534,7 +15558,7 @@
     19,
     20
    ],
-   "자수": 10930,
+   "자수": 10956,
    "시각화": 5
   },
   {
@@ -15704,8 +15728,12 @@
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced"
    ],
+   "관련일화": [
+    "episode-prague-1834"
+   ],
    "관련인물": [
-    "person-cauchy"
+    "person-cauchy",
+    "person-heine"
    ],
    "이미지": [
     {
@@ -15769,7 +15797,7 @@
    "세기전체": [
     19
    ],
-   "자수": 8682,
+   "자수": 8686,
    "시각화": 4
   },
   {
@@ -15809,10 +15837,14 @@
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced"
    ],
+   "관련일화": [
+    "episode-cantor-letter-1877"
+   ],
    "관련인물": [
     "person-dedekind",
     "person-weierstrass",
-    "person-frege"
+    "person-frege",
+    "person-heine"
    ],
    "이미지": [
     {
@@ -15877,7 +15909,7 @@
     19,
     20
    ],
-   "자수": 9201,
+   "자수": 9264,
    "시각화": 4
   },
   {
@@ -15916,11 +15948,15 @@
     "concept-analysis-rigor",
     "concept-analysis-rigor-advanced"
    ],
+   "관련일화": [
+    "episode-prague-1834"
+   ],
    "관련인물": [
     "person-bolzano",
     "person-lagrange",
     "person-laplace",
-    "person-dirichlet"
+    "person-dirichlet",
+    "person-abel"
    ],
    "이미지": [
     {
@@ -15978,7 +16014,7 @@
    "세기전체": [
     19
    ],
-   "자수": 8344,
+   "자수": 8363,
    "시각화": 3
   },
   {
@@ -16019,10 +16055,15 @@
     "concept-analysis-rigor-advanced",
     "concept-sequence-induction"
    ],
+   "관련일화": [
+    "episode-cantor-letter-1877",
+    "episode-dedekind-nov24"
+   ],
    "관련인물": [
     "person-cantor",
     "person-dirichlet",
-    "person-gauss"
+    "person-gauss",
+    "person-riemann"
    ],
    "이미지": [
     {
@@ -16116,7 +16157,7 @@
    "세기전체": [
     19
    ],
-   "자수": 8904,
+   "자수": 8958,
    "시각화": 5
   },
   {
@@ -16176,7 +16217,9 @@
     "person-dedekind",
     "person-fourier",
     "person-cauchy",
-    "person-gauss"
+    "person-gauss",
+    "person-heine",
+    "person-riemann"
    ],
    "이미지": [
     {
@@ -16246,7 +16289,7 @@
    "세기전체": [
     19
    ],
-   "자수": 9928,
+   "자수": 9945,
    "시각화": 8
   },
   {
@@ -16510,7 +16553,7 @@
    "세기전체": [
     19
    ],
-   "자수": 6038,
+   "자수": 6055,
    "시각화": 7
   },
   {
@@ -16559,11 +16602,15 @@
    "기여개념": [
     "concept-analysis-rigor-advanced"
    ],
+   "관련일화": [
+    "episode-koenigsberg-1930"
+   ],
    "관련인물": [
     "person-godel",
     "person-kolmogorov",
     "person-poincare",
-    "person-frege"
+    "person-frege",
+    "person-klein"
    ],
    "이미지": [
     {
@@ -16646,7 +16693,7 @@
     19,
     20
    ],
-   "자수": 6649,
+   "자수": 6661,
    "시각화": 5
   },
   {
@@ -16846,8 +16893,7 @@
    "관련인물": [
     "person-poincare",
     "person-hilbert",
-    "person-weierstrass",
-    "person-frege"
+    "person-weierstrass"
    ],
    "이미지": [
     {
@@ -17172,7 +17218,7 @@
    "세기전체": [
     19
    ],
-   "자수": 7405,
+   "자수": 7409,
    "시각화": 7
   },
   {
@@ -17412,7 +17458,8 @@
     "person-hilbert",
     "person-godel",
     "person-laplace",
-    "person-frege"
+    "person-frege",
+    "person-klein"
    ],
    "이미지": [
     {
@@ -17483,7 +17530,7 @@
     19,
     20
    ],
-   "자수": 9854,
+   "자수": 9858,
    "시각화": 8
   },
   {
@@ -17650,7 +17697,7 @@
    "세기전체": [
     19
    ],
-   "자수": 6512,
+   "자수": 6529,
    "시각화": 4
   },
   {
@@ -17689,7 +17736,11 @@
     "concept-analysis-rigor-advanced"
    ],
    "관련인물": [
-    "person-cantor"
+    "person-cantor",
+    "person-abel",
+    "person-heine",
+    "person-klein",
+    "person-riemann"
    ],
    "이미지": [
     {
@@ -17759,7 +17810,7 @@
    "세기전체": [
     19
    ],
-   "자수": 8862,
+   "자수": 8874,
    "시각화": 5
   },
   {
@@ -18196,7 +18247,7 @@
    "세기전체": [
     20
    ],
-   "자수": 12236,
+   "자수": 12297,
    "시각화": 9
   },
   {
@@ -18240,6 +18291,9 @@
     "출생지": "오스트리아-헝가리 브륀(지금의 체코 브르노)"
    },
    "기여개념": [],
+   "관련일화": [
+    "episode-koenigsberg-1930"
+   ],
    "관련인물": [
     "person-hilbert",
     "person-poincare",
@@ -18352,6 +18406,7 @@
     "concept-probability",
     "concept-probability-advanced"
    ],
+   "관련일화": [],
    "관련인물": [
     "person-hilbert"
    ],
@@ -18411,7 +18466,7 @@
    "세기전체": [
     20
    ],
-   "자수": 5926,
+   "자수": 5930,
    "시각화": 5
   },
   {
@@ -18492,7 +18547,7 @@
    "세기전체": [
     20
    ],
-   "자수": 2421,
+   "자수": 2434,
    "시각화": 2
   },
   {
@@ -18529,7 +18584,7 @@
    "사실성": "확실",
    "사실성근거": "동전 비유는 당주아·펠릭스·몽텔이 1957년에 쓴 회고 논문이 **르베그의 말을 직접 인용해** 전한다[1]. 같은 글이 당대의 반응도 적는다 — 대가들의 반응이 유보적이었고 많은 이가 \"함수의 기형학\"이 자리 잡는 것을 두려워했으며, 다르부가 적대적이었고 피카르만이 옹호했다는 것이다[1]. **다만 부시네스크의 말은 그 글 자체가 전언으로 적는다** — \"…라고 말했다고 한다\"이므로 이 문서도 전언으로 옮긴다[1]. MacTutor 전기도 그의 연구가 고전 해석학자들, 특히 프랑스에서 적대적인 반응을 받았다고 적어 정황이 겹친다[2].",
    "관련인물": [
-    "person-kolmogorov"
+    "person-lebesgue"
    ],
    "관련개념": [
     "concept-integration",
@@ -22208,7 +22263,8 @@
    ],
    "person-archimedes": [
     "century-bc3",
-    "concept-integration"
+    "concept-integration",
+    "episode-bernoulli-tomb"
    ],
    "person-euclid": [
     "century-bc3"
@@ -22231,7 +22287,6 @@
    "person-fermat": [
     "concept-algebra-notation-advanced",
     "concept-analytic-geometry",
-    "concept-analytic-geometry-advanced",
     "concept-differentiation",
     "concept-probability",
     "episode-pascal-fermat-letters",
@@ -22285,7 +22340,12 @@
    ],
    "person-heine": [
     "concept-analysis-rigor",
-    "concept-analysis-rigor-advanced"
+    "concept-analysis-rigor-advanced",
+    "person-bolzano",
+    "person-cantor",
+    "person-dirichlet",
+    "person-gauss",
+    "person-weierstrass"
    ],
    "person-weierstrass": [
     "concept-analysis-rigor",
@@ -22306,7 +22366,6 @@
     "person-cantor",
     "person-godel",
     "person-hilbert",
-    "person-klein",
     "person-poincare"
    ],
    "person-hilbert": [
@@ -22320,7 +22379,10 @@
    ],
    "person-klein": [
     "concept-analysis-rigor-advanced",
-    "concept-analytic-geometry-advanced"
+    "concept-analytic-geometry-advanced",
+    "person-hilbert",
+    "person-poincare",
+    "person-weierstrass"
    ],
    "후대 편집자들": [
     "concept-analytic-geometry"
@@ -22352,7 +22414,11 @@
     "concept-complex-number-advanced",
     "concept-integration",
     "concept-integration-advanced",
-    "concept-series-advanced"
+    "concept-series-advanced",
+    "person-dedekind",
+    "person-dirichlet",
+    "person-gauss",
+    "person-weierstrass"
    ],
    "데자르그": [
     "concept-analytic-geometry-advanced"
@@ -22403,7 +22469,6 @@
    ],
    "person-lagrange": [
     "concept-calculus-of-variations",
-    "concept-complex-number-advanced",
     "concept-differential-equation",
     "concept-differential-equation-advanced",
     "concept-differentiation-advanced",
@@ -22461,6 +22526,7 @@
     "concept-differential-equation",
     "concept-probability",
     "episode-huygens-anagram",
+    "episode-pascal-fermat-letters",
     "person-descartes",
     "person-fermat",
     "person-jakob-bernoulli",
@@ -22476,7 +22542,6 @@
     "concept-fundamental-theorem",
     "concept-graph-theory",
     "concept-integration",
-    "concept-integration-advanced",
     "concept-logarithm-advanced",
     "concept-series",
     "episode-priority-dispute",
@@ -22490,7 +22555,6 @@
     "concept-differentiation-advanced",
     "concept-fundamental-theorem",
     "concept-integration",
-    "concept-integration-advanced",
     "concept-trigonometry-advanced",
     "episode-newton-apple",
     "episode-priority-dispute",
@@ -22555,7 +22619,8 @@
    ],
    "person-lebesgue": [
     "concept-fundamental-theorem",
-    "concept-integration-advanced"
+    "concept-integration-advanced",
+    "episode-lebesgue-coins"
    ],
    "히어홀처": [
     "concept-graph-theory"
@@ -22611,7 +22676,6 @@
    "person-kolmogorov": [
     "concept-probability",
     "concept-probability-advanced",
-    "episode-lebesgue-coins",
     "person-hilbert"
    ],
    "person-pascal": [
@@ -22656,7 +22720,10 @@
     "concept-series"
    ],
    "person-abel": [
-    "concept-series-advanced"
+    "concept-series-advanced",
+    "person-cauchy",
+    "person-gauss",
+    "person-weierstrass"
    ],
    "person-al-tusi": [
     "concept-trigonometry"
@@ -22913,8 +22980,20 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-al-tusi",
      "제목": "나시르 알딘 알투시",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-burgi",
+     "제목": "요스트 뷔르기",
      "유형": "인물",
      "경로": "본문"
     },
@@ -23055,10 +23134,22 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-algebra-notation",
      "제목": "대수 기호법",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-algebra-notation-advanced",
+     "제목": "대수 기호법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-apollonius",
@@ -23127,6 +23218,92 @@
      "제목": "레기오몬타누스",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "concept-trigonometry": [
+    {
+     "슬러그": "century-13c",
+     "제목": "13세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-15c",
+     "제목": "15세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "person-al-tusi",
+     "제목": "나시르 알딘 알투시",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-aryabhata",
+     "제목": "아리아바타",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-cavalieri",
+     "제목": "보나벤투라 카발리에리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-copernicus",
+     "제목": "니콜라우스 코페르니쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-hipparchus",
+     "제목": "히파르코스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-menelaus",
+     "제목": "알렉산드리아의 메넬라오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pitiscus",
+     "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-ptolemy",
+     "제목": "클라우디오스 프톨레마이오스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-regiomontanus",
+     "제목": "레기오몬타누스",
+     "유형": "인물",
+     "경로": "기여개념"
     }
    ],
    "century-16c": [
@@ -23323,6 +23500,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-9c",
+     "제목": "9세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "century-bc2",
      "제목": "기원전 2세기",
      "유형": "세기",
@@ -23343,6 +23526,12 @@
     {
      "슬러그": "person-al-kashi",
      "제목": "잠시드 알카시",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-al-khwarizmi",
+     "제목": "알콰리즈미",
      "유형": "인물",
      "경로": "본문"
     },
@@ -23391,6 +23580,216 @@
     {
      "슬러그": "person-theon",
      "제목": "알렉산드리아의 테온",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-madhava": [
+    {
+     "슬러그": "century-14c",
+     "제목": "14세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-trigonometry-advanced",
+     "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    }
+   ],
+   "person-gregory": [
+    {
+     "슬러그": "century-14c",
+     "제목": "14세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-complex-number-advanced",
+     "제목": "복소수 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-fundamental-theorem",
+     "제목": "미적분학의 기본정리",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-barrow",
+     "제목": "아이작 배로",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-leibniz": [
+    {
+     "슬러그": "century-14c",
+     "제목": "14세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-17c",
+     "제목": "17세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analytic-geometry",
+     "제목": "해석기하",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-calculus-of-variations",
+     "제목": "변분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-differential-equation",
+     "제목": "미분방정식",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-differentiation",
+     "제목": "미분법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-differentiation-advanced",
+     "제목": "미분법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-function",
+     "제목": "함수 개념",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-fundamental-theorem",
+     "제목": "미적분학의 기본정리",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-graph-theory",
+     "제목": "그래프이론의 탄생",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-integration",
+     "제목": "적분법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-logarithm-advanced",
+     "제목": "로그 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "episode-priority-dispute",
+     "제목": "뉴턴–라이프니츠 우선권 논쟁",
+     "유형": "일화",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-barrow",
+     "제목": "아이작 배로",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-de-moivre",
+     "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-descartes",
+     "제목": "르네 데카르트",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-huygens",
+     "제목": "크리스티안 하위헌스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-jakob-bernoulli",
+     "제목": "야코프 베르누이",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-johann-bernoulli",
+     "제목": "요한 베르누이",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-madhava",
+     "제목": "상가마그라마의 마다바",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-napier",
+     "제목": "존 네이피어",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-newton",
+     "제목": "아이작 뉴턴",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
      "유형": "인물",
      "경로": "본문"
     }
@@ -23591,6 +23990,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-fermat",
+     "제목": "피에르 드 페르마",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-lagrange",
      "제목": "조제프루이 라그랑주",
      "유형": "인물",
@@ -23599,6 +24004,98 @@
     {
      "슬러그": "person-oresme",
      "제목": "니콜 오렘",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-descartes": [
+    {
+     "슬러그": "century-14c",
+     "제목": "14세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-17c",
+     "제목": "17세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-algebra-notation",
+     "제목": "대수 기호법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-algebra-notation-advanced",
+     "제목": "대수 기호법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-analytic-geometry",
+     "제목": "해석기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-analytic-geometry-advanced",
+     "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-fundamental-theorem",
+     "제목": "미적분학의 기본정리",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "episode-descartes-fly",
+     "제목": "데카르트와 천장의 파리",
+     "유형": "일화",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-fermat",
+     "제목": "피에르 드 페르마",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-galileo",
+     "제목": "갈릴레오 갈릴레이",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-huygens",
+     "제목": "크리스티안 하위헌스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-oresme",
+     "제목": "니콜 오렘",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-viete",
+     "제목": "프랑수아 비에트",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-wallis",
+     "제목": "존 월리스",
      "유형": "인물",
      "경로": "본문"
     }
@@ -23729,6 +24226,18 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-3c",
+     "제목": "3세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-9c",
+     "제목": "9세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "century-bc3",
      "제목": "기원전 3세기",
      "유형": "세기",
@@ -23767,6 +24276,12 @@
     {
      "슬러그": "person-al-khwarizmi",
      "제목": "알콰리즈미",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-apollonius",
+     "제목": "페르가의 아폴로니오스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -23813,6 +24328,18 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-menelaus",
+     "제목": "알렉산드리아의 메넬라오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-nicomachus",
      "제목": "게라사의 니코마코스",
      "유형": "인물",
@@ -23833,6 +24360,12 @@
     {
      "슬러그": "person-recorde",
      "제목": "로버트 레코드",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-tartaglia",
+     "제목": "니콜로 타르탈리아",
      "유형": "인물",
      "경로": "본문"
     },
@@ -23907,6 +24440,18 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-9c",
+     "제목": "9세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-bc2",
+     "제목": "기원전 2세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "century-bc3",
      "제목": "기원전 3세기",
      "유형": "세기",
@@ -23928,7 +24473,7 @@
      "슬러그": "episode-bernoulli-tomb",
      "제목": "베르누이의 묘비",
      "유형": "일화",
-     "경로": "본문"
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-barrow",
@@ -23963,6 +24508,12 @@
     {
      "슬러그": "person-saint-vincent",
      "제목": "그레고리우스 드 생뱅상",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-tartaglia",
+     "제목": "니콜로 타르탈리아",
      "유형": "인물",
      "경로": "본문"
     },
@@ -24023,6 +24574,12 @@
      "경로": "선행개념"
     },
     {
+     "슬러그": "concept-logarithm-advanced",
+     "제목": "로그 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-series",
      "제목": "무한급수",
      "유형": "개념",
@@ -24051,6 +24608,12 @@
      "제목": "카를 프리드리히 가우스",
      "유형": "인물",
      "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-kummer",
+     "제목": "에른스트 쿠머",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "concept-logarithm": [
@@ -24109,6 +24672,138 @@
      "경로": "본문"
     }
    ],
+   "person-cardano": [
+    {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-algebra-notation-advanced",
+     "제목": "대수 기호법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-calculus-of-variations",
+     "제목": "변분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-complex-number",
+     "제목": "복소수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-probability",
+     "제목": "확률론",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "episode-pascal-fermat-letters",
+     "제목": "파스칼–페르마 서신",
+     "유형": "일화",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-abel",
+     "제목": "닐스 헨리크 아벨",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-de-moivre",
+     "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-tartaglia",
+     "제목": "니콜로 타르탈리아",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-viete",
+     "제목": "프랑수아 비에트",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-tartaglia": [
+    {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-complex-number",
+     "제목": "복소수",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-abel",
+     "제목": "닐스 헨리크 아벨",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-archimedes",
+     "제목": "아르키메데스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-cardano",
+     "제목": "지롤라모 카르다노",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-galileo",
+     "제목": "갈릴레오 갈릴레이",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-recorde": [
+    {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-algebra-notation",
+     "제목": "대수 기호법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-berkeley",
+     "제목": "조지 버클리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-copernicus",
+     "제목": "니콜라우스 코페르니쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
    "person-stevin": [
     {
      "슬러그": "century-16c",
@@ -24131,6 +24826,26 @@
     {
      "슬러그": "person-pitiscus",
      "제목": "바르톨로메우스 피티스쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-pitiscus": [
+    {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-stevin",
+     "제목": "시몬 스테빈",
      "유형": "인물",
      "경로": "본문"
     }
@@ -24275,7 +24990,7 @@
      "경로": "본문"
     }
    ],
-   "person-descartes": [
+   "person-galileo": [
     {
      "슬러그": "century-17c",
      "제목": "17세기",
@@ -24283,50 +24998,32 @@
      "경로": "본문"
     },
     {
-     "슬러그": "concept-algebra-notation",
-     "제목": "대수 기호법",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-algebra-notation-advanced",
-     "제목": "대수 기호법 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-analytic-geometry",
-     "제목": "해석기하",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-analytic-geometry-advanced",
-     "제목": "해석기하 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-fundamental-theorem",
-     "제목": "미적분학의 기본정리",
+     "슬러그": "concept-calculus-of-variations",
+     "제목": "변분법",
      "유형": "개념",
      "경로": "본문"
     },
     {
-     "슬러그": "episode-descartes-fly",
-     "제목": "데카르트와 천장의 파리",
-     "유형": "일화",
-     "경로": "관련인물"
+     "슬러그": "concept-differential-equation",
+     "제목": "미분방정식",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
-     "슬러그": "person-fermat",
-     "제목": "피에르 드 페르마",
+     "슬러그": "episode-huygens-anagram",
+     "제목": "하위헌스의 아나그램",
+     "유형": "일화",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-cavalieri",
+     "제목": "보나벤투라 카발리에리",
      "유형": "인물",
      "경로": "본문"
     },
     {
-     "슬러그": "person-galileo",
-     "제목": "갈릴레오 갈릴레이",
+     "슬러그": "person-copernicus",
+     "제목": "니콜라우스 코페르니쿠스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -24334,23 +25031,11 @@
      "슬러그": "person-huygens",
      "제목": "크리스티안 하위헌스",
      "유형": "인물",
-     "경로": "관련인물"
+     "경로": "본문"
     },
     {
      "슬러그": "person-oresme",
      "제목": "니콜 오렘",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-pascal",
-     "제목": "블레즈 파스칼",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-viete",
-     "제목": "프랑수아 비에트",
      "유형": "인물",
      "경로": "본문"
     }
@@ -24393,12 +25078,6 @@
      "경로": "본문"
     },
     {
-     "슬러그": "person-barrow",
-     "제목": "아이작 배로",
-     "유형": "인물",
-     "경로": "관련일화"
-    },
-    {
      "슬러그": "person-de-moivre",
      "제목": "아브라암 드무아브르",
      "유형": "인물",
@@ -24420,13 +25099,13 @@
      "슬러그": "person-gregory",
      "제목": "제임스 그레고리",
      "유형": "인물",
-     "경로": "관련일화"
+     "경로": "본문"
     },
     {
      "슬러그": "person-johann-bernoulli",
      "제목": "요한 베르누이",
      "유형": "인물",
-     "경로": "관련일화"
+     "경로": "본문"
     },
     {
      "슬러그": "person-leibniz",
@@ -24577,134 +25256,6 @@
      "경로": "본문"
     }
    ],
-   "person-leibniz": [
-    {
-     "슬러그": "century-17c",
-     "제목": "17세기",
-     "유형": "세기",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-analytic-geometry",
-     "제목": "해석기하",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-differential-equation",
-     "제목": "미분방정식",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-differentiation",
-     "제목": "미분법",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-differentiation-advanced",
-     "제목": "미분법 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-function",
-     "제목": "함수 개념",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-fundamental-theorem",
-     "제목": "미적분학의 기본정리",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-graph-theory",
-     "제목": "그래프이론의 탄생",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-integration",
-     "제목": "적분법",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-integration-advanced",
-     "제목": "적분법 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-logarithm-advanced",
-     "제목": "로그 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-series",
-     "제목": "무한급수",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "episode-priority-dispute",
-     "제목": "뉴턴–라이프니츠 우선권 논쟁",
-     "유형": "일화",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-barrow",
-     "제목": "아이작 배로",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-descartes",
-     "제목": "르네 데카르트",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-euler",
-     "제목": "레온하르트 오일러",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-huygens",
-     "제목": "크리스티안 하위헌스",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-jakob-bernoulli",
-     "제목": "야코프 베르누이",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-napier",
-     "제목": "존 네이피어",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-newton",
-     "제목": "아이작 뉴턴",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-pascal",
-     "제목": "블레즈 파스칼",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "person-briggs": [
     {
      "슬러그": "century-17c",
@@ -24760,7 +25311,7 @@
      "슬러그": "concept-analytic-geometry-advanced",
      "제목": "해석기하 (확장편)",
      "유형": "개념",
-     "경로": "기여인물"
+     "경로": "본문"
     },
     {
      "슬러그": "concept-calculus-of-variations",
@@ -24939,6 +25490,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-bayes",
+     "제목": "토마스 베이즈",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-berkeley",
      "제목": "조지 버클리",
      "유형": "인물",
@@ -24983,6 +25540,92 @@
     {
      "슬러그": "person-newton",
      "제목": "아이작 뉴턴",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
+   "concept-probability": [
+    {
+     "슬러그": "century-17c",
+     "제목": "17세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-18c",
+     "제목": "18세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-integration-advanced",
+     "제목": "적분법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "concept-probability-advanced",
+     "제목": "확률론 확장편",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "episode-pascal-fermat-letters",
+     "제목": "파스칼–페르마 서신",
+     "유형": "일화",
+     "경로": "관련개념"
+    },
+    {
+     "슬러그": "person-cardano",
+     "제목": "지롤라모 카르다노",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-fermat",
+     "제목": "피에르 드 페르마",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-huygens",
+     "제목": "크리스티안 하위헌스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-jakob-bernoulli",
+     "제목": "야코프 베르누이",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-kolmogorov",
+     "제목": "안드레이 콜모고로프",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-laplace",
+     "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
      "유형": "인물",
      "경로": "기여개념"
     }
@@ -25161,12 +25804,6 @@
      "경로": "기여인물"
     },
     {
-     "슬러그": "concept-integration-advanced",
-     "제목": "적분법 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
      "슬러그": "concept-trigonometry-advanced",
      "제목": "삼각법 (확장편)",
      "유형": "개념",
@@ -25337,6 +25974,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-dalembert",
+     "제목": "장 르 롱 달랑베르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-dedekind",
      "제목": "리하르트 데데킨트",
      "유형": "인물",
@@ -25347,6 +25990,12 @@
      "제목": "야코프 베르누이",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-johann-bernoulli",
+     "제목": "요한 베르누이",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-lagrange",
@@ -25533,6 +26182,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-analytic-geometry-advanced",
      "제목": "해석기하 (확장편)",
      "유형": "개념",
@@ -25646,7 +26301,7 @@
      "슬러그": "concept-differentiation",
      "제목": "미분법",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "concept-function",
@@ -25697,6 +26352,18 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-leibniz",
+     "제목": "고트프리트 라이프니츠",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-newton",
+     "제목": "아이작 뉴턴",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-weierstrass",
      "제목": "카를 바이어슈트라스",
      "유형": "인물",
@@ -25741,6 +26408,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-integration",
+     "제목": "적분법",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
      "슬러그": "concept-logarithm-advanced",
      "제목": "로그 (확장편)",
      "유형": "개념",
@@ -25756,7 +26429,7 @@
      "슬러그": "concept-series",
      "제목": "무한급수",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "person-abel",
@@ -25819,6 +26492,18 @@
      "제목": "미분방정식",
      "유형": "개념",
      "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-differential-equation-advanced",
+     "제목": "미분방정식 확장편",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-integration-advanced",
+     "제목": "적분법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "concept-logarithm",
@@ -26231,74 +26916,6 @@
      "경로": "기여개념"
     }
    ],
-   "concept-probability": [
-    {
-     "슬러그": "century-18c",
-     "제목": "18세기",
-     "유형": "세기",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-normal-distribution",
-     "제목": "정규분포와 통계",
-     "유형": "개념",
-     "경로": "선행개념"
-    },
-    {
-     "슬러그": "concept-probability-advanced",
-     "제목": "확률론 확장편",
-     "유형": "개념",
-     "경로": "선행개념"
-    },
-    {
-     "슬러그": "episode-pascal-fermat-letters",
-     "제목": "파스칼–페르마 서신",
-     "유형": "일화",
-     "경로": "관련개념"
-    },
-    {
-     "슬러그": "person-cardano",
-     "제목": "지롤라모 카르다노",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-fermat",
-     "제목": "피에르 드 페르마",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-huygens",
-     "제목": "크리스티안 하위헌스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-jakob-bernoulli",
-     "제목": "야코프 베르누이",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-kolmogorov",
-     "제목": "안드레이 콜모고로프",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-laplace",
-     "제목": "피에르시몽 라플라스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-pascal",
-     "제목": "블레즈 파스칼",
-     "유형": "인물",
-     "경로": "기여개념"
-    }
-   ],
    "concept-probability-advanced": [
     {
      "슬러그": "century-18c",
@@ -26396,7 +27013,7 @@
      "슬러그": "concept-complex-number-advanced",
      "제목": "복소수 (확장편)",
      "유형": "개념",
-     "경로": "기여인물"
+     "경로": "본문"
     },
     {
      "슬러그": "concept-differential-equation",
@@ -26429,10 +27046,22 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-dalembert",
+     "제목": "장 르 롱 달랑베르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-euler",
      "제목": "레온하르트 오일러",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-fourier",
+     "제목": "조제프 푸리에",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-halley",
@@ -26509,6 +27138,18 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-fourier",
+     "제목": "조제프 푸리에",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-gauss",
      "제목": "카를 프리드리히 가우스",
      "유형": "인물",
@@ -26523,6 +27164,110 @@
     {
      "슬러그": "person-poincare",
      "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-gauss": [
+    {
+     "슬러그": "century-18c",
+     "제목": "18세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analytic-geometry-advanced",
+     "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-complex-number",
+     "제목": "복소수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-complex-number-advanced",
+     "제목": "복소수 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-probability-advanced",
+     "제목": "확률론 확장편",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-abel",
+     "제목": "닐스 헨리크 아벨",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dirichlet",
+     "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-heine",
+     "제목": "에두아르트 하이네",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-jacobi",
+     "제목": "카를 구스타프 야코프 야코비",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-laplace",
+     "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-riemann",
+     "제목": "베른하르트 리만",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -26678,7 +27423,7 @@
      "슬러그": "concept-differential-equation",
      "제목": "미분방정식",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "concept-function",
@@ -26785,10 +27530,16 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-fundamental-theorem",
+     "제목": "미적분학의 기본정리",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
      "슬러그": "concept-integration",
      "제목": "적분법",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "concept-series-advanced",
@@ -26850,7 +27601,7 @@
      "슬러그": "concept-analytic-geometry",
      "제목": "해석기하",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "concept-complex-number-advanced",
@@ -26877,6 +27628,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-descartes",
+     "제목": "르네 데카르트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-euclid",
      "제목": "유클리드",
      "유형": "인물",
@@ -26893,6 +27650,12 @@
      "제목": "펠릭스 클라인",
      "유형": "인물",
      "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-poincare",
@@ -27047,10 +27810,226 @@
      "경로": "본문"
     }
    ],
+   "person-heine": [
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analysis-rigor",
+     "제목": "해석학의 엄밀화",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-analysis-rigor-advanced",
+     "제목": "해석학의 엄밀화 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-bolzano",
+     "제목": "베른하르트 볼차노",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dirichlet",
+     "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-jacobi",
+     "제목": "카를 구스타프 야코프 야코비",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-klein",
+     "제목": "펠릭스 클라인",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-kronecker",
+     "제목": "레오폴트 크로네커",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-kummer",
+     "제목": "에른스트 쿠머",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-weierstrass",
+     "제목": "카를 바이어슈트라스",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-klein": [
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analysis-rigor-advanced",
+     "제목": "해석학의 엄밀화 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-analytic-geometry-advanced",
+     "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-hilbert",
+     "제목": "다비트 힐베르트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-riemann",
+     "제목": "베른하르트 리만",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-weierstrass",
+     "제목": "카를 바이어슈트라스",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-dirichlet": [
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-differential-equation-advanced",
+     "제목": "미분방정식 확장편",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-function",
+     "제목": "함수 개념",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "episode-dedekind-nov24",
+     "제목": "1858년 11월 24일",
+     "유형": "일화",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-cauchy",
+     "제목": "오귀스탱루이 코시",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-fourier",
+     "제목": "조제프 푸리에",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-heine",
+     "제목": "에두아르트 하이네",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-jacobi",
+     "제목": "카를 구스타프 야코프 야코비",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-kronecker",
+     "제목": "레오폴트 크로네커",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-kummer",
+     "제목": "에른스트 쿠머",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-riemann",
+     "제목": "베른하르트 리만",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
    "person-dedekind": [
     {
      "슬러그": "century-19c",
      "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
      "유형": "세기",
      "경로": "본문"
     },
@@ -27143,6 +28122,86 @@
      "제목": "베른하르트 리만",
      "유형": "인물",
      "경로": "관련인물"
+    }
+   ],
+   "person-hilbert": [
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analysis-rigor-advanced",
+     "제목": "해석학의 엄밀화 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-analytic-geometry-advanced",
+     "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "episode-koenigsberg-1930",
+     "제목": "1930년 쾨니히스베르크",
+     "유형": "일화",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-frege",
+     "제목": "고틀로프 프레게",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-godel",
+     "제목": "쿠르트 괴델",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-klein",
+     "제목": "펠릭스 클라인",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-kolmogorov",
+     "제목": "안드레이 콜모고로프",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-riemann",
+     "제목": "베른하르트 리만",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-bolzano": [
@@ -27321,6 +28380,18 @@
     {
      "슬러그": "concept-differentiation-advanced",
      "제목": "미분법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-series-advanced",
+     "제목": "무한급수 확장편",
      "유형": "개념",
      "경로": "본문"
     },
@@ -27604,7 +28675,19 @@
      "슬러그": "concept-analysis-rigor",
      "제목": "해석학의 엄밀화",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-function",
+     "제목": "함수 개념",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-series-advanced",
+     "제목": "무한급수 확장편",
+     "유형": "개념",
+     "경로": "후속개념"
     },
     {
      "슬러그": "episode-cantor-letter-1877",
@@ -27679,6 +28762,26 @@
      "경로": "기여개념"
     }
    ],
+   "episode-koenigsberg-1930": [
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-godel",
+     "제목": "쿠르트 괴델",
+     "유형": "인물",
+     "경로": "관련일화"
+    },
+    {
+     "슬러그": "person-hilbert",
+     "제목": "다비트 힐베르트",
+     "유형": "인물",
+     "경로": "관련일화"
+    }
+   ],
    "person-lebesgue": [
     {
      "슬러그": "century-20c",
@@ -27702,63 +28805,7 @@
      "슬러그": "episode-lebesgue-coins",
      "제목": "르베그의 동전",
      "유형": "일화",
-     "경로": "본문"
-    }
-   ],
-   "person-hilbert": [
-    {
-     "슬러그": "century-20c",
-     "제목": "20세기",
-     "유형": "세기",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-analysis-rigor-advanced",
-     "제목": "해석학의 엄밀화 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "episode-koenigsberg-1930",
-     "제목": "1930년 쾨니히스베르크",
-     "유형": "일화",
      "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-frege",
-     "제목": "고틀로프 프레게",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-godel",
-     "제목": "쿠르트 괴델",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-klein",
-     "제목": "펠릭스 클라인",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-kolmogorov",
-     "제목": "안드레이 콜모고로프",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-poincare",
-     "제목": "앙리 푸앵카레",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-riemann",
-     "제목": "베른하르트 리만",
-     "유형": "인물",
-     "경로": "본문"
     }
    ],
    "person-godel": [
@@ -27813,12 +28860,6 @@
      "경로": "기여인물"
     },
     {
-     "슬러그": "episode-lebesgue-coins",
-     "제목": "르베그의 동전",
-     "유형": "일화",
-     "경로": "관련인물"
-    },
-    {
      "슬러그": "person-hilbert",
      "제목": "다비트 힐베르트",
      "유형": "인물",
@@ -27827,6 +28868,20 @@
     {
      "슬러그": "person-lebesgue",
      "제목": "앙리 르베그",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "episode-namdaemun-1947": [
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-bayes",
+     "제목": "토마스 베이즈",
      "유형": "인물",
      "경로": "본문"
     }
@@ -28177,6 +29232,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "century-9c",
+     "제목": "9세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-algebra-notation",
      "제목": "대수 기호법",
      "유형": "개념",
@@ -28319,6 +29380,12 @@
      "제목": "대수 기호법",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-algebra-notation-advanced",
+     "제목": "대수 기호법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-diophantus",
@@ -28489,32 +29556,12 @@
      "경로": "본문"
     }
    ],
-   "person-recorde": [
-    {
-     "슬러그": "concept-algebra-notation",
-     "제목": "대수 기호법",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "person-berkeley",
-     "제목": "조지 버클리",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-copernicus",
-     "제목": "니콜라우스 코페르니쿠스",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "concept-algebra-notation-advanced": [
     {
      "슬러그": "concept-algebra-notation",
      "제목": "대수 기호법",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "person-descartes",
@@ -28535,62 +29582,6 @@
      "경로": "본문"
     }
    ],
-   "person-cardano": [
-    {
-     "슬러그": "concept-algebra-notation-advanced",
-     "제목": "대수 기호법 (확장편)",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-calculus-of-variations",
-     "제목": "변분법",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-complex-number",
-     "제목": "복소수",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-probability",
-     "제목": "확률론",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "episode-pascal-fermat-letters",
-     "제목": "파스칼–페르마 서신",
-     "유형": "일화",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-abel",
-     "제목": "닐스 헨리크 아벨",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-de-moivre",
-     "제목": "아브라암 드무아브르",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-tartaglia",
-     "제목": "니콜로 타르탈리아",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-viete",
-     "제목": "프랑수아 비에트",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "concept-logarithm-advanced": [
     {
      "슬러그": "concept-algebra-notation-advanced",
@@ -28602,7 +29593,13 @@
      "슬러그": "concept-logarithm",
      "제목": "로그",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "후속개념"
     },
     {
      "슬러그": "person-briggs",
@@ -28673,74 +29670,36 @@
      "경로": "관련인물"
     },
     {
-     "슬러그": "person-klein",
-     "제목": "펠릭스 클라인",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
      "슬러그": "person-poincare",
      "제목": "앙리 푸앵카레",
      "유형": "인물",
      "경로": "관련인물"
     }
    ],
-   "person-heine": [
+   "episode-dedekind-nov24": [
     {
      "슬러그": "concept-analysis-rigor",
      "제목": "해석학의 엄밀화",
      "유형": "개념",
-     "경로": "기여인물"
+     "경로": "본문"
     },
     {
      "슬러그": "concept-analysis-rigor-advanced",
      "제목": "해석학의 엄밀화 (확장편)",
      "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "person-jacobi",
-     "제목": "카를 구스타프 야코프 야코비",
-     "유형": "인물",
      "경로": "본문"
     },
     {
-     "슬러그": "person-klein",
-     "제목": "펠릭스 클라인",
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
      "유형": "인물",
-     "경로": "본문"
+     "경로": "관련일화"
     },
     {
-     "슬러그": "person-kronecker",
-     "제목": "레오폴트 크로네커",
+     "슬러그": "person-dirichlet",
+     "제목": "페터 구스타프 르죈 디리클레",
      "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-kummer",
-     "제목": "에른스트 쿠머",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
-   "person-klein": [
-    {
-     "슬러그": "concept-analysis-rigor-advanced",
-     "제목": "해석학의 엄밀화 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-analytic-geometry-advanced",
-     "제목": "해석기하 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "person-riemann",
-     "제목": "베른하르트 리만",
-     "유형": "인물",
-     "경로": "본문"
+     "경로": "관련일화"
     }
    ],
    "person-kronecker": [
@@ -28813,98 +29772,6 @@
      "경로": "관련일화"
     }
    ],
-   "person-gauss": [
-    {
-     "슬러그": "concept-analytic-geometry-advanced",
-     "제목": "해석기하 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-complex-number",
-     "제목": "복소수",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-complex-number-advanced",
-     "제목": "복소수 (확장편)",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-normal-distribution",
-     "제목": "정규분포와 통계",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-probability-advanced",
-     "제목": "확률론 확장편",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-sequence-induction",
-     "제목": "수열과 수학적 귀납법",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-abel",
-     "제목": "닐스 헨리크 아벨",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-dedekind",
-     "제목": "리하르트 데데킨트",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-dirichlet",
-     "제목": "페터 구스타프 르죈 디리클레",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-heine",
-     "제목": "에두아르트 하이네",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-jacobi",
-     "제목": "카를 구스타프 야코프 야코비",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-laplace",
-     "제목": "피에르시몽 라플라스",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-legendre",
-     "제목": "아드리앵마리 르장드르",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-poincare",
-     "제목": "앙리 푸앵카레",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-riemann",
-     "제목": "베른하르트 리만",
-     "유형": "인물",
-     "경로": "관련인물"
-    }
-   ],
    "person-riemann": [
     {
      "슬러그": "concept-analytic-geometry-advanced",
@@ -28925,6 +29792,24 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dirichlet",
+     "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-jacobi",
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
@@ -28941,6 +29826,12 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-weierstrass",
+     "제목": "카를 바이어슈트라스",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-poincare": [
@@ -29075,10 +29966,22 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-logarithm-advanced",
+     "제목": "로그 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-de-moivre",
      "제목": "아브라암 드무아브르",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-galileo",
@@ -29091,38 +29994,6 @@
      "제목": "야코프 베르누이",
      "유형": "인물",
      "경로": "관련인물"
-    }
-   ],
-   "person-galileo": [
-    {
-     "슬러그": "concept-calculus-of-variations",
-     "제목": "변분법",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-differential-equation",
-     "제목": "미분방정식",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-cavalieri",
-     "제목": "보나벤투라 카발리에리",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-copernicus",
-     "제목": "니콜라우스 코페르니쿠스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-huygens",
-     "제목": "크리스티안 하위헌스",
-     "유형": "인물",
-     "경로": "본문"
     }
    ],
    "person-huygens": [
@@ -29151,6 +30022,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "episode-pascal-fermat-letters",
+     "제목": "파스칼–페르마 서신",
+     "유형": "일화",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-descartes",
      "제목": "르네 데카르트",
      "유형": "인물",
@@ -29165,6 +30042,12 @@
     {
      "슬러그": "person-galileo",
      "제목": "갈릴레오 갈릴레이",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-gregory",
+     "제목": "제임스 그레고리",
      "유형": "인물",
      "경로": "본문"
     },
@@ -29210,7 +30093,7 @@
      "슬러그": "concept-complex-number",
      "제목": "복소수",
      "유형": "개념",
-     "경로": "짝문서"
+     "경로": "후속개념"
     },
     {
      "슬러그": "concept-function",
@@ -29227,6 +30110,12 @@
     {
      "슬러그": "concept-logarithm-advanced",
      "제목": "로그 (확장편)",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
      "유형": "개념",
      "경로": "후속개념"
     },
@@ -29323,33 +30212,13 @@
      "경로": "관련인물"
     }
    ],
-   "person-gregory": [
+   "person-dalembert": [
     {
      "슬러그": "concept-complex-number-advanced",
      "제목": "복소수 (확장편)",
      "유형": "개념",
      "경로": "본문"
     },
-    {
-     "슬러그": "concept-fundamental-theorem",
-     "제목": "미적분학의 기본정리",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-series",
-     "제목": "무한급수",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "person-barrow",
-     "제목": "아이작 배로",
-     "유형": "인물",
-     "경로": "관련인물"
-    }
-   ],
-   "person-dalembert": [
     {
      "슬러그": "concept-differential-equation",
      "제목": "미분방정식",
@@ -29363,10 +30232,22 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-fourier",
      "제목": "조제프 푸리에",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-laplace",
+     "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-fourier": [
@@ -29387,6 +30268,12 @@
      "제목": "함수 개념",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-integration-advanced",
+     "제목": "적분법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-dalembert",
@@ -29413,98 +30300,24 @@
      "경로": "본문"
     }
    ],
-   "person-dirichlet": [
-    {
-     "슬러그": "concept-differential-equation-advanced",
-     "제목": "미분방정식 확장편",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "concept-function",
-     "제목": "함수 개념",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "episode-dedekind-nov24",
-     "제목": "1858년 11월 24일",
-     "유형": "일화",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-cauchy",
-     "제목": "오귀스탱루이 코시",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-dedekind",
-     "제목": "리하르트 데데킨트",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-fourier",
-     "제목": "조제프 푸리에",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-gauss",
-     "제목": "카를 프리드리히 가우스",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-heine",
-     "제목": "에두아르트 하이네",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-jacobi",
-     "제목": "카를 구스타프 야코프 야코비",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-kronecker",
-     "제목": "레오폴트 크로네커",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-kummer",
-     "제목": "에른스트 쿠머",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-legendre",
-     "제목": "아드리앵마리 르장드르",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-poincare",
-     "제목": "앙리 푸앵카레",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-riemann",
-     "제목": "베른하르트 리만",
-     "유형": "인물",
-     "경로": "관련인물"
-    }
-   ],
    "person-berkeley": [
     {
      "슬러그": "concept-differentiation",
      "제목": "미분법",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-differentiation-advanced",
+     "제목": "미분법 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-bayes",
+     "제목": "토마스 베이즈",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-halley",
@@ -29615,12 +30428,68 @@
      "경로": "본문"
     }
    ],
+   "concept-normal-distribution": [
+    {
+     "슬러그": "concept-integration",
+     "제목": "적분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-probability",
+     "제목": "확률론",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-probability-advanced",
+     "제목": "확률론 확장편",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-bayes",
+     "제목": "토마스 베이즈",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-de-moivre",
+     "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-laplace",
+     "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
    "person-saint-vincent": [
     {
      "슬러그": "concept-logarithm",
      "제목": "로그",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-logarithm-advanced",
+     "제목": "로그 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-cavalieri",
@@ -29631,6 +30500,62 @@
     {
      "슬러그": "person-wallis",
      "제목": "존 월리스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "concept-sequence-induction": [
+    {
+     "슬러그": "concept-logarithm",
+     "제목": "로그",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "episode-bernoulli-tomb",
+     "제목": "베르누이의 묘비",
+     "유형": "일화",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-de-moivre",
+     "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-napier",
+     "제목": "존 네이피어",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-saint-vincent",
+     "제목": "그레고리우스 드 생뱅상",
      "유형": "인물",
      "경로": "본문"
     }
@@ -29653,32 +30578,6 @@
      "제목": "바르톨로메우스 피티스쿠스",
      "유형": "인물",
      "경로": "본문"
-    }
-   ],
-   "concept-normal-distribution": [
-    {
-     "슬러그": "concept-probability",
-     "제목": "확률론",
-     "유형": "개념",
-     "경로": "후속개념"
-    },
-    {
-     "슬러그": "person-de-moivre",
-     "제목": "아브라암 드무아브르",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-gauss",
-     "제목": "카를 프리드리히 가우스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-laplace",
-     "제목": "피에르시몽 라플라스",
-     "유형": "인물",
-     "경로": "기여개념"
     }
    ],
    "person-legendre": [
@@ -29713,30 +30612,16 @@
      "경로": "본문"
     }
    ],
-   "concept-sequence-induction": [
+   "person-aryabhata": [
     {
-     "슬러그": "concept-series",
-     "제목": "무한급수",
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
      "유형": "개념",
-     "경로": "선행개념"
+     "경로": "본문"
     },
     {
-     "슬러그": "person-dedekind",
-     "제목": "리하르트 데데킨트",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-pascal",
-     "제목": "블레즈 파스칼",
-     "유형": "인물",
-     "경로": "기여개념"
-    }
-   ],
-   "person-madhava": [
-    {
-     "슬러그": "concept-series",
-     "제목": "무한급수",
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
      "유형": "개념",
      "경로": "기여인물"
     },
@@ -29744,7 +30629,13 @@
      "슬러그": "concept-trigonometry-advanced",
      "제목": "삼각법 (확장편)",
      "유형": "개념",
-     "경로": "기여인물"
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-nicomachus",
+     "제목": "게라사의 니코마코스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-oresme": [
@@ -29787,6 +30678,18 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "person-cauchy",
+     "제목": "오귀스탱루이 코시",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-jacobi",
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
@@ -29797,6 +30700,12 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-weierstrass",
+     "제목": "카를 바이어슈트라스",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "concept-trigonometry-advanced": [
@@ -29837,104 +30746,6 @@
      "경로": "기여개념"
     }
    ],
-   "person-aryabhata": [
-    {
-     "슬러그": "concept-trigonometry",
-     "제목": "삼각법",
-     "유형": "개념",
-     "경로": "기여인물"
-    }
-   ],
-   "person-pitiscus": [
-    {
-     "슬러그": "concept-trigonometry",
-     "제목": "삼각법",
-     "유형": "개념",
-     "경로": "기여인물"
-    }
-   ],
-   "concept-trigonometry": [
-    {
-     "슬러그": "concept-trigonometry-advanced",
-     "제목": "삼각법 (확장편)",
-     "유형": "개념",
-     "경로": "선행개념"
-    },
-    {
-     "슬러그": "person-al-tusi",
-     "제목": "나시르 알딘 알투시",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-aryabhata",
-     "제목": "아리아바타",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-hipparchus",
-     "제목": "히파르코스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-menelaus",
-     "제목": "알렉산드리아의 메넬라오스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-pitiscus",
-     "제목": "바르톨로메우스 피티스쿠스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-ptolemy",
-     "제목": "클라우디오스 프톨레마이오스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-regiomontanus",
-     "제목": "레기오몬타누스",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
-   "person-tartaglia": [
-    {
-     "슬러그": "person-abel",
-     "제목": "닐스 헨리크 아벨",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-archimedes",
-     "제목": "아르키메데스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-cardano",
-     "제목": "지롤라모 카르다노",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-euclid",
-     "제목": "유클리드",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-galileo",
-     "제목": "갈릴레오 갈릴레이",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "person-jacobi": [
     {
      "슬러그": "person-abel",
@@ -29945,6 +30756,12 @@
     {
      "슬러그": "person-dirichlet",
      "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -30034,15 +30851,35 @@
      "슬러그": "person-johann-bernoulli",
      "제목": "요한 베르누이",
      "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "episode-prague-1834": [
+    {
+     "슬러그": "person-bolzano",
+     "제목": "베른하르트 볼차노",
+     "유형": "인물",
+     "경로": "관련일화"
+    },
+    {
+     "슬러그": "person-cauchy",
+     "제목": "오귀스탱루이 코시",
+     "유형": "인물",
      "경로": "관련일화"
     }
    ],
-   "episode-namdaemun-1947": [
+   "episode-cantor-letter-1877": [
     {
-     "슬러그": "person-bayes",
-     "제목": "토마스 베이즈",
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
      "유형": "인물",
-     "경로": "본문"
+     "경로": "관련일화"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련일화"
     }
    ],
    "person-kummer": [
@@ -30079,28 +30916,6 @@
     {
      "슬러그": "person-weierstrass",
      "제목": "카를 바이어슈트라스",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
-   "episode-dedekind-nov24": [
-    {
-     "슬러그": "person-dirichlet",
-     "제목": "페터 구스타프 르죈 디리클레",
-     "유형": "인물",
-     "경로": "관련일화"
-    }
-   ],
-   "episode-koenigsberg-1930": [
-    {
-     "슬러그": "person-godel",
-     "제목": "쿠르트 괴델",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-hilbert",
-     "제목": "다비트 힐베르트",
      "유형": "인물",
      "경로": "본문"
     }

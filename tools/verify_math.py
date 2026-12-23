@@ -65,7 +65,7 @@
   python tools/verify_math.py              # 전체
   python tools/verify_math.py <슬러그>...   # 일부
   python tools/verify_math.py --backlog    # 백로그만 출력 (위키링크 + 발전단계 인물)
-  python tools/verify_math.py --symmetry   # frontmatter 상호참조 대칭 보고 (게이트 아님)
+  python tools/verify_math.py --symmetry   # frontmatter 상호참조 대칭만 보기 (전체 실행에서는 게이트)
 
 ■ 백로그 채널이 둘인 이유 (2026-08-29)
 
@@ -182,7 +182,7 @@ def audit_contrib():
       (MATH_PIPELINE §검색: 제목·요약·태그·별칭·분야·교과·발전단계.변화·기여인물).
       그래서 인물이 "이 개념에 기여했다" 고 선언해 놓고 개념 쪽이 그를 안 적으면
       **그 이름으로 개념을 찾을 수 없다.** 반대 방향(개념이 인물을 적었는데 인물이
-      개념을 안 적음)은 검색에 영향이 없어 `--symmetry` 보고로만 둔다.
+      개념을 안 적음)은 검색에 영향이 없어 `collect_symmetry` 가 따로 잰다.
 
       실측: 2026-09-04 에 이 방향이 21건이었다. 하나씩 근거를 보고 14건은 채우고
       7건은 선언을 뺐다 — 「관련이 있다」와 「기여했다」가 섞여 있었기 때문이다
@@ -427,10 +427,13 @@ def collect_stage_people(only=None):
 #
 # (출처유형 또는 None=전체, 출처필드, 역방향필드)
 SYM_PAIRS = [
-    (None,   "기여인물", "기여개념"),
+    # 세기.기여인물 은 「그 세기의 인물」이라 인물.기여개념 과 뜻이 다르다 → 개념만 잰다
+    ("개념", "기여인물", "기여개념"),
     (None,   "기여개념", "기여인물"),
+    # 선행 = 먼저 읽어야 하는 것(강한 관계) → 그쪽 후속에도 있어야 한다.
+    # 후속 = 다음에 읽을 만한 것(약한 관계) → 역방향을 요구하지 않는다. 요구하면
+    # 「해석학의 엄밀화」 이해편이 확장편 여섯을 선행으로 떠안는다(2026-12-23).
     (None,   "선행개념", "후속개념"),
-    (None,   "후속개념", "선행개념"),
     ("일화", "관련인물", "관련일화"),
     ("인물", "관련일화", "관련인물"),
     ("인물", "관련인물", "관련인물"),
@@ -439,7 +442,7 @@ SYM_PAIRS = [
 
 
 def collect_symmetry():
-    """단방향으로만 걸린 상호참조. (게이트가 아니라 보고다 — 이유는 print 쪽 주석)"""
+    """단방향으로만 걸린 상호참조. 2026-12-23 에 0으로 줄인 뒤 전체 실행의 게이트가 됐다."""
     fms = {}
     for slug, path in M.iter_notes():
         try:
@@ -493,14 +496,13 @@ def print_stage_backlog(pending, where, limit=40, wiki_pending=None):
 
 
 def print_symmetry(holes):
-    # 게이트로 만들지 않는 이유: 2026-08-29 첫 실측이 130건이었다.
-    # 하한 없는 검사기를 에러로 켜면 그날로 아무도 못 돌린다(LESSONS
-    # "항상 실패하는 검사기는 게이트가 아니다"). 먼저 재고, 줄인 뒤에 켠다.
+    # 2026-08-29 첫 실측이 130건이라 보고로만 두었다가(LESSONS "항상 실패하는
+    # 검사기는 게이트가 아니다"), 2026-12-23 에 0으로 줄이고 게이트로 켰다.
     if not holes:
         print("frontmatter 상호참조 대칭 — 구멍 없음.")
         return
     by = Counter("%s → 역방향 %s" % (s, d) for _, s, _, d in holes)
-    print("\n── frontmatter 상호참조 — 단방향 %d건 (보고이며 게이트가 아니다) ──" % len(holes))
+    print("\n── frontmatter 상호참조 — 단방향 %d건 (전체 실행의 게이트) ──" % len(holes))
     for k, c in by.most_common():
         print("  %3d건  %s" % (c, k))
     print("\n   상세(앞 25건):")
@@ -578,7 +580,13 @@ def main():
     sp, sw = collect_stage_people({s for s, _ in notes})
     print_stage_backlog(sp, sw, wiki_pending=pending)
 
-    return 1 if fail else 0
+    # 일부만 돌릴 때는 재지 않는다 — 전체를 봐야 판정되는 검사다
+    holes = [] if args else collect_symmetry()
+    if holes:
+        print_symmetry(holes)
+        print("FAIL  상호참조 단방향 %d건 — 상대 노트의 역방향 필드를 채우거나 이쪽 선언을 뺀다" % len(holes))
+
+    return 1 if fail or holes else 0
 
 
 if __name__ == "__main__":

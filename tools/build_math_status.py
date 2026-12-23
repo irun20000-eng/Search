@@ -146,7 +146,7 @@ def render(m):
     A("| 호명(`발전단계[].인물`) | %d | %d | %s |"
       % (len(m["stage"]), sum(m["stage"].values()), top(m["stage"])))
     A("")
-    A("### frontmatter 상호참조 — 단방향 %d건 (보고이며 게이트가 아니다)" % len(m["holes"]))
+    A("### frontmatter 상호참조 — 단방향 %d건 (전체 검사의 게이트)" % len(m["holes"]))
     A("")
     by = collections.Counter("`%s` → 역방향 `%s`" % (s, d) for _, s, _, d in m["holes"])
     if by:

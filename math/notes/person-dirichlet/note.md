@@ -18,7 +18,7 @@
   출생지: 뒤렌 (당시 프랑스 제1제국, 뒤에 프로이센)
 
 기여개념: [concept-function, concept-differential-equation-advanced]
-관련인물: [person-dedekind, person-fourier, person-cauchy, person-gauss]
+관련인물: [person-dedekind, person-fourier, person-cauchy, person-gauss, person-heine, person-riemann]
 관련일화: [episode-dedekind-nov24]
 
 이미지:
@@ -79,7 +79,7 @@
 - **같은 이유로 박사학위도 못 받아** 대학이 **명예박사**로 우회해 줬다[1][2].
 - 베를린에서 **의무인 라틴어 강의를 20년 미뤘다**[2]. 그동안 **온전한 교수 권리가 없었다**[2].
 - 그런데 그는 **독일에서 처음으로 정수론을 강의한 교수**다[2].
-- **1855년 가우스가 죽자 그 자리를 이었다**[1][2].
+- **1855년 [[카를 프리드리히 가우스|가우스]]가 죽자 그 자리를 이었다**[1][2].
 
 ## 1. 프랑스에서 태어난 프로이센 사람
 
