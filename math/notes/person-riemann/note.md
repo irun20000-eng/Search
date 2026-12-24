@@ -18,7 +18,7 @@
   출생지: 하노버 브레젤렌츠
 
 기여개념: [concept-integration, concept-complex-number-advanced, concept-analytic-geometry-advanced]
-관련인물: [person-dirichlet, person-dedekind, person-weierstrass, person-gauss]
+관련인물: [person-dirichlet, person-dedekind, person-weierstrass, person-gauss, person-beltrami]
 
 이미지:
   - 파일: assets/portraits/riemann-1863.webp
