@@ -43,7 +43,7 @@
     출처: 8
 선행개념: [concept-probability]
 후속개념: []
-기여인물: [person-de-moivre, person-gauss, person-laplace]
+기여인물: [person-de-moivre, person-gauss, person-laplace, person-fisher]
 이미지:
   - 파일: assets/figures/quetelet-chest-normal.svg
     출처: 직접 제작 (도수는 스티글러 2019의 표)

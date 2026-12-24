@@ -18,7 +18,7 @@
   출생지: 잉글랜드 런던
 
 기여개념: [concept-probability-advanced, concept-differentiation-advanced]
-관련인물: [person-laplace, person-de-moivre]
+관련인물: [person-laplace, person-de-moivre, person-fisher]
 
 이미지:
   - 파일: assets/figures/bayes-nothing-in-his-name-while-alive.svg
