@@ -1200,6 +1200,9 @@
    "기여개념": [
     "concept-non-euclidean-geometry"
    ],
+   "관련인물": [
+    "person-saccheri"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/euclid-book2-square-cut.svg",
@@ -4393,6 +4396,9 @@
    },
    "기여개념": [
     "concept-non-euclidean-geometry"
+   ],
+   "관련인물": [
+    "person-saccheri"
    ],
    "이미지": [
     {
@@ -13619,6 +13625,131 @@
   },
   {
    "유형": "인물",
+   "제목": "조반니 지롤라모 사케리",
+   "슬러그": "person-saccheri",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "사케리",
+    "지롤라모 사케리",
+    "조반니 사케리",
+    "제롤라모 사케리",
+    "Girolamo Saccheri",
+    "Giovanni Saccheri",
+    "Giovanni Girolamo Saccheri",
+    "Saccheri",
+    "사케리 사각형",
+    "사케리 사변형"
+   ],
+   "볼트파일명": "인물_사케리",
+   "세기": [
+    17,
+    18
+   ],
+   "분야": [
+    "기하학",
+    "논리학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "평행선 약속을 증명하려고 그 반대를 가정한 이탈리아 예수회 신부. 밑변 1에 높이 1인 사각형 하나로 그가 들어간 세계의 길이를 재고, 모순이라고 여긴 두 자리가 왜 모순이 아니었는지 본다. 19세기에 거의 잊혔다가 책이 나온 지 156년 만에 다시 알려진 사정도 적는다.",
+   "태그": [
+    "수학사",
+    "사케리",
+    "평행선 공준",
+    "비유클리드 기하",
+    "귀류법",
+    "사케리 사각형",
+    "유클리드",
+    "예수회",
+    "벨트라미",
+    "18세기"
+   ],
+   "생몰": {
+    "출생": 1667,
+    "사망": 1733,
+    "출생지": "제노바 공화국 산레모"
+   },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
+   "관련인물": [
+    "person-euclid",
+    "person-khayyam",
+    "person-lambert",
+    "person-legendre"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/saccheri-three-quadrilaterals.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "밑변의 양 끝에 길이가 같은 수선을 세우고 위 끝을 이은 사각형 셋이 나란히 있다. 왼쪽은 둔각 가정으로 위의 두 각이 약 114.7도이고 옆 변이 바깥으로 부풀었다. 가운데는 직각 가정으로 위의 두 각이 90도인 직사각형이다. 오른쪽은 예각 가정으로 위의 두 각이 약 61.5도이고 윗변이 아래로 처졌다. 세 사각형 모두 밑변이 1, 높이가 1이다."
+    },
+    {
+     "파일": "assets/figures/saccheri-three-lengths.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "밑변 AB 위에 높이 1인 수선 둘이 서 있고, 위의 두 끝 C와 D를 잇는 선이 둘이다. 푸른 선은 곧은 윗변이고 갈색 선은 밑변에서 높이가 모두 1인 점을 이은 곡선으로 더 위에 있다. 오른쪽 막대는 길이를 견준다. 밑변은 1, 곧은 윗변은 약 1.472, 높이가 같은 곡선은 약 1.543이다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "지롤라모 사케리, Euclides ab omni naevo vindicatus(1733), 홀스테드의 라틴어 · 영어 대역본(1920) — 명제 1~39, 차례를 대신한 요약, 명제 39의 덧붙임, 옮긴이의 머리말",
+     "URL": "https://archive.org/details/girolamosacceri00saccuoft",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "빈첸초 데 리시, Saccheri, Giovanni Girolamo, Il Contributo italiano alla storia del Pensiero: Scienze, 트레카니, 2013 — 명제별 풀이, 두 반박의 평가, 책이 알려진 길",
+     "URL": "https://www.treccani.it/enciclopedia/giovanni-girolamo-saccheri_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Scienze)/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor History of Mathematics, Giovanni Girolamo Saccheri — 생애, 토리노와 파비아, 책의 허가 날짜, 세 가정",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Saccheri/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "클라라 실비아 로에로, Saccheri, Girolamo, Dizionario Biografico degli Italiani, 트레카니, 2017 — 집안, 기억력과 체스, 『증명 논리학』의 추론법, 대학의 봉급",
+     "URL": "https://www.treccani.it/enciclopedia/girolamo-saccheri_(Dizionario-Biografico)/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "알도 브리갈리아, Saccheri vu par Corrado Segre en Italie et par Mansion et Bosmans en Belgique, 2010 — 망가노티와 벨트라미, 1889년 글의 대목",
+     "URL": "https://www.persee.fr/doc/barb_0001-4141_2010_num_21_1_28685",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Johann Heinrich Lambert's memoir Theorie der Parallellinien: A review with commentary, arXiv 2602.08420 — 클뤼겔의 1763년 논문, 사케리의 정리, 책을 보고 죽었는지 모른다는 것",
+     "URL": "https://arxiv.org/html/2602.08420v2",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "The Galileo Project(라이스 대학교), Saccheri, Giovanni Girolamo — 직업과 후원, 주교 자리 이야기에 근거가 없다는 것",
+     "URL": "https://galileo.library.rice.edu/Catalog/NewFiles/saccheri.html",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-saccheri/note.md",
+   "세기전체": [
+    17,
+    18
+   ],
+   "자수": 6500,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "그레고리우스 드 생뱅상",
    "슬러그": "person-saint-vincent",
    "날짜": "2026-09-03",
@@ -15008,7 +15139,9 @@
     "person-khayyam",
     "person-gauss",
     "person-legendre",
-    "person-klein"
+    "person-klein",
+    "person-saccheri",
+    "person-lambert"
    ],
    "이미지": [
     {
@@ -15987,7 +16120,8 @@
    ],
    "관련인물": [
     "person-lagrange",
-    "person-jakob-bernoulli"
+    "person-jakob-bernoulli",
+    "person-lambert"
    ],
    "이미지": [
     {
@@ -16279,7 +16413,8 @@
     "person-abel",
     "person-heine",
     "person-riemann",
-    "person-germain"
+    "person-germain",
+    "person-lambert"
    ],
    "이미지": [
     {
@@ -16751,6 +16886,129 @@
   },
   {
    "유형": "인물",
+   "제목": "요한 하인리히 람베르트",
+   "슬러그": "person-lambert",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "람베르트",
+    "요한 람베르트",
+    "램버트",
+    "Johann Heinrich Lambert",
+    "J. H. Lambert",
+    "Lambert",
+    "람베르트 사각형",
+    "원주율의 무리수 증명"
+   ],
+   "볼트파일명": "인물_람베르트",
+   "세기": [
+    18
+   ],
+   "분야": [
+    "기하학",
+    "해석학",
+    "수론"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "기하",
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "삼각형의 모자란 각이 넓이처럼 더해진다는 것을 보인 재단사의 아들. 큰 삼각형을 넷으로 잘라 각을 셈하고, 상상의 구와 각으로 재는 길이로 간다. 원주율이 분수가 아니라는 증명을 처음 자세히 적은 사람이기도 하다. 그 증명에 빈틈이 있었는지도 따진다.",
+   "태그": [
+    "수학사",
+    "람베르트",
+    "평행선 공준",
+    "비유클리드 기하",
+    "삼각형의 내각",
+    "원주율",
+    "무리수",
+    "연분수",
+    "탄젠트",
+    "18세기"
+   ],
+   "생몰": {
+    "출생": 1728,
+    "사망": 1777,
+    "출생지": "뮐루즈"
+   },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
+   "관련인물": [
+    "person-saccheri",
+    "person-euler",
+    "person-legendre",
+    "person-gauss"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/lambert-defects-add-up.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "변이 안으로 휜 정삼각형이 네 조각으로 나뉘어 있다. 큰 삼각형의 세 변 한가운데를 이어 가운데에 작은 삼각형이 있다. 모자란 각은 가운데 조각이 약 9.5도, 모서리의 세 조각이 저마다 약 11.8도이고, 모두 더하면 큰 삼각형의 모자란 각 45도가 된다."
+    },
+    {
+     "파일": "assets/figures/lambert-angle-sum-area.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "가로축은 삼각형의 넓이, 세로축은 세 각의 합이다. 세 직선이 넓이 0, 180도인 점에서 갈라진다. 공 위에서는 위로 올라가 넓이가 파이일 때 360도가 되고, 유클리드의 평면에서는 180도 그대로다. 상상의 구에서는 아래로 내려가 넓이가 파이일 때 0도가 된다. 공의 8분의 1은 270도, 한 각이 45도인 정삼각형은 135도에 점이 찍혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "요한 하인리히 람베르트, 「평행선 이론」(1766년에 씀), 슈테켈 · 엥겔의 1895년 자료집에 다시 실린 독일어 원문 — 20절의 원, 79~82절의 절대 자와 넓이와 상상의 구, 84~88절의 마지막 시도",
+     "URL": "https://www.kuttaka.org/~JHL/L1786a.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "Johann Heinrich Lambert's memoir Theorie der Parallellinien: A review with commentary, arXiv 2602.08420 — 절마다의 풀이, 클뤼겔의 논문, 가우스의 1816년 편지",
+     "URL": "https://arxiv.org/html/2602.08420v2",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "파울 슈테켈 · 프리드리히 엥겔, Die Theorie der Parallellinien von Euklid bis auf Gauss, 1895 — 람베르트 편의 머리말, 1766년 9월에 썼고 1786년 유고에서 펴냈다는 것",
+     "URL": "https://archive.org/details/theoriederparall00stac",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "드니 뢰젤, Lambert's proof of the irrationality of Pi: Context and translation, HAL, 2020 — 1767년에 읽은 논문의 영역(37~51절, 89~91절), 날짜의 혼동, 증명의 빈틈에 관한 주",
+     "URL": "https://hal.science/hal-02984214",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor History of Mathematics, Johann Heinrich Lambert — 생애, 베를린 학술원, 원주율 증명을 완전하다고 보는 연구",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Lambert/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "프리드리히 바우어, Johann Heinrich Lambert (1728 bis 1777), Akademie Aktuell 1/2006, 바이에른 학술원 — 1761 · 1767 · 1768년, 프링스하임의 평가, 지도 투영법",
+     "URL": "https://badw.de/fileadmin/pub/akademieAktuell/2006/16/06_Bauer.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "빈첸초 데 리시, Saccheri, Giovanni Girolamo, 트레카니, 2013 — 클뤼겔의 논문을 거친 사케리와의 이어짐",
+     "URL": "https://www.treccani.it/enciclopedia/giovanni-girolamo-saccheri_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Scienze)/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-lambert/note.md",
+   "세기전체": [
+    18
+   ],
+   "자수": 7023,
+   "시각화": 6
+  },
+  {
+   "유형": "인물",
    "제목": "피에르시몽 라플라스",
    "슬러그": "person-laplace",
    "날짜": "2026-08-21",
@@ -16944,7 +17202,9 @@
     "concept-non-euclidean-geometry"
    ],
    "관련인물": [
-    "person-germain"
+    "person-germain",
+    "person-saccheri",
+    "person-lambert"
    ],
    "이미지": [
     {
@@ -21761,6 +22021,7 @@
     "person-newton",
     "person-pascal",
     "person-pitiscus",
+    "person-saccheri",
     "person-saint-vincent",
     "person-stevin",
     "person-wallis"
@@ -21803,10 +22064,12 @@
     "person-jakob-bernoulli",
     "person-johann-bernoulli",
     "person-lagrange",
+    "person-lambert",
     "person-laplace",
     "person-legendre",
     "person-leibniz",
-    "person-newton"
+    "person-newton",
+    "person-saccheri"
    ],
    "19": [
     "century-19c",
@@ -22035,6 +22298,7 @@
     "person-jakob-bernoulli",
     "person-kovalevskaya",
     "person-lagrange",
+    "person-lambert",
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
@@ -22146,6 +22410,7 @@
     "person-kepler",
     "person-khayyam",
     "person-klein",
+    "person-lambert",
     "person-legendre",
     "person-menelaus",
     "person-nam-byeong-gil",
@@ -22154,6 +22419,7 @@
     "person-qin-jiushao",
     "person-recorde",
     "person-riemann",
+    "person-saccheri",
     "person-saint-vincent",
     "person-tartaglia",
     "person-theon"
@@ -22166,6 +22432,7 @@
     "person-brahmagupta",
     "person-euclid",
     "person-fibonacci",
+    "person-lambert",
     "person-qin-jiushao",
     "person-riemann"
    ],
@@ -22268,7 +22535,8 @@
     "episode-koenigsberg-1930",
     "person-bolzano",
     "person-godel",
-    "person-leibniz"
+    "person-leibniz",
+    "person-saccheri"
    ],
    "측도론": [
     "century-20c",
@@ -22512,8 +22780,10 @@
     "person-eratosthenes",
     "person-euclid",
     "person-hong-jeong-ha",
+    "person-lambert",
     "person-nam-byeong-gil",
-    "person-qin-jiushao"
+    "person-qin-jiushao",
+    "person-saccheri"
    ],
    "공통수학1": [
     "concept-algebra-notation",
@@ -22577,9 +22847,11 @@
     "person-euclid",
     "person-galileo",
     "person-klein",
+    "person-lambert",
     "person-liu-hui",
     "person-noether",
     "person-oresme",
+    "person-saccheri",
     "person-turing",
     "person-zhao-shuang"
    ],
@@ -22598,11 +22870,13 @@
     "person-kepler",
     "person-khayyam",
     "person-klein",
+    "person-lambert",
     "person-menelaus",
     "person-nam-byeong-gil",
     "person-pappus",
     "person-poincare",
     "person-riemann",
+    "person-saccheri",
     "person-theon"
    ],
    "미적분Ⅱ": [
@@ -22632,6 +22906,7 @@
     "person-germain",
     "person-hipparchus",
     "person-hong-jeong-ha",
+    "person-lambert",
     "person-legendre",
     "person-pitiscus",
     "person-ptolemy",
@@ -22812,6 +23087,7 @@
     "person-kronecker",
     "person-kummer",
     "person-lagrange",
+    "person-lambert",
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
@@ -22834,6 +23110,7 @@
     "person-recorde",
     "person-regiomontanus",
     "person-riemann",
+    "person-saccheri",
     "person-saint-vincent",
     "person-stevin",
     "person-tartaglia",
@@ -22961,6 +23238,7 @@
     "person-kronecker",
     "person-kummer",
     "person-lagrange",
+    "person-lambert",
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
@@ -22983,6 +23261,7 @@
     "person-recorde",
     "person-regiomontanus",
     "person-riemann",
+    "person-saccheri",
     "person-saint-vincent",
     "person-stevin",
     "person-tartaglia",
@@ -23098,6 +23377,7 @@
     "person-archimedes",
     "person-aryabhata",
     "person-gregory",
+    "person-lambert",
     "person-madhava",
     "person-viete",
     "person-zhang-heng",
@@ -23317,10 +23597,12 @@
     "person-hong-jeong-ha",
     "person-johann-bernoulli",
     "person-lagrange",
+    "person-lambert",
     "person-laplace",
     "person-legendre",
     "person-leibniz",
-    "person-newton"
+    "person-newton",
+    "person-saccheri"
    ],
    "계몽주의": [
     "century-18c"
@@ -23705,6 +23987,7 @@
    "유클리드": [
     "century-bc3",
     "person-euclid",
+    "person-saccheri",
     "person-tartaglia",
     "person-theon"
    ],
@@ -24155,17 +24438,23 @@
     "concept-matrix"
    ],
    "비유클리드 기하": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-lambert",
+    "person-saccheri"
    ],
    "평행선 공준": [
     "concept-non-euclidean-geometry",
-    "person-khayyam"
+    "person-khayyam",
+    "person-lambert",
+    "person-saccheri"
    ],
    "사케리": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-saccheri"
    ],
    "람베르트": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-lambert"
    ],
    "보여이": [
     "concept-non-euclidean-geometry",
@@ -24178,13 +24467,15 @@
     "concept-non-euclidean-geometry"
    ],
    "벨트라미": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-saccheri"
    ],
    "원판 모형": [
     "concept-non-euclidean-geometry"
    ],
    "삼각형의 내각": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-lambert"
    ],
    "통계": [
     "concept-normal-distribution",
@@ -24325,6 +24616,7 @@
    ],
    "귀류법": [
     "concept-sets-propositions",
+    "person-saccheri",
     "person-turing"
    ],
    "사인": [
@@ -24334,7 +24626,8 @@
     "concept-trigonometry"
    ],
    "탄젠트": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "person-lambert"
    ],
    "현의 표": [
     "concept-trigonometry",
@@ -25215,7 +25508,8 @@
     "person-khayyam"
    ],
    "사케리 사각형": [
-    "person-khayyam"
+    "person-khayyam",
+    "person-saccheri"
    ],
    "잘랄리 달력": [
     "person-khayyam"
@@ -25308,6 +25602,12 @@
    ],
    "에콜폴리테크니크": [
     "person-lagrange"
+   ],
+   "무리수": [
+    "person-lambert"
+   ],
+   "연분수": [
+    "person-lambert"
    ],
    "천체역학": [
     "person-laplace"
@@ -25647,6 +25947,7 @@
     "person-riemann"
    ],
    "예수회": [
+    "person-saccheri",
     "person-saint-vincent"
    ],
    "원적문제": [
@@ -25860,7 +26161,8 @@
    ],
    "person-euclid": [
     "century-bc3",
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-saccheri"
    ],
    "person-descartes": [
     "concept-algebra-notation",
@@ -26007,6 +26309,7 @@
     "person-dirichlet",
     "person-germain",
     "person-heine",
+    "person-lambert",
     "person-laplace",
     "person-riemann"
    ],
@@ -26058,7 +26361,8 @@
     "concept-sets-propositions",
     "concept-trigonometry",
     "person-jakob-bernoulli",
-    "person-lagrange"
+    "person-lagrange",
+    "person-lambert"
    ],
    "person-jakob-bernoulli": [
     "concept-calculus-of-variations",
@@ -26315,15 +26619,29 @@
     "concept-matrix"
    ],
    "person-khayyam": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-saccheri"
+   ],
+   "person-lambert": [
+    "concept-non-euclidean-geometry",
+    "person-euler",
+    "person-gauss",
+    "person-legendre",
+    "person-saccheri"
    ],
    "person-legendre": [
     "concept-non-euclidean-geometry",
     "concept-probability-advanced",
-    "person-germain"
+    "person-germain",
+    "person-lambert",
+    "person-saccheri"
    ],
-   "람베르트": [
-    "concept-non-euclidean-geometry"
+   "person-saccheri": [
+    "concept-non-euclidean-geometry",
+    "person-euclid",
+    "person-khayyam",
+    "person-lambert",
+    "person-legendre"
    ],
    "로바쳅스키": [
     "concept-non-euclidean-geometry"
@@ -26332,9 +26650,6 @@
     "concept-non-euclidean-geometry"
    ],
    "보여이": [
-    "concept-non-euclidean-geometry"
-   ],
-   "사케리": [
     "concept-non-euclidean-geometry"
    ],
    "person-fisher": [
@@ -28250,6 +28565,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-saccheri",
+     "제목": "조반니 지롤라모 사케리",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-tartaglia",
      "제목": "니콜로 타르탈리아",
      "유형": "인물",
@@ -30112,6 +30433,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-lambert",
+     "제목": "요한 하인리히 람베르트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-laplace",
      "제목": "피에르시몽 라플라스",
      "유형": "인물",
@@ -31420,6 +31747,12 @@
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-lambert",
+     "제목": "요한 하인리히 람베르트",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-laplace",
@@ -33978,6 +34311,12 @@
      "제목": "피사의 레오나르도",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-saccheri",
+     "제목": "조반니 지롤라모 사케리",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-eratosthenes": [
@@ -35490,6 +35829,82 @@
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-lambert",
+     "제목": "요한 하인리히 람베르트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-saccheri",
+     "제목": "조반니 지롤라모 사케리",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-saccheri": [
+    {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-lambert",
+     "제목": "요한 하인리히 람베르트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-lambert": [
+    {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-saccheri",
+     "제목": "조반니 지롤라모 사케리",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-fisher": [
@@ -35850,8 +36265,20 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-lambert",
+     "제목": "요한 하인리히 람베르트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-legendre",
      "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-saccheri",
+     "제목": "조반니 지롤라모 사케리",
      "유형": "인물",
      "경로": "기여개념"
     }
@@ -36938,6 +37365,17 @@
   "조제프 루이 라그랑주": "person-lagrange",
   "조제프루이 라그랑주": "person-lagrange",
   "해석 역학": "person-lagrange",
+  "J. H. Lambert": "person-lambert",
+  "Johann Heinrich Lambert": "person-lambert",
+  "Lambert": "person-lambert",
+  "person-lambert": "person-lambert",
+  "람베르트": "person-lambert",
+  "람베르트 사각형": "person-lambert",
+  "램버트": "person-lambert",
+  "요한 람베르트": "person-lambert",
+  "요한 하인리히 람베르트": "person-lambert",
+  "원주율의 무리수 증명": "person-lambert",
+  "인물_람베르트": "person-lambert",
   "Laplace": "person-laplace",
   "Pierre-Simon Laplace": "person-laplace",
   "person-laplace": "person-laplace",
@@ -37128,6 +37566,19 @@
   "베른하르트 리만": "person-riemann",
   "베른하르트리만": "person-riemann",
   "인물_베른하르트 리만": "person-riemann",
+  "Giovanni Girolamo Saccheri": "person-saccheri",
+  "Giovanni Saccheri": "person-saccheri",
+  "Girolamo Saccheri": "person-saccheri",
+  "Saccheri": "person-saccheri",
+  "person-saccheri": "person-saccheri",
+  "사케리": "person-saccheri",
+  "사케리 사각형": "person-saccheri",
+  "사케리 사변형": "person-saccheri",
+  "인물_사케리": "person-saccheri",
+  "제롤라모 사케리": "person-saccheri",
+  "조반니 사케리": "person-saccheri",
+  "조반니 지롤라모 사케리": "person-saccheri",
+  "지롤라모 사케리": "person-saccheri",
   "Gregoire de Saint-Vincent": "person-saint-vincent",
   "Gregory of Saint-Vincent": "person-saint-vincent",
   "Saint-Vincent": "person-saint-vincent",

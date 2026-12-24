@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" role="img" aria-label="가로축은 삼각형의 넓이, 세로축은 세 각의 합이다. 세 직선이 넓이 0, 180도인 점에서 갈라진다. 공 위에서는 위로 올라가 넓이가 파이일 때 360도가 되고, 유클리드의 평면에서는 180도 그대로다. 상상의 구에서는 아래로 내려가 넓이가 파이일 때 0도가 된다. 공의 8분의 1은 270도, 한 각이 45도인 정삼각형은 135도에 점이 찍혀 있다.">
+  <rect width="680" height="460" fill="#FFFDF7"/>
+  <text x="28.0" y="34.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">넓이가 커지면 세 각의 합은</text>
+  <line x1="90.0" y1="400.0" x2="470.0" y2="400.0" stroke="#221E18" stroke-width="1.4"/>
+  <line x1="90.0" y1="400.0" x2="90.0" y2="66.0" stroke="#221E18" stroke-width="1.4"/>
+  <line x1="84.0" y1="400.0" x2="90.0" y2="400.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="78.0" y="405.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="end">0도</text>
+  <line x1="84.0" y1="320.0" x2="90.0" y2="320.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="78.0" y="325.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="end">90도</text>
+  <line x1="84.0" y1="240.0" x2="90.0" y2="240.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="78.0" y="245.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="end">180도</text>
+  <line x1="84.0" y1="160.0" x2="90.0" y2="160.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="78.0" y="165.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="end">270도</text>
+  <line x1="84.0" y1="80.0" x2="90.0" y2="80.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="78.0" y="85.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="end">360도</text>
+  <line x1="270.0" y1="400.0" x2="270.0" y2="406.0" stroke="#221E18" stroke-width="1.4"/>
+  <line x1="450.0" y1="400.0" x2="450.0" y2="406.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="270.0" y="426.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">π/2</text>
+  <text x="450.0" y="426.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">π</text>
+  <text x="484.0" y="426.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#6B6152" text-anchor="start">넓이</text>
+  <line x1="90.0" y1="240.0" x2="450.0" y2="80.0" stroke="#3F6B7D" stroke-width="2.6"/>
+  <line x1="90.0" y1="240.0" x2="450.0" y2="240.0" stroke="#221E18" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <line x1="90.0" y1="240.0" x2="450.0" y2="400.0" stroke="#9C5A2C" stroke-width="2.6"/>
+  <circle cx="270.0" cy="160.0" r="5.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="1.6"/>
+  <circle cx="180.0" cy="280.0" r="5.0" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="1.6"/>
+  <text x="286.0" y="178.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#3F6B7D" text-anchor="start">공의 8분의 1, 270도</text>
+  <text x="194.0" y="274.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="start">한 각 45도, 합 135도</text>
+  <text x="482.0" y="86.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="start" font-weight="600">반지름 1인 공</text>
+  <text x="482.0" y="236.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start" font-weight="600">유클리드의 평면</text>
+  <text x="482.0" y="258.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">늘 180도</text>
+  <text x="482.0" y="386.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">상상의 구</text>
+</svg>
