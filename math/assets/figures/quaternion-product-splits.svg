@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="가로와 세로에 i, j, k가 적힌 3 × 3 곱셈표다. 왼쪽 글자를 먼저, 위쪽 글자를 나중에 곱한다. 대각선 세 칸은 갈색 바탕에 모두 −1이다. 나머지 여섯 칸은 푸른 바탕으로, i 줄은 k와 −j, j 줄은 −k와 i, k 줄은 j와 −i다. 오른쪽 설명에는 갈색 세 칸을 모으면 수가 되고 부호를 떼면 내적, 푸른 여섯 칸을 모으면 방향이 남아 외적이라고 적혀 있다.">
+  <rect width="680" height="350" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">곱셈 하나에 들어 있던 둘</text>
+  <text x="115.0" y="74.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#6B6152" text-anchor="middle" font-weight="600">i</text>
+  <text x="60.0" y="127.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#6B6152" text-anchor="middle" font-weight="600">i</text>
+  <text x="189.0" y="74.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#6B6152" text-anchor="middle" font-weight="600">j</text>
+  <text x="60.0" y="201.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#6B6152" text-anchor="middle" font-weight="600">j</text>
+  <text x="263.0" y="74.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#6B6152" text-anchor="middle" font-weight="600">k</text>
+  <text x="60.0" y="275.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#6B6152" text-anchor="middle" font-weight="600">k</text>
+  <rect x="78" y="84" width="74" height="74" fill="#F0E0CA" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="115.0" y="128.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#9C5A2C" text-anchor="middle" font-weight="600">−1</text>
+  <rect x="152" y="84" width="74" height="74" fill="#E3ECEF" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="189.0" y="128.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">k</text>
+  <rect x="226" y="84" width="74" height="74" fill="#E3ECEF" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="263.0" y="128.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">−j</text>
+  <rect x="78" y="158" width="74" height="74" fill="#E3ECEF" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="115.0" y="202.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">−k</text>
+  <rect x="152" y="158" width="74" height="74" fill="#F0E0CA" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="189.0" y="202.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#9C5A2C" text-anchor="middle" font-weight="600">−1</text>
+  <rect x="226" y="158" width="74" height="74" fill="#E3ECEF" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="263.0" y="202.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">i</text>
+  <rect x="78" y="232" width="74" height="74" fill="#E3ECEF" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="115.0" y="276.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">j</text>
+  <rect x="152" y="232" width="74" height="74" fill="#E3ECEF" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="189.0" y="276.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">−i</text>
+  <rect x="226" y="232" width="74" height="74" fill="#F0E0CA" stroke="#FFFDF7" stroke-width="3"/>
+  <text x="263.0" y="276.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#9C5A2C" text-anchor="middle" font-weight="600">−1</text>
+  <text x="350.0" y="118.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">갈색 세 칸: 같은 것끼리</text>
+  <text x="350.0" y="142.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">모두 수가 된다.</text>
+  <text x="350.0" y="166.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">부호를 떼면 내적</text>
+  <text x="350.0" y="214.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="start" font-weight="600">푸른 여섯 칸: 다른 것끼리</text>
+  <text x="350.0" y="238.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">방향이 남는다.</text>
+  <text x="350.0" y="262.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">모으면 외적</text>
+  <text x="28.0" y="332.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="start">왼쪽 글자를 먼저, 위쪽 글자를 나중에 곱한다. i 줄 j 칸은 ij = k.</text>
+</svg>

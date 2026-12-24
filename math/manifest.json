@@ -2,6 +2,176 @@
  "generated": "2026-12-24",
  "notes": [
   {
+   "유형": "개념",
+   "제목": "이차곡선",
+   "슬러그": "concept-conic-sections",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "이차곡선의 역사",
+    "원뿔곡선의 역사",
+    "원뿔 단면",
+    "초점과 준선",
+    "당들랭의 구"
+   ],
+   "볼트파일명": "개념_이차곡선",
+   "트랙": "이해편",
+   "세기": [
+    -4,
+    -3,
+    4,
+    17,
+    19
+   ],
+   "분야": [
+    "기하학",
+    "해석기하학"
+   ],
+   "교과": [
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "포물선은 초점과 준선, 타원은 거리의 합, 쌍곡선은 거리의 차로 배운다. 그런데 이름은 원뿔곡선이다. 원뿔을 자른 곡선이 넓이의 이름을 얻고, 초점을 만나고, 이차식이 되기까지를 따라간다.",
+   "태그": [
+    "수학사",
+    "이차곡선",
+    "원뿔곡선",
+    "포물선",
+    "타원",
+    "쌍곡선",
+    "초점",
+    "준선",
+    "메나이크모스",
+    "아폴로니오스",
+    "당들랭"
+   ],
+   "발전단계": [
+    {
+     "세기": -4,
+     "인물": "메나이크모스",
+     "변화": "정육면체의 부피를 두 배로 만드는 문제를 풀다가 원뿔을 자른 곡선을 썼다고 전한다.",
+     "출처": 2
+    },
+    {
+     "세기": -3,
+     "인물": "아폴로니오스",
+     "변화": "한 원뿔에서 세 곡선을 모두 얻고, 정사각형의 넓이를 직사각형과 견주는 성질로 이름을 설명했다.",
+     "출처": 3
+    },
+    {
+     "세기": 4,
+     "인물": "파푸스",
+     "변화": "한 점과 한 직선까지의 거리의 비가 일정한 점의 자취가 원뿔곡선임을 증명과 함께 남겼다.",
+     "출처": 3
+    },
+    {
+     "세기": 17,
+     "인물": "존 월리스",
+     "변화": "원뿔곡선을 이차방정식의 경우들로 정의했다. 더빗도 입체 없이 평면에서 다루는 책을 썼다.",
+     "출처": 5
+    },
+    {
+     "세기": 19,
+     "인물": "당들랭",
+     "변화": "원뿔에 꼭 끼는 구가 평면에 닿는 점이 초점임을 밝혔다.",
+     "출처": 8
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [],
+   "기여인물": [
+    "person-apollonius",
+    "person-pappus",
+    "person-kepler",
+    "person-wallis"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/conic-names-by-area.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "꼭짓점이 같은 곡선 세 개의 위쪽 절반이 오른쪽으로 뻗어 있다. 가운데 갈색이 포물선, 아래 푸른색이 타원, 위 검은색이 쌍곡선이다. x가 2인 자리에 점선이 서 있고 세 곡선과 만나는 점이 찍혀 있다. 오른쪽에는 넓이를 견주는 표가 있다. 기준 직사각형은 4 × 2 = 8이고, 쌍곡선의 y²은 10이라 넘치고, 포물선의 y²은 8이라 꼭 맞고, 타원의 y²은 6이라 모자란다고 막대로 보여 준다."
+    },
+    {
+     "파일": "assets/figures/dandelin-two-spheres.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "원뿔을 축을 지나는 평면으로 자른 옆모습이다. 위의 꼭짓점에서 두 모선이 아래로 벌어지고, 그 사이에 작은 원과 큰 원이 두 모선에 닿아 있다. 비스듬한 갈색 선이 두 원 사이를 지나며 자르는 평면을 나타낸다. 작은 원이 갈색 선에 닿는 점에 F₁, 큰 원이 닿는 점에 F₂라고 적혀 있다. 왼쪽 모선 위에는 작은 원이 닿는 Q₁, 갈색 선과 만나는 P, 큰 원이 닿는 Q₂가 차례로 있다. 오른쪽 설명에는 PF₁ = PQ₁, PF₂ = PQ₂, 그래서 PF₁ + PF₂ = Q₁Q₂로 늘 같다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "교육부, 수학과 교육과정(2022 개정, 별책 8) — 진로 선택 과목 「기하」의 핵심 아이디어와 성취기준 12기하01-01~04, 이심률을 이용한 정의는 다루지 않는다는 것, 접선은 판별식으로 구한다는 것",
+     "URL": "https://ncic.re.kr/inv/org/download.do?orgType=ogi4&seq=10003559&year=2022",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Menaechmus — 두 비례중항 문제와 원뿔곡선, 에우토키오스가 전하는 두 풀이, 이름이 아폴로니오스보다 오래되었다는 투머의 주장",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Menaechmus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "T. L. Heath, Apollonius of Perga: Treatise on Conic Sections (1896) — 옛 이름 세 가지, 넓이 붙이기와 이름의 관계, I.11·I.33·III.48·III.52의 명제, 파푸스의 보조정리와 유클리드에 관한 추정",
+     "URL": "https://archive.org/details/treatiseonconics00apolrich",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (F) — focus 라는 말을 케플러가 1604년에 들였다는 것, 아폴로니오스에게는 초점의 이름이 없었다는 보이어의 말",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/f/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Conic section — 메나이크모스의 정의가 간접으로만 전한다는 것, 월리스의 1655년 정의, 더빗의 책, 천체의 운동",
+     "URL": "https://en.wikipedia.org/wiki/Conic_section",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, Johan de Witt — 1649년에 마친 책과 늦은 출간, 입체에서 평면 곡선을 찾는 것은 자연의 순서에 어긋난다는 문장",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/De_Witt/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (D) — 더빗의 directrix 는 오늘의 준선과 뜻이 다르다는 DSB 의 지적",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/d/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Germinal Dandelin — 1822년 논문, 구가 평면에 닿는 점이 초점이라는 정리",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Dandelin/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Wikipedia, Dandelin spheres — 거리의 합이 일정하다는 증명, 케틀레의 몫, 준선의 증명은 두 사람의 것이 아니라는 것",
+     "URL": "https://en.wikipedia.org/wiki/Dandelin_spheres",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (P) — parabola 라는 이름의 귀속과 이견",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/p/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-conic-sections/note.md",
+   "세기전체": [
+    -4,
+    -3,
+    4,
+    17,
+    19
+   ],
+   "자수": 8148,
+   "시각화": 7
+  },
+  {
    "유형": "세기",
    "제목": "기원전 3세기",
    "슬러그": "century-bc3",
@@ -656,6 +826,9 @@
     "사망": -190,
     "출생지": "팜필리아 페르가"
    },
+   "기여개념": [
+    "concept-conic-sections"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/apollonius-lost-and-restored.svg",
@@ -719,7 +892,7 @@
     -3,
     -2
    ],
-   "자수": 6277,
+   "자수": 6286,
    "시각화": 5
   },
   {
@@ -3314,6 +3487,9 @@
     "사망": 350,
     "출생지": "이집트 알렉산드리아"
    },
+   "기여개념": [
+    "concept-conic-sections"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/pappus-dated-by-eclipse-named-by-others.svg",
@@ -3376,7 +3552,7 @@
    "세기전체": [
     4
    ],
-   "자수": 6618,
+   "자수": 6627,
    "시각화": 6
   },
   {
@@ -4251,7 +4427,7 @@
     11,
     12
    ],
-   "자수": 6071,
+   "자수": 6080,
    "시각화": 4
   },
   {
@@ -7012,6 +7188,171 @@
    "시각화": 8
   },
   {
+   "유형": "개념",
+   "제목": "벡터의 역사",
+   "슬러그": "concept-vector",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "벡터 개념의 역사",
+    "벡터해석의 역사",
+    "내적의 역사",
+    "힘의 평행사변형"
+   ],
+   "볼트파일명": "개념_벡터의 역사",
+   "트랙": "이해편",
+   "세기": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "분야": [
+    "기하학",
+    "대수학",
+    "수리물리학"
+   ],
+   "교과": [
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "벡터의 덧셈은 화살표를 이으면 되는데, 내적은 왜 곱했더니 수가 나올까. 힘을 더하던 그림이 사원수를 거치며 이름을 얻고, 그 곱셈 하나가 둘로 갈라져 내적이 되기까지를 따라간다.",
+   "태그": [
+    "수학사",
+    "벡터",
+    "내적",
+    "외적",
+    "사원수",
+    "해밀턴",
+    "그라스만",
+    "기브스",
+    "헤비사이드",
+    "힘의 평행사변형"
+   ],
+   "발전단계": [
+    {
+     "세기": 16,
+     "인물": "시몬 스테빈",
+     "변화": "정역학 책에 힘의 삼각형 정리를 실었다.",
+     "출처": 3
+    },
+    {
+     "세기": 17,
+     "인물": "아이작 뉴턴",
+     "변화": "두 힘을 함께 받은 물체가 평행사변형의 대각선을 그린다는 것을 운동 법칙의 첫 따름정리로 적었다.",
+     "출처": 4
+    },
+    {
+     "세기": 18,
+     "인물": "카스파르 베셀",
+     "변화": "방향이 있는 선분을 더하고 곱하는 셈을 발표했다. 평면에서만 성공했다.",
+     "출처": 5
+    },
+    {
+     "세기": 19,
+     "인물": "윌리엄 로언 해밀턴",
+     "변화": "사원수를 만들고, 그 한 부분에 vector 라는 이름을 붙였다.",
+     "출처": 6
+    },
+    {
+     "세기": 19,
+     "인물": "헤르만 그라스만",
+     "변화": "사원수와 따로, 방향이 있는 선분의 덧셈과 여러 곱셈을 갖춘 체계를 세웠다.",
+     "출처": 2
+    },
+    {
+     "세기": 19,
+     "인물": "조사이어 윌러드 기브스",
+     "변화": "사원수의 곱을 둘로 갈라 내적과 외적을 따로 쓰는 오늘의 체계를 만들었다. 영국의 헤비사이드도 따로 같은 체계에 이르렀다.",
+     "출처": 2
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [],
+   "기여인물": [
+    "person-stevin",
+    "person-newton"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/vector-three-plus-four.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "크기 3인 갈색 화살표와 크기 4인 푸른 화살표를 더한 세 경우가 나란히 있다. 첫째는 같은 방향이라 이어 붙인 합의 크기가 7이다. 둘째는 서로 수직이라 직사각형의 대각선이 합이고 크기가 5다. 셋째는 반대 방향이라 합의 크기가 1이다. 맨 아래에 크기만으로는 합을 알 수 없고 방향이 있어야 한다고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/quaternion-product-splits.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "가로와 세로에 i, j, k가 적힌 3 × 3 곱셈표다. 왼쪽 글자를 먼저, 위쪽 글자를 나중에 곱한다. 대각선 세 칸은 갈색 바탕에 모두 −1이다. 나머지 여섯 칸은 푸른 바탕으로, i 줄은 k와 −j, j 줄은 −k와 i, k 줄은 j와 −i다. 오른쪽 설명에는 갈색 세 칸을 모으면 수가 되고 부호를 떼면 내적, 푸른 여섯 칸을 모으면 방향이 남아 외적이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "교육부, 수학과 교육과정(2022 개정, 별책 8) — 진로 선택 과목 「기하」의 성취기준 12기하03-01~05, 화살표를 이용한 기하적 방법과 좌표를 이용한 대수적 방법, 다루는 용어",
+     "URL": "https://ncic.re.kr/inv/org/download.do?orgType=ogi4&seq=10003559&year=2022",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "M. J. Crowe, A History of Vector Analysis (2002년 강연 원고) — 세 갈래의 앞선 생각, 해밀턴과 그라스만, 기브스의 1888년 편지, 헤비사이드의 회고, 1890년대의 논쟁, 1910년까지의 책",
+     "URL": "https://www.math.ucdavis.edu/~temple/MAT21D/SUPPLEMENTARY-ARTICLES/Crowe_History-of-Vectors.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, Simon Stevin — 1586년 정역학 책과 힘의 삼각형 정리",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Stevin/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "I. Newton, The Mathematical Principles of Natural Philosophy (모트 영역, 1846년판) — 운동의 공리, 따름정리 1과 2",
+     "URL": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/Axioms,_or_Laws_of_Motion",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor, Caspar Wessel — 1797년 발표와 1799년 출간, 벡터를 처음 더한 사람이라는 크로의 평가, 한 세기 가까이 알려지지 않은 것",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Wessel/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor(J. Miller), Earliest Known Uses of Some of the Words of Mathematics (V) — 1704년의 vector, 해밀턴의 1844·1846·1853년 원문, 기브스의 1881년 책, vector product 와 scalar product, 벡터공간",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Miller/mathword/v/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor, William Rowan Hamilton — 아침마다 묻던 아이들, 1843년 10월 16일의 다리",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "E. B. Wilson, Vector Analysis, founded upon the lectures of J. Willard Gibbs (1901) — 벡터의 정의, 평행사변형 법칙, 내적의 정의와 dot product 라는 이름",
+     "URL": "https://archive.org/details/vectoranalysisa00wilsgoog",
+     "유형": "1차"
+    },
+    {
+     "번호": 9,
+     "제목": "MacTutor, Abstract linear spaces — 그라스만의 1844년 책, 페아노의 1888년 공리",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Abstract_linear_spaces/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-vector/note.md",
+   "세기전체": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "자수": 8067,
+   "시각화": 4
+  },
+  {
    "유형": "인물",
    "제목": "헨리 브리그스",
    "슬러그": "person-briggs",
@@ -7576,6 +7917,9 @@
     "사망": 1630,
     "출생지": "바일데어슈타트"
    },
+   "기여개념": [
+    "concept-conic-sections"
+   ],
    "이미지": [
     {
      "파일": "assets/portraits/kepler-strasbourg-1627.webp",
@@ -7693,7 +8037,7 @@
     16,
     17
    ],
-   "자수": 10711,
+   "자수": 10720,
    "시각화": 8
   },
   {
@@ -8143,6 +8487,9 @@
     "사망": 1620,
     "출생지": "브뤼허"
    },
+   "기여개념": [
+    "concept-vector"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/stevin-circled-places-who-placed-the-dot.svg",
@@ -8200,7 +8547,7 @@
     16,
     17
    ],
-   "자수": 6766,
+   "자수": 6777,
    "시각화": 8
   },
   {
@@ -9211,7 +9558,7 @@
    "세기전체": [
     17
    ],
-   "자수": 7900,
+   "자수": 7909,
    "시각화": 7
   },
   {
@@ -12528,7 +12875,8 @@
     "concept-fundamental-theorem",
     "concept-differential-equation",
     "concept-trigonometry-advanced",
-    "concept-differentiation-advanced"
+    "concept-differentiation-advanced",
+    "concept-vector"
    ],
    "관련일화": [
     "episode-newton-apple",
@@ -12913,7 +13261,8 @@
     "출생지": "애슈퍼드, 켄트, 잉글랜드 — 1616년 11월 23일"
    },
    "기여개념": [
-    "concept-integration"
+    "concept-integration",
+    "concept-conic-sections"
    ],
    "이미지": [
     {
@@ -13037,7 +13386,7 @@
    "세기전체": [
     17
    ],
-   "자수": 10197,
+   "자수": 10206,
    "시각화": 9
   },
   {
@@ -13832,7 +14181,7 @@
     19,
     20
    ],
-   "자수": 10870,
+   "자수": 10881,
    "시각화": 7
   },
   {
@@ -19303,8 +19652,12 @@
  ],
  "index": {
   "세기": {
+   "-4": [
+    "concept-conic-sections"
+   ],
    "-3": [
     "century-bc3",
+    "concept-conic-sections",
     "concept-integration",
     "concept-sets-propositions",
     "person-apollonius",
@@ -19341,6 +19694,7 @@
     "person-zhao-shuang"
    ],
    "4": [
+    "concept-conic-sections",
     "person-pappus",
     "person-theon"
    ],
@@ -19404,6 +19758,7 @@
     "concept-sequence-induction",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
+    "concept-vector",
     "person-briggs",
     "person-burgi",
     "person-cardano",
@@ -19426,6 +19781,7 @@
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
     "concept-calculus-of-variations",
+    "concept-conic-sections",
     "concept-differential-equation",
     "concept-differentiation",
     "concept-differentiation-advanced",
@@ -19442,6 +19798,7 @@
     "concept-series",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
+    "concept-vector",
     "episode-descartes-fly",
     "episode-huygens-anagram",
     "episode-newton-apple",
@@ -19490,6 +19847,7 @@
     "concept-series-advanced",
     "concept-sets-propositions",
     "concept-trigonometry",
+    "concept-vector",
     "episode-bernoulli-tomb",
     "episode-priority-dispute",
     "person-bayes",
@@ -19516,6 +19874,7 @@
     "concept-analytic-geometry-advanced",
     "concept-complex-number",
     "concept-complex-number-advanced",
+    "concept-conic-sections",
     "concept-differential-equation",
     "concept-differential-equation-advanced",
     "concept-differentiation",
@@ -19532,6 +19891,7 @@
     "concept-series",
     "concept-series-advanced",
     "concept-sets-propositions",
+    "concept-vector",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
     "episode-prague-1834",
@@ -19761,6 +20121,7 @@
     "concept-logarithm-advanced",
     "concept-matrix",
     "concept-sequence-induction",
+    "concept-vector",
     "episode-namdaemun-1947",
     "person-abel",
     "person-al-khwarizmi",
@@ -19792,8 +20153,10 @@
     "concept-algebra-notation-advanced",
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
+    "concept-conic-sections",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
+    "concept-vector",
     "episode-bernoulli-tomb",
     "episode-descartes-fly",
     "person-apollonius",
@@ -19951,6 +20314,9 @@
     "person-cauchy",
     "person-weierstrass"
    ],
+   "해석기하학": [
+    "concept-conic-sections"
+   ],
    "그래프이론": [
     "concept-graph-theory",
     "person-euler"
@@ -19981,6 +20347,12 @@
     "person-briggs",
     "person-burgi",
     "person-pitiscus"
+   ],
+   "수리물리학": [
+    "concept-vector",
+    "person-dirichlet",
+    "person-fourier",
+    "person-poincare"
    ],
    "지리학": [
     "person-al-khwarizmi",
@@ -20030,11 +20402,6 @@
    ],
    "복소수": [
     "person-de-moivre"
-   ],
-   "수리물리학": [
-    "person-dirichlet",
-    "person-fourier",
-    "person-poincare"
    ],
    "수리논리학": [
     "person-frege"
@@ -20201,6 +20568,8 @@
    ],
    "기하": [
     "concept-analytic-geometry-advanced",
+    "concept-conic-sections",
+    "concept-vector",
     "person-al-kashi",
     "person-apollonius",
     "person-copernicus",
@@ -20316,6 +20685,7 @@
     "concept-calculus-of-variations",
     "concept-complex-number",
     "concept-complex-number-advanced",
+    "concept-conic-sections",
     "concept-differential-equation",
     "concept-differential-equation-advanced",
     "concept-differentiation",
@@ -20336,7 +20706,8 @@
     "concept-series-advanced",
     "concept-sets-propositions",
     "concept-trigonometry",
-    "concept-trigonometry-advanced"
+    "concept-trigonometry-advanced",
+    "concept-vector"
    ],
    "일화": [
     "episode-bernoulli-tomb",
@@ -20459,6 +20830,7 @@
     "concept-calculus-of-variations",
     "concept-complex-number",
     "concept-complex-number-advanced",
+    "concept-conic-sections",
     "concept-differential-equation",
     "concept-differential-equation-advanced",
     "concept-differentiation",
@@ -20480,6 +20852,7 @@
     "concept-sets-propositions",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
+    "concept-vector",
     "episode-bernoulli-tomb",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
@@ -21218,6 +21591,7 @@
    "아폴로니오스": [
     "century-bc2",
     "century-bc3",
+    "concept-conic-sections",
     "person-apollonius",
     "person-halley"
    ],
@@ -21274,6 +21648,7 @@
    ],
    "원뿔곡선": [
     "century-bc3",
+    "concept-conic-sections",
     "person-halley",
     "person-khayyam"
    ],
@@ -21432,6 +21807,36 @@
    ],
    "복소해석": [
     "concept-complex-number-advanced"
+   ],
+   "이차곡선": [
+    "concept-conic-sections"
+   ],
+   "포물선": [
+    "concept-conic-sections",
+    "person-apollonius",
+    "person-khayyam"
+   ],
+   "타원": [
+    "concept-conic-sections",
+    "person-apollonius"
+   ],
+   "쌍곡선": [
+    "concept-conic-sections",
+    "concept-logarithm-advanced",
+    "person-apollonius",
+    "person-saint-vincent"
+   ],
+   "초점": [
+    "concept-conic-sections"
+   ],
+   "준선": [
+    "concept-conic-sections"
+   ],
+   "메나이크모스": [
+    "concept-conic-sections"
+   ],
+   "당들랭": [
+    "concept-conic-sections"
    ],
    "미분방정식": [
     "concept-differential-equation",
@@ -21648,11 +22053,6 @@
    "e": [
     "concept-logarithm-advanced"
    ],
-   "쌍곡선": [
-    "concept-logarithm-advanced",
-    "person-apollonius",
-    "person-saint-vincent"
-   ],
    "행렬": [
     "concept-matrix"
    ],
@@ -21861,6 +22261,33 @@
    "근사": [
     "concept-trigonometry-advanced"
    ],
+   "벡터": [
+    "concept-vector"
+   ],
+   "내적": [
+    "concept-vector"
+   ],
+   "외적": [
+    "concept-vector"
+   ],
+   "사원수": [
+    "concept-vector"
+   ],
+   "해밀턴": [
+    "concept-vector"
+   ],
+   "그라스만": [
+    "concept-vector"
+   ],
+   "기브스": [
+    "concept-vector"
+   ],
+   "헤비사이드": [
+    "concept-vector"
+   ],
+   "힘의 평행사변형": [
+    "concept-vector"
+   ],
    "로그나선": [
     "episode-bernoulli-tomb"
    ],
@@ -22021,13 +22448,6 @@
     "person-copernicus"
    ],
    "원뿔곡선론": [
-    "person-apollonius"
-   ],
-   "포물선": [
-    "person-apollonius",
-    "person-khayyam"
-   ],
-   "타원": [
     "person-apollonius"
    ],
    "파푸스": [
@@ -23276,6 +23696,25 @@
    "코시·리만": [
     "concept-complex-number-advanced"
    ],
+   "person-apollonius": [
+    "concept-conic-sections"
+   ],
+   "person-kepler": [
+    "concept-conic-sections"
+   ],
+   "person-pappus": [
+    "concept-conic-sections"
+   ],
+   "person-wallis": [
+    "concept-conic-sections",
+    "concept-integration"
+   ],
+   "당들랭": [
+    "concept-conic-sections"
+   ],
+   "메나이크모스": [
+    "concept-conic-sections"
+   ],
    "person-fourier": [
     "concept-differential-equation",
     "concept-differential-equation-advanced",
@@ -23318,6 +23757,7 @@
     "concept-fundamental-theorem",
     "concept-integration",
     "concept-trigonometry-advanced",
+    "concept-vector",
     "episode-newton-apple",
     "episode-priority-dispute",
     "person-barrow",
@@ -23388,9 +23828,6 @@
     "concept-graph-theory"
    ],
    "person-cavalieri": [
-    "concept-integration"
-   ],
-   "person-wallis": [
     "concept-integration"
    ],
    "다르부": [
@@ -23531,6 +23968,21 @@
    ],
    "person-al-kashi": [
     "concept-trigonometry-advanced"
+   ],
+   "person-stevin": [
+    "concept-vector"
+   ],
+   "윌리엄 로언 해밀턴": [
+    "concept-vector"
+   ],
+   "조사이어 윌러드 기브스": [
+    "concept-vector"
+   ],
+   "카스파르 베셀": [
+    "concept-vector"
+   ],
+   "헤르만 그라스만": [
+    "concept-vector"
    ],
    "person-godel": [
     "episode-koenigsberg-1930",
@@ -24536,6 +24988,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "episode-priority-dispute",
      "제목": "뉴턴–라이프니츠 우선권 논쟁",
      "유형": "일화",
@@ -24762,6 +25220,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-differentiation",
      "제목": "미분법",
      "유형": "개념",
@@ -24858,6 +25322,12 @@
      "제목": "해석기하 (확장편)",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "concept-fundamental-theorem",
@@ -25302,6 +25772,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-fundamental-theorem",
      "제목": "미적분학의 기본정리",
      "유형": "개념",
@@ -25440,6 +25916,12 @@
      "제목": "삼각법",
      "유형": "개념",
      "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "본문"
     },
     {
      "슬러그": "person-cardano",
@@ -25668,6 +26150,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "person-al-kashi",
      "제목": "잠시드 알카시",
      "유형": "인물",
@@ -25856,6 +26344,12 @@
     {
      "슬러그": "concept-calculus-of-variations",
      "제목": "변분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
      "유형": "개념",
      "경로": "본문"
     },
@@ -26064,6 +26558,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-probability",
      "제목": "확률론",
      "유형": "개념",
@@ -26172,6 +26672,12 @@
     {
      "슬러그": "concept-calculus-of-variations",
      "제목": "변분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
      "유형": "개념",
      "경로": "본문"
     },
@@ -26668,6 +27174,12 @@
     {
      "슬러그": "concept-trigonometry-advanced",
      "제목": "삼각법 (확장편)",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
      "유형": "개념",
      "경로": "기여인물"
     },
@@ -28094,6 +28606,12 @@
     {
      "슬러그": "concept-sequence-induction",
      "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
      "유형": "개념",
      "경로": "본문"
     },
@@ -29964,6 +30482,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "person-apollonius",
      "제목": "페르가의 아폴로니오스",
      "유형": "인물",
@@ -30404,6 +30928,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "person-barrow",
      "제목": "아이작 배로",
      "유형": "인물",
@@ -30477,6 +31007,12 @@
      "슬러그": "century-9c",
      "제목": "9세기",
      "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
      "경로": "본문"
     },
     {
@@ -30616,6 +31152,12 @@
     {
      "슬러그": "concept-analytic-geometry-advanced",
      "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
      "유형": "개념",
      "경로": "본문"
     },
@@ -30818,6 +31360,50 @@
      "제목": "카를 바이어슈트라스",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "concept-conic-sections": [
+    {
+     "슬러그": "concept-analytic-geometry",
+     "제목": "해석기하",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-apollonius",
+     "제목": "페르가의 아폴로니오스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-kepler",
+     "제목": "요하네스 케플러",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pappus",
+     "제목": "알렉산드리아의 파푸스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-wallis",
+     "제목": "존 월리스",
+     "유형": "인물",
+     "경로": "기여개념"
     }
    ],
    "episode-descartes-fly": [
@@ -31182,6 +31768,12 @@
      "경로": "후속개념"
     },
     {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-de-moivre",
      "제목": "아브라암 드무아브르",
      "유형": "인물",
@@ -31308,6 +31900,120 @@
     {
      "슬러그": "person-laplace",
      "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "concept-vector": [
+    {
+     "슬러그": "concept-complex-number-advanced",
+     "제목": "복소수 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-newton",
+     "제목": "아이작 뉴턴",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-stevin",
+     "제목": "시몬 스테빈",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
+   "person-kepler": [
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-apollonius",
+     "제목": "페르가의 아폴로니오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-briggs",
+     "제목": "헨리 브리그스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-burgi",
+     "제목": "요스트 뷔르기",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-copernicus",
+     "제목": "니콜라우스 코페르니쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-fibonacci",
+     "제목": "피사의 레오나르도",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-halley",
+     "제목": "에드먼드 핼리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pappus",
+     "제목": "알렉산드리아의 파푸스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-ptolemy",
+     "제목": "클라우디오스 프톨레마이오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-wallis",
+     "제목": "존 월리스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-wallis": [
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-integration",
+     "제목": "적분법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-cavalieri",
+     "제목": "보나벤투라 카발리에리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-halley",
+     "제목": "에드먼드 핼리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-kepler",
+     "제목": "요하네스 케플러",
      "유형": "인물",
      "경로": "본문"
     }
@@ -31460,32 +32166,6 @@
     {
      "슬러그": "person-zu-chongzhi",
      "제목": "조충지",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
-   "person-wallis": [
-    {
-     "슬러그": "concept-integration",
-     "제목": "적분법",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "person-cavalieri",
-     "제목": "보나벤투라 카발리에리",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-halley",
-     "제목": "에드먼드 핼리",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-kepler",
-     "제목": "요하네스 케플러",
      "유형": "인물",
      "경로": "본문"
     }
@@ -31864,62 +32544,6 @@
      "경로": "기여개념"
     }
    ],
-   "person-kepler": [
-    {
-     "슬러그": "person-apollonius",
-     "제목": "페르가의 아폴로니오스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-briggs",
-     "제목": "헨리 브리그스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-burgi",
-     "제목": "요스트 뷔르기",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-copernicus",
-     "제목": "니콜라우스 코페르니쿠스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-fibonacci",
-     "제목": "피사의 레오나르도",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-halley",
-     "제목": "에드먼드 핼리",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-pappus",
-     "제목": "알렉산드리아의 파푸스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-ptolemy",
-     "제목": "클라우디오스 프톨레마이오스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-wallis",
-     "제목": "존 월리스",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "episode-bernoulli-tomb": [
     {
      "슬러그": "person-archimedes",
@@ -32206,6 +32830,16 @@
   "복소해석": "concept-complex-number-advanced",
   "코시-리만": "concept-complex-number-advanced",
   "해석함수": "concept-complex-number-advanced",
+  "concept-conic-sections": "concept-conic-sections",
+  "개념_이차곡선": "concept-conic-sections",
+  "당들랭의 구": "concept-conic-sections",
+  "원뿔 단면": "concept-conic-sections",
+  "원뿔곡선의 역사": "concept-conic-sections",
+  "이차곡선": "concept-conic-sections",
+  "이차곡선 이해편": "concept-conic-sections",
+  "이차곡선의 역사": "concept-conic-sections",
+  "이차곡선이해편": "concept-conic-sections",
+  "초점과 준선": "concept-conic-sections",
   "concept-differential-equation": "concept-differential-equation",
   "개념_미분방정식": "concept-differential-equation",
   "미분방정식": "concept-differential-equation",
@@ -32417,6 +33051,15 @@
   "삼각법 (확장편)확장편": "concept-trigonometry-advanced",
   "삼각법 확장편": "concept-trigonometry-advanced",
   "현의 표 계산": "concept-trigonometry-advanced",
+  "concept-vector": "concept-vector",
+  "개념_벡터의 역사": "concept-vector",
+  "내적의 역사": "concept-vector",
+  "벡터 개념의 역사": "concept-vector",
+  "벡터의 역사": "concept-vector",
+  "벡터의 역사 이해편": "concept-vector",
+  "벡터의 역사이해편": "concept-vector",
+  "벡터해석의 역사": "concept-vector",
+  "힘의 평행사변형": "concept-vector",
   "Eadem mutata resurgo": "episode-bernoulli-tomb",
   "episode-bernoulli-tomb": "episode-bernoulli-tomb",
   "spira mirabilis": "episode-bernoulli-tomb",
