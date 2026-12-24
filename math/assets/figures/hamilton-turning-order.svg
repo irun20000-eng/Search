@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="i, j, k가 삼각형 모양으로 놓여 있고 화살표가 i에서 j, j에서 k, k에서 i로 돈다. 오른쪽에 화살표를 따라 곱하면 ij = k, jk = i, ki = j이고, 거슬러 곱하면 ji = −k, kj = −i, ik = −j라고 적혀 있다. 그 아래에 같은 것끼리 곱하면 모두 −1이라고 적혀 있다.">
+  <rect width="680" height="350" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">도는 쪽이 부호를 정한다</text>
+  <line x1="187.2" y1="129.3" x2="251.7" y2="239.0" stroke="#9C5A2C" stroke-width="2.4"/>
+  <polygon points="255.8,245.9 243.2,238.2 255.2,231.1" fill="#9C5A2C"/>
+  <line x1="236.0" y1="270.0" x2="106.0" y2="270.0" stroke="#9C5A2C" stroke-width="2.4"/>
+  <polygon points="98.0,270.0 111.0,263.0 111.0,277.0" fill="#9C5A2C"/>
+  <line x1="87.2" y1="240.7" x2="151.7" y2="131.0" stroke="#9C5A2C" stroke-width="2.4"/>
+  <polygon points="155.8,124.1 155.2,138.9 143.2,131.8" fill="#9C5A2C"/>
+  <circle cx="170.0" cy="100.0" r="24.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.4"/>
+  <text x="170.0" y="107.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#221E18" text-anchor="middle" font-weight="600">i</text>
+  <circle cx="270.0" cy="270.0" r="24.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.4"/>
+  <text x="270.0" y="277.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#221E18" text-anchor="middle" font-weight="600">j</text>
+  <circle cx="70.0" cy="270.0" r="24.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.4"/>
+  <text x="70.0" y="277.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#221E18" text-anchor="middle" font-weight="600">k</text>
+  <text x="380.0" y="100.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">화살표를 따라</text>
+  <text x="530.0" y="100.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="start" font-weight="600">거슬러서</text>
+  <text x="380.0" y="140.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="start">ij = k</text>
+  <text x="530.0" y="140.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="start">ji = −k</text>
+  <text x="380.0" y="176.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="start">jk = i</text>
+  <text x="530.0" y="176.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="start">kj = −i</text>
+  <text x="380.0" y="212.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="start">ki = j</text>
+  <text x="530.0" y="212.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="start">ik = −j</text>
+  <text x="380.0" y="266.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">같은 것끼리 곱하면 모두 −1</text>
+</svg>
