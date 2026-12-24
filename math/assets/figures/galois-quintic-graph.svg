@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-label="y는 x의 다섯제곱 빼기 4x 더하기 2의 그래프다. 왼쪽 아래에서 올라와 x축을 세 번 지나고 오른쪽 위로 올라간다. x축과 만나는 세 점에 약 −1.52, 0.51, 1.24라고 적혀 있다. 아래에는 실수인 근이 셋이고 나머지 둘은 허수라고 적혀 있다.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-label="y는 x의 다섯제곱 빼기 4x 더하기 2의 그래프다. 왼쪽 아래에서 올라와 x축을 세 번 지나고 오른쪽 위로 올라간다. x축과 만나는 세 점에 약 −1.52, 0.51, 1.24라고 적혀 있다. 오른쪽에는 실수인 근이 셋, 허수인 근이 둘이고 실수 둘로는 허수를 만들 수 없다고 적혀 있다.">
   <rect width="680" height="440" fill="#FFFDF7"/>
   <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">y = x⁵ − 4x + 2</text>
   <line x1="28.0" y1="190.0" x2="400.0" y2="190.0" stroke="#6B6152" stroke-width="1.2"/>
