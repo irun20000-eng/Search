@@ -1,6 +1,27 @@
 {
- "count": 32,
+ "count": 33,
  "notes": [
+  {
+   "slug": "postels-law",
+   "title": "포스텔의 법칙(Postel's Law) — 이해편(입문·딥)",
+   "date": "2026-12-24",
+   "depth": "deep",
+   "level": "이해편(입문·딥)",
+   "tags": [
+    "프로토콜",
+    "견고성원칙",
+    "상호운용성",
+    "규격해석",
+    "적합성시험",
+    "RFC",
+    "일머리",
+    "이해편"
+   ],
+   "cardnews": "일머리 노트 13편 · 보낼 때는 엄격하게, 받을 때는 너그럽게 — 그리고 그 대가",
+   "chars": 15404,
+   "pic": "postels-law.png",
+   "path": "concept/notes/postels-law.md"
+  },
   {
    "slug": "series-reliability",
    "title": "연쇄 확률(Series Reliability) — 이해편(입문·딥)",
