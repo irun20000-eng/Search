@@ -1201,7 +1201,9 @@
     "concept-non-euclidean-geometry"
    ],
    "관련인물": [
-    "person-saccheri"
+    "person-saccheri",
+    "person-lobachevsky",
+    "person-bolyai"
    ],
    "이미지": [
     {
@@ -15141,7 +15143,9 @@
     "person-legendre",
     "person-klein",
     "person-saccheri",
-    "person-lambert"
+    "person-lambert",
+    "person-lobachevsky",
+    "person-bolyai"
    ],
    "이미지": [
     {
@@ -16414,7 +16418,9 @@
     "person-heine",
     "person-riemann",
     "person-germain",
-    "person-lambert"
+    "person-lambert",
+    "person-lobachevsky",
+    "person-bolyai"
    ],
    "이미지": [
     {
@@ -17204,7 +17210,8 @@
    "관련인물": [
     "person-germain",
     "person-saccheri",
-    "person-lambert"
+    "person-lambert",
+    "person-lobachevsky"
    ],
    "이미지": [
     {
@@ -17300,6 +17307,129 @@
     19
    ],
    "자수": 9000,
+   "시각화": 6
+  },
+  {
+   "유형": "인물",
+   "제목": "니콜라이 로바쳅스키",
+   "슬러그": "person-lobachevsky",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "로바쳅스키",
+    "로바체프스키",
+    "니콜라이 이바노비치 로바쳅스키",
+    "Nikolai Ivanovich Lobachevsky",
+    "Lobachevsky",
+    "Лобачевский",
+    "상상의 기하",
+    "경계선"
+   ],
+   "볼트파일명": "인물_로바쳅스키",
+   "세기": [
+    18,
+    19
+   ],
+   "분야": [
+    "기하학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "기하",
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "한 직선 위에 있지 않은 세 점을 찍었는데 그 셋을 지나는 원이 없다면? 새 기하를 처음 인쇄한 사람으로 꼽히는 카잔의 총장. 외심이 사라지는 각, 반지름이 끝없는 원, 피타고라스 정리의 다른 모습을 1840년 책의 정리를 따라 셈하고, 1826년의 발표와 가우스의 러시아어 이야기를 자료로 따져 본다.",
+   "태그": [
+    "수학사",
+    "로바쳅스키",
+    "비유클리드 기하",
+    "평행선 공준",
+    "평행각",
+    "외심",
+    "경계선",
+    "카잔 대학",
+    "가우스",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1792,
+    "사망": 1856,
+    "출생지": "니즈니노브고로드"
+   },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
+   "관련인물": [
+    "person-bolyai",
+    "person-gauss",
+    "person-legendre",
+    "person-euclid"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/lobachevsky-three-points.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "원판 셋이 나란히 있다. 저마다 한가운데의 점 B에서 길이가 2인 막대 둘이 벌어져 끝이 A와 C다. 벌어진 각은 60도, 약 80.8도, 100도다. 60도에서는 두 막대의 수직이등분선이 만나고 세 점을 지나는 갈색 원이 원판 안에 있다. 80.8도에서는 수직이등분선이 원판의 가장자리에서야 닿고 갈색 원도 가장자리에 한 점에서 닿는다. 100도에서는 수직이등분선이 만나지 않고 세 점을 지나는 푸른 호가 원판 밖으로 나간다."
+    },
+    {
+     "파일": "assets/figures/lobachevsky-shrinking-arcs.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "원판 안에서 두 축이 위쪽 가장자리의 한 점을 향해 다가간다. 두 축 사이에 네 개의 호가 걸려 있다. 아래에서 위로 한 걸음씩 나아갈 때마다 호의 길이는 1, 약 0.368, 약 0.135, 약 0.050으로 준다. 오른쪽에 네 길이가 막대로 그려져 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "니콜라이 로바쳅스키, 『평행선 이론에 관한 기하학 연구』(베를린, 1840), 홀스테드의 영역 — 머리말, 16절의 평행, 29~32절의 세 수직이등분선과 경계선, 33절의 줄어드는 호, 35~37절의 삼각형 식, 맺음말",
+     "URL": "https://archive.org/details/geometricalresea00lobaiala",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor History of Mathematics, Nikolai Ivanovich Lobachevsky — 생애, 총장 시절, 1830년 콜레라와 1842년 화재, 가우스를 둘러싼 이야기들의 반박, 영지에 관한 마트베예프의 연구",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Lobachevsky/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "안드레이 로딘, Lobachevsky's Views of Geometry, arXiv 2608.24941 — 저작의 연대기, 1823년 원고에 대한 푸스의 평, 오스트로그라츠키의 보고, 1834년의 서평, 가우스의 편지들, 『범기하학』을 쓰던 때",
+     "URL": "https://arxiv.org/abs/2608.24941",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "그리고리 폴로톱스키, 『러시아 수학사 개설』(니즈니노브고로드 대학 출판부, 2015, 러시아어) — 1826년 2월 11일의 회의록, 가우스가 러시아어를 배운 때, 태어난 날과 아버지에 관한 문서",
+     "URL": "https://pyrkov-professor.ru/Portals/0/Mediateka/XX%20vek/Polotovskiy.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "카잔 연방대학교, 니콜라이 로바쳅스키의 생애와 활동 연대기(러시아어) — 태어난 날과 죽은 날의 두 달력, 직책, 괴팅겐 학회",
+     "URL": "http://kpfu.ru/docs/F1055474531/HRONOLOGIYa.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "야노시 보여이, Appendix: The Theory of Space, 카르테시 엮음, 아카데미아이 키아도, 1987 — 로바쳅스키의 연구를 다룬 5절, 가우스가 러시아어를 배우기 시작했다는 서술",
+     "URL": "https://real-eod.mtak.hu/15513/1/AkademiaiKiado_003596.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "죄르지 알렉시츠, The Life and Work of János Bolyai, 1952년 강연의 영역, MacTutor Extras — 보여이가 로바쳅스키의 책에 단 주석",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Alexits_Bolyai/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-lobachevsky/note.md",
+   "세기전체": [
+    18,
+    19
+   ],
+   "자수": 7697,
    "시각화": 6
   },
   {
@@ -17905,6 +18035,133 @@
     19
    ],
    "자수": 8160,
+   "시각화": 7
+  },
+  {
+   "유형": "인물",
+   "제목": "야노시 보여이",
+   "슬러그": "person-bolyai",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "보여이",
+    "보여이 야노시",
+    "야노스 보야이",
+    "볼리아이",
+    "János Bolyai",
+    "Bolyai János",
+    "Bolyai",
+    "부록",
+    "절대기하"
+   ],
+   "볼트파일명": "인물_보여이",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "기하학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "기하",
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "원과 넓이가 같은 정사각형을 자와 컴퍼스로 그릴 수 있는 세계가 있다. 아버지의 책에 붙은 26쪽짜리 부록에서 야노시 보여이가 그 세계를 세웠다. 평행선 약속이 맞든 틀리든 참인 사인법칙을 세 세계에서 셈해 보고, 가우스의 답장과 우표에 잘못 실린 얼굴까지 자료로 따라간다.",
+   "태그": [
+    "수학사",
+    "보여이",
+    "비유클리드 기하",
+    "평행선 공준",
+    "절대기하",
+    "원적 문제",
+    "사인법칙",
+    "부록",
+    "가우스",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1802,
+    "사망": 1860,
+    "출생지": "콜로주바르(오늘의 클루지나포카)"
+   },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
+   "관련인물": [
+    "person-lobachevsky",
+    "person-gauss",
+    "person-euclid"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/bolyai-equal-areas.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "원판 셋에 넓이가 모두 파이인 도형이 하나씩 있다. 왼쪽은 세 꼭짓점이 원판의 가장자리에 있는 삼각형으로 세 각이 0도다. 가운데는 네 각이 모두 45도인 정사각형으로 변이 안으로 휘어 있다. 오른쪽은 반지름이 약 0.962인 원이다."
+    },
+    {
+     "파일": "assets/figures/bolyai-circle-lengths.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "가로축은 반지름, 세로축은 원의 둘레다. 반지름이 0일 때 함께 출발한 세 곡선이 갈라진다. 공 위의 둘레는 아래로 처지고 평면의 둘레는 곧은 선이며 새 기하의 둘레는 위로 휜다. 반지름이 1일 때 둘레는 약 5.29, 6.28, 7.38이다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "야노시 보여이, 『공간의 절대적으로 참된 학문을 보이는 부록』(1832), 홀스테드의 영역 — 25절의 정리, 33절의 풀리지 않은 물음, 43절의 넓이와 원의 네모꼴 만들기",
+     "URL": "https://archive.org/details/scienceabsolute00bolyrich",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "야노시 보여이, Appendix: The Theory of Space, 카르테시 엮음, 아카데미아이 키아도, 1987 — 원문 사진과 영역, 해설, 1820년의 공책, 가우스의 1832년 3월 6일 편지, 보여이의 반박",
+     "URL": "https://real-eod.mtak.hu/15513/1/AkademiaiKiado_003596.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor History of Mathematics, János Bolyai — 생애, 군 생활, 부록이 나온 사정, 로바쳅스키를 읽은 뒤의 주석, 남은 원고",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor Extras, 야노시 보여이가 아버지에게 보낸 1823년 11월 3일 테메슈바르 편지 — 헝가리어 원문과 영역",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Bolyai_letter/",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "죄르지 알렉시츠, The Life and Work of János Bolyai, 1952년 강연의 영역, MacTutor Extras — 잃어버린 첫 별쇄본, 1831년과 1832년의 근무 평가, 1848년, 죽음과 무덤",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Alexits_Bolyai/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "터마시 데네시, Real Face of János Bolyai, Notices of the AMS 58(1), 2011 — 1960년 우표의 초상이 그가 아니라는 것, 문화궁의 부조",
+     "URL": "https://www.ams.org/notices/201101/rtx110100041p.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "두 보여이와 콜로주바르(헝가리어), 2015, repo.proteo.hu — 아라드 시절의 병과 승진, 열세 번 결투 이야기를 전설로 보는 대목",
+     "URL": "https://repo.proteo.hu/sites/default/files/documents/2015/2015-4877.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "엘레메르 키시, Mathematical Gems from the Bolyai Chests의 머리말, MacTutor Extras — 살아서 인쇄한 것은 26쪽, 남은 원고의 대수와 수론",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Bolyai_Kiss/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-bolyai/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 7297,
    "시각화": 7
   },
   {
@@ -22068,6 +22325,7 @@
     "person-laplace",
     "person-legendre",
     "person-leibniz",
+    "person-lobachevsky",
     "person-newton",
     "person-saccheri"
    ],
@@ -22102,6 +22360,7 @@
     "episode-dedekind-nov24",
     "episode-prague-1834",
     "person-abel",
+    "person-bolyai",
     "person-bolzano",
     "person-cantor",
     "person-cauchy",
@@ -22124,6 +22383,7 @@
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
+    "person-lobachevsky",
     "person-nam-byeong-gil",
     "person-noether",
     "person-poincare",
@@ -22397,6 +22657,7 @@
     "person-archimedes",
     "person-barrow",
     "person-bhaskara-ii",
+    "person-bolyai",
     "person-brahmagupta",
     "person-cavalieri",
     "person-descartes",
@@ -22412,6 +22673,7 @@
     "person-klein",
     "person-lambert",
     "person-legendre",
+    "person-lobachevsky",
     "person-menelaus",
     "person-nam-byeong-gil",
     "person-pappus",
@@ -22775,12 +23037,14 @@
     "concept-non-euclidean-geometry",
     "person-archimedes",
     "person-bhaskara-ii",
+    "person-bolyai",
     "person-brahmagupta",
     "person-choi-seok-jeong",
     "person-eratosthenes",
     "person-euclid",
     "person-hong-jeong-ha",
     "person-lambert",
+    "person-lobachevsky",
     "person-nam-byeong-gil",
     "person-qin-jiushao",
     "person-saccheri"
@@ -22842,6 +23106,7 @@
     "concept-analytic-geometry",
     "concept-non-euclidean-geometry",
     "concept-sets-propositions",
+    "person-bolyai",
     "person-cantor",
     "person-descartes",
     "person-euclid",
@@ -22849,6 +23114,7 @@
     "person-klein",
     "person-lambert",
     "person-liu-hui",
+    "person-lobachevsky",
     "person-noether",
     "person-oresme",
     "person-saccheri",
@@ -22862,6 +23128,7 @@
     "concept-vector",
     "person-al-kashi",
     "person-apollonius",
+    "person-bolyai",
     "person-copernicus",
     "person-de-moivre",
     "person-euler",
@@ -22871,6 +23138,7 @@
     "person-khayyam",
     "person-klein",
     "person-lambert",
+    "person-lobachevsky",
     "person-menelaus",
     "person-nam-byeong-gil",
     "person-pappus",
@@ -22901,6 +23169,7 @@
     "concept-trigonometry",
     "concept-trigonometry-advanced",
     "person-aryabhata",
+    "person-bolyai",
     "person-fibonacci",
     "person-galois",
     "person-germain",
@@ -22908,6 +23177,7 @@
     "person-hong-jeong-ha",
     "person-lambert",
     "person-legendre",
+    "person-lobachevsky",
     "person-pitiscus",
     "person-ptolemy",
     "person-zhu-shijie"
@@ -23039,6 +23309,7 @@
     "person-bayes",
     "person-berkeley",
     "person-bhaskara-ii",
+    "person-bolyai",
     "person-bolzano",
     "person-brahmagupta",
     "person-briggs",
@@ -23093,6 +23364,7 @@
     "person-legendre",
     "person-leibniz",
     "person-liu-hui",
+    "person-lobachevsky",
     "person-madhava",
     "person-menelaus",
     "person-nam-byeong-gil",
@@ -23196,6 +23468,7 @@
     "person-bayes",
     "person-berkeley",
     "person-bhaskara-ii",
+    "person-bolyai",
     "person-brahmagupta",
     "person-briggs",
     "person-burgi",
@@ -23244,6 +23517,7 @@
     "person-legendre",
     "person-leibniz",
     "person-liu-hui",
+    "person-lobachevsky",
     "person-madhava",
     "person-menelaus",
     "person-nam-byeong-gil",
@@ -23658,6 +23932,7 @@
     "episode-dedekind-nov24",
     "episode-prague-1834",
     "person-abel",
+    "person-bolyai",
     "person-dirichlet",
     "person-fourier",
     "person-frege",
@@ -23674,6 +23949,7 @@
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
+    "person-lobachevsky",
     "person-nam-byeong-gil",
     "person-poincare",
     "person-riemann"
@@ -24159,8 +24435,10 @@
     "concept-complex-number",
     "concept-complex-number-advanced",
     "concept-probability-advanced",
+    "person-bolyai",
     "person-gauss",
-    "person-germain"
+    "person-germain",
+    "person-lobachevsky"
    ],
    "대수학의 기본정리": [
     "concept-complex-number-advanced"
@@ -24439,13 +24717,17 @@
    ],
    "비유클리드 기하": [
     "concept-non-euclidean-geometry",
+    "person-bolyai",
     "person-lambert",
+    "person-lobachevsky",
     "person-saccheri"
    ],
    "평행선 공준": [
     "concept-non-euclidean-geometry",
+    "person-bolyai",
     "person-khayyam",
     "person-lambert",
+    "person-lobachevsky",
     "person-saccheri"
    ],
    "사케리": [
@@ -24458,13 +24740,16 @@
    ],
    "보여이": [
     "concept-non-euclidean-geometry",
+    "person-bolyai",
     "person-gauss"
    ],
    "로바쳅스키": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-lobachevsky"
    ],
    "평행각": [
-    "concept-non-euclidean-geometry"
+    "concept-non-euclidean-geometry",
+    "person-lobachevsky"
    ],
    "벨트라미": [
     "concept-non-euclidean-geometry",
@@ -24845,6 +25130,7 @@
    ],
    "사인법칙": [
     "person-al-tusi",
+    "person-bolyai",
     "person-regiomontanus"
    ],
    "마라가 천문대": [
@@ -24964,6 +25250,15 @@
    ],
    "12세기": [
     "person-bhaskara-ii"
+   ],
+   "절대기하": [
+    "person-bolyai"
+   ],
+   "원적 문제": [
+    "person-bolyai"
+   ],
+   "부록": [
+    "person-bolyai"
    ],
    "브라마굽타": [
     "person-brahmagupta"
@@ -25674,6 +25969,15 @@
    "측량": [
     "person-liu-hui"
    ],
+   "외심": [
+    "person-lobachevsky"
+   ],
+   "경계선": [
+    "person-lobachevsky"
+   ],
+   "카잔 대학": [
+    "person-lobachevsky"
+   ],
    "아크탄젠트": [
     "person-madhava"
    ],
@@ -26162,6 +26466,8 @@
    "person-euclid": [
     "century-bc3",
     "concept-non-euclidean-geometry",
+    "person-bolyai",
+    "person-lobachevsky",
     "person-saccheri"
    ],
    "person-descartes": [
@@ -26305,12 +26611,14 @@
     "concept-normal-distribution",
     "concept-probability-advanced",
     "person-abel",
+    "person-bolyai",
     "person-dedekind",
     "person-dirichlet",
     "person-germain",
     "person-heine",
     "person-lambert",
     "person-laplace",
+    "person-lobachevsky",
     "person-riemann"
    ],
    "person-poincare": [
@@ -26618,6 +26926,12 @@
    "케일리": [
     "concept-matrix"
    ],
+   "person-bolyai": [
+    "concept-non-euclidean-geometry",
+    "person-euclid",
+    "person-gauss",
+    "person-lobachevsky"
+   ],
    "person-khayyam": [
     "concept-non-euclidean-geometry",
     "person-saccheri"
@@ -26634,7 +26948,15 @@
     "concept-probability-advanced",
     "person-germain",
     "person-lambert",
+    "person-lobachevsky",
     "person-saccheri"
+   ],
+   "person-lobachevsky": [
+    "concept-non-euclidean-geometry",
+    "person-bolyai",
+    "person-euclid",
+    "person-gauss",
+    "person-legendre"
    ],
    "person-saccheri": [
     "concept-non-euclidean-geometry",
@@ -26643,13 +26965,7 @@
     "person-lambert",
     "person-legendre"
    ],
-   "로바쳅스키": [
-    "concept-non-euclidean-geometry"
-   ],
    "벨트라미": [
-    "concept-non-euclidean-geometry"
-   ],
-   "보여이": [
     "concept-non-euclidean-geometry"
    ],
    "person-fisher": [
@@ -28493,6 +28809,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-bolyai",
+     "제목": "야노시 보여이",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-bolzano",
      "제목": "베른하르트 볼차노",
      "유형": "인물",
@@ -28527,6 +28849,12 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-menelaus",
@@ -31719,6 +32047,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-bolyai",
+     "제목": "야노시 보여이",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-dedekind",
      "제목": "리하르트 데데킨트",
      "유형": "인물",
@@ -31765,6 +32099,12 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-poincare",
@@ -35837,6 +36177,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-saccheri",
      "제목": "조반니 지롤라모 사케리",
      "유형": "인물",
@@ -35873,6 +36219,12 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-lambert": [
@@ -35881,6 +36233,12 @@
      "제목": "비유클리드 기하",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-bolyai",
+     "제목": "야노시 보여이",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-euler",
@@ -35901,8 +36259,72 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-saccheri",
      "제목": "조반니 지롤라모 사케리",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-lobachevsky": [
+    {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-bolyai",
+     "제목": "야노시 보여이",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-bolyai": [
+    {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -36147,6 +36569,62 @@
      "경로": "본문"
     }
    ],
+   "concept-non-euclidean-geometry": [
+    {
+     "슬러그": "person-bolyai",
+     "제목": "야노시 보여이",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-klein",
+     "제목": "펠릭스 클라인",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-lambert",
+     "제목": "요한 하인리히 람베르트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-lobachevsky",
+     "제목": "니콜라이 로바쳅스키",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-saccheri",
+     "제목": "조반니 지롤라모 사케리",
+     "유형": "인물",
+     "경로": "기여개념"
+    }
+   ],
    "episode-prague-1834": [
     {
      "슬러그": "person-bolzano",
@@ -36237,50 +36715,6 @@
      "제목": "카를 바이어슈트라스",
      "유형": "인물",
      "경로": "본문"
-    }
-   ],
-   "concept-non-euclidean-geometry": [
-    {
-     "슬러그": "person-euclid",
-     "제목": "유클리드",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-gauss",
-     "제목": "카를 프리드리히 가우스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-khayyam",
-     "제목": "오마르 하이얌",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-klein",
-     "제목": "펠릭스 클라인",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-lambert",
-     "제목": "요한 하인리히 람베르트",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-legendre",
-     "제목": "아드리앵마리 르장드르",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-saccheri",
-     "제목": "조반니 지롤라모 사케리",
-     "유형": "인물",
-     "경로": "기여개념"
     }
    ],
    "person-germain": [
@@ -36930,6 +37364,18 @@
   "순환법": "person-bhaskara-ii",
   "인물_바스카라2세": "person-bhaskara-ii",
   "차크라발라": "person-bhaskara-ii",
+  "Bolyai": "person-bolyai",
+  "Bolyai János": "person-bolyai",
+  "János Bolyai": "person-bolyai",
+  "person-bolyai": "person-bolyai",
+  "보여이": "person-bolyai",
+  "보여이 야노시": "person-bolyai",
+  "볼리아이": "person-bolyai",
+  "부록": "person-bolyai",
+  "야노스 보야이": "person-bolyai",
+  "야노시 보여이": "person-bolyai",
+  "인물_보여이": "person-bolyai",
+  "절대기하": "person-bolyai",
   "Bernard Bolzano": "person-bolzano",
   "person-bolzano": "person-bolzano",
   "베른하르트 볼차노": "person-bolzano",
@@ -37415,6 +37861,17 @@
   "유휘신술": "person-liu-hui",
   "인물_유휘": "person-liu-hui",
   "휘술": "person-liu-hui",
+  "Lobachevsky": "person-lobachevsky",
+  "Nikolai Ivanovich Lobachevsky": "person-lobachevsky",
+  "person-lobachevsky": "person-lobachevsky",
+  "Лобачевский": "person-lobachevsky",
+  "경계선": "person-lobachevsky",
+  "니콜라이 로바쳅스키": "person-lobachevsky",
+  "니콜라이 이바노비치 로바쳅스키": "person-lobachevsky",
+  "로바체프스키": "person-lobachevsky",
+  "로바쳅스키": "person-lobachevsky",
+  "상상의 기하": "person-lobachevsky",
+  "인물_로바쳅스키": "person-lobachevsky",
   "Madhava": "person-madhava",
   "Madhava of Sangamagrama": "person-madhava",
   "person-madhava": "person-madhava",
