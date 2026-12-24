@@ -18,7 +18,7 @@
   출생지: 프랑스 보몽드로마뉴
 
 기여개념: [concept-differentiation, concept-probability, concept-algebra-notation-advanced, concept-analytic-geometry]
-관련인물: [person-pascal, person-huygens]
+관련인물: [person-pascal, person-huygens, person-germain]
 관련일화: [episode-pascal-fermat-letters]
 
 이미지:

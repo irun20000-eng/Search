@@ -18,7 +18,7 @@
   출생지: 사르데냐피에몬테 토리노
 
 기여개념: [concept-calculus-of-variations, concept-differential-equation, concept-differential-equation-advanced, concept-differentiation-advanced]
-관련인물: [person-laplace, person-euler, person-cauchy]
+관련인물: [person-laplace, person-euler, person-cauchy, person-germain]
 
 이미지:
   - 파일: assets/figures/lagrange-berlin-twenty-years.svg

@@ -7653,7 +7653,8 @@
    "후속개념": [],
    "기여인물": [
     "person-stevin",
-    "person-newton"
+    "person-newton",
+    "person-hamilton"
    ],
    "이미지": [
     {
@@ -12482,7 +12483,8 @@
    ],
    "관련인물": [
     "person-pascal",
-    "person-huygens"
+    "person-huygens",
+    "person-germain"
    ],
    "이미지": [
     {
@@ -16272,7 +16274,8 @@
     "person-laplace",
     "person-abel",
     "person-heine",
-    "person-riemann"
+    "person-riemann",
+    "person-germain"
    ],
    "이미지": [
     {
@@ -16345,6 +16348,128 @@
    ],
    "자수": 10726,
    "시각화": 8
+  },
+  {
+   "유형": "인물",
+   "제목": "소피 제르맹",
+   "슬러그": "person-germain",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "제르맹",
+    "제르멩",
+    "소피제르맹",
+    "Sophie Germain",
+    "Marie-Sophie Germain",
+    "소피 제르맹 소수",
+    "제르맹 소수",
+    "제르맹의 정리"
+   ],
+   "볼트파일명": "인물_제르맹",
+   "세기": [
+    18,
+    19
+   ],
+   "분야": [
+    "정수론"
+   ],
+   "교과": [
+    "공통수학1",
+    "대수"
+   ],
+   "난이도": "심화",
+   "요약": "학교에 들어갈 수 없어 남학생의 이름으로 답안을 낸 프랑스 수학자. 나머지를 시계처럼 늘어놓는 방법으로 페르마의 마지막 정리를 통째로 겨냥한 계획을 세웠다. 11이라는 소수 하나로 그 계획을 따라가고, 200년 가까이 각주 하나로만 알려졌던 까닭을 살핀다.",
+   "태그": [
+    "수학사",
+    "제르맹",
+    "페르마의 마지막 정리",
+    "정수론",
+    "나머지",
+    "합동",
+    "소수",
+    "가우스",
+    "르장드르",
+    "르블랑",
+    "탄성",
+    "여성 수학자",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1776,
+    "사망": 1831,
+    "출생지": "프랑스 파리"
+   },
+   "관련인물": [
+    "person-gauss",
+    "person-legendre",
+    "person-fermat",
+    "person-lagrange",
+    "person-kummer"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/germain-residue-clocks.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "나머지를 둥글게 놓은 시계 둘이다. 왼쪽은 11로 나눈 나머지 0부터 10까지이고 다섯제곱의 나머지인 1과 10이 칠해져 있다. 오른쪽은 31로 나눈 나머지 0부터 30까지이고 1, 5, 6, 25, 26, 30이 칠해져 있다. 왼쪽 아래에는 이웃한 짝이 없다, 오른쪽 아래에는 5와 6, 25와 26이 이웃한다고 적혀 있다. 0은 빼고 본다."
+    },
+    {
+     "파일": "assets/figures/germain-auxiliary-primes.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "지수 3, 5, 7마다 후보 소수를 작은 것부터 여덟 개씩 놓은 표다. 조건에 맞는 것은 칠한 칸이다. 지수 3은 7, 13, 19, 31, 37, 43, 61, 67 가운데 7과 13이 맞는다. 지수 5는 11, 31, 41, 61, 71, 101, 131, 151 가운데 11, 41, 71, 101이 맞는다. 지수 7은 29, 43, 71, 113, 127, 197, 211, 239 가운데 29, 71, 113이 맞는다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "라우벤바허 · 펭겔리, \"Voici ce que j'ai trouvé\": Sophie Germain's grand plan to prove Fermat's Last Theorem, arXiv 0801.1809v3(Historia Mathematica, 2010) — 1819년 가우스에게 보낸 편지와 원고 A · B의 원문과 영역, 계획의 실패, 증명의 실수, 르장드르와의 관계, 재평가",
+     "URL": "https://arxiv.org/pdf/0801.1809",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor History of Mathematics, Sophie Germain — 가족과 어린 시절, 르블랑이라는 이름, 탄성판 상, 병과 죽음, 사망 증명서",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Germain/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "마리아 탐부쿠, An Award Letter Too Late to Receive: Considering Sophie Germain's Mathematical Correspondence, Journal of Epistolary Studies 4(1), 2025 — 남은 편지의 수와 날짜, 1816년 시상식의 초대장, 1826년과 1831년의 편지",
+     "URL": "https://jes-ojs-utrgv.tdl.org/jes/article/download/57/33/86",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "도라 무시엘락, Germain and Her Fearless Attempt to Prove Fermat's Last Theorem, arXiv 1904.03553 — 1804년 첫 편지의 원문, 학술원의 페르마 문제 공모와 이름 없는 응모작, 서른아홉 자리, 르장드르의 각주 1825년, 델첸티나의 연구",
+     "URL": "https://arxiv.org/abs/1904.03553",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor History of Mathematics, Fermat's last theorem — 두 경우로 나누기, 100과 197까지의 첫째 경우, 지수 5의 증명과 디리클레 · 르장드르",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat's_last_theorem/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Encyclopaedia Britannica, Sophie Germain(준 배로그린) — 1829년의 발병, 괴팅겐 명예박사, 각주 1825년",
+     "URL": "https://www.britannica.com/biography/Sophie-Germain",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor History of Mathematics, Guglielmo Libri — 원고 수집과 절도, 1850년의 유죄 판결, 1861년의 경매",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Libri/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-germain/note.md",
+   "세기전체": [
+    18,
+    19
+   ],
+   "자수": 7328,
+   "시각화": 5
   },
   {
    "유형": "인물",
@@ -16544,7 +16669,8 @@
    "관련인물": [
     "person-laplace",
     "person-euler",
-    "person-cauchy"
+    "person-cauchy",
+    "person-germain"
    ],
    "이미지": [
     {
@@ -16811,6 +16937,9 @@
    },
    "기여개념": [
     "concept-non-euclidean-geometry"
+   ],
+   "관련인물": [
+    "person-germain"
    ],
    "이미지": [
     {
@@ -18372,6 +18501,128 @@
   },
   {
    "유형": "인물",
+   "제목": "윌리엄 로언 해밀턴",
+   "슬러그": "person-hamilton",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "해밀턴",
+    "해밀톤",
+    "윌리엄로언해밀턴",
+    "윌리엄 해밀턴",
+    "William Rowan Hamilton",
+    "Hamilton",
+    "사원수",
+    "쿼터니언"
+   ],
+   "볼트파일명": "인물_해밀턴",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "대수학",
+    "해석학"
+   ],
+   "교과": [
+    "공통수학1",
+    "기하"
+   ],
+   "난이도": "심화",
+   "요약": "수 셋을 묶어 곱하려다 십수 년을 막혔던 아일랜드의 수학자. 셋으로는 왜 막히는지를 3 × 5 = 15 한 줄로 엿보고, 그가 이튿날 친구에게 쓴 편지를 따라 넷째 수가 나오는 자리를 셈한다. 다리에 새긴 식과 불행한 결혼 이야기는 자료와 견준다.",
+   "태그": [
+    "수학사",
+    "해밀턴",
+    "사원수",
+    "세 짝",
+    "복소수",
+    "교환법칙",
+    "절댓값",
+    "브룸 다리",
+    "아일랜드",
+    "원뿔 굴절",
+    "해밀턴 역학",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1805,
+    "사망": 1865,
+    "출생지": "아일랜드 더블린"
+   },
+   "기여개념": [
+    "concept-vector"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/hamilton-three-or-four.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "정사각형 조각으로 나타낸 네 줄이다. 첫 줄은 3이고 넓이 1, 1, 1인 정사각형 셋이다. 둘째 줄은 5이고 넓이 1과 4인 정사각형 둘이다. 셋째 줄은 정사각형 셋으로 만든 15이고 넓이 9, 4, 1을 모아도 14여서 1이 모자란다고 적혀 있다. 넷째 줄은 정사각형 넷으로 만든 15이고 넓이 9, 4, 1, 1이 딱 맞는다."
+    },
+    {
+     "파일": "assets/figures/hamilton-turning-order.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "i, j, k가 삼각형 모양으로 놓여 있고 화살표가 i에서 j, j에서 k, k에서 i로 돈다. 오른쪽에 화살표를 따라 곱하면 ij = k, jk = i, ki = j이고, 거슬러 곱하면 ji = −k, kj = −i, ik = −j라고 적혀 있다. 그 아래에 같은 것끼리 곱하면 모두 −1이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor History of Mathematics, William Rowan Hamilton — 어린 시절과 천문대, 원뿔 굴절, 1833년의 짝, 아이들의 물음, 톰슨과 케일리의 평, 외국인 회원",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "해밀턴이 존 그레이브스에게 보낸 편지, 1843년 10월 17일(Philosophical Magazine 25, 1844, 489~495쪽), 윌킨스 편집 — ij를 두고 한 추론, 모자란 (bz − cy)의 제곱, 넷째 차원, 곱셈표, 절댓값 확인",
+     "URL": "https://ftp.gwdg.de/pub/misc/EMIS/classics/Hamilton/QLetter.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "아너 판 베르던, Marriage and Quaternions: Hamilton's Eureka Moment, Irish Mathematical Society Bulletin 97, 2026 — 1858년과 1865년 편지의 인용, 수첩, 핸킨스의 의심과 반론, 결혼과 술에 관한 소문의 뿌리",
+     "URL": "https://www.irishmathsoc.org/current/wef/Articles/Hamilton/Hamilton-wef.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Dictionary of Irish Biography, Hamilton, Sir William Rowan(데이비드 스피어먼) — 광학과 역학, 사원수의 쓰임과 영향, 칸트, 결혼, 오늘의 평가",
+     "URL": "https://www.dib.ie/biography/hamilton-sir-william-rowan-a3769",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor Extras, The Eight Squares Identity — 1843년 12월 26일과 1844년 1월 18일 그레이브스의 편지, 여덟 제곱의 항등식",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Eight_Squares_Identity/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor Extras, Algebraic Triplets — 사원수를 찾은 뒤에도 세 짝을 계속 찾은 사람들, 1845년의 논문들",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Algebraic_Triplets",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "에이미 부크먼, A Brief History of Quaternions and of the Theory of Holomorphic Functions of Quaternionic Variables, arXiv 1111.6088, 2011 — 세 짝에서 ij가 될 수 있는 것을 하나씩 지우는 논증, 프로베니우스의 정리",
+     "URL": "https://arxiv.org/abs/1111.6088",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor History of Mathematics, John Thomas Graves — 1843년 10월 26일의 답장, 여덟 짝과 케일리의 1845년 발표, 1847년에야 실린 기록, 데옌의 1818년 결과",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Graves_John/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-hamilton/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 6309,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "에두아르트 하이네",
    "슬러그": "person-heine",
    "날짜": "2026-08-29",
@@ -19094,6 +19345,9 @@
     "사망": 1893,
     "출생지": "브란덴부르크 조라우"
    },
+   "관련인물": [
+    "person-germain"
+   ],
    "이미지": [
     {
      "파일": "assets/portraits/kummer-before-1893.webp",
@@ -21009,6 +21263,7 @@
     "person-euler",
     "person-fourier",
     "person-gauss",
+    "person-germain",
     "person-halley",
     "person-hong-jeong-ha",
     "person-jakob-bernoulli",
@@ -21059,6 +21314,8 @@
     "person-frege",
     "person-galois",
     "person-gauss",
+    "person-germain",
+    "person-hamilton",
     "person-heine",
     "person-hilbert",
     "person-jacobi",
@@ -21233,6 +21490,7 @@
     "person-fermat",
     "person-fourier",
     "person-gregory",
+    "person-hamilton",
     "person-heine",
     "person-jacobi",
     "person-jakob-bernoulli",
@@ -21297,6 +21555,7 @@
     "person-diophantus",
     "person-fibonacci",
     "person-galois",
+    "person-hamilton",
     "person-hilbert",
     "person-hong-jeong-ha",
     "person-jakob-bernoulli",
@@ -21419,6 +21678,7 @@
     "person-euler",
     "person-fermat",
     "person-gauss",
+    "person-germain",
     "person-jacobi",
     "person-kronecker",
     "person-kummer",
@@ -21713,6 +21973,8 @@
     "person-cardano",
     "person-diophantus",
     "person-galois",
+    "person-germain",
+    "person-hamilton",
     "person-hong-jeong-ha",
     "person-khayyam",
     "person-nam-byeong-gil",
@@ -21769,6 +22031,7 @@
     "person-de-moivre",
     "person-euler",
     "person-gauss",
+    "person-hamilton",
     "person-kepler",
     "person-khayyam",
     "person-klein",
@@ -21802,6 +22065,7 @@
     "person-aryabhata",
     "person-fibonacci",
     "person-galois",
+    "person-germain",
     "person-hipparchus",
     "person-hong-jeong-ha",
     "person-legendre",
@@ -21961,9 +22225,11 @@
     "person-galileo",
     "person-galois",
     "person-gauss",
+    "person-germain",
     "person-godel",
     "person-gregory",
     "person-halley",
+    "person-hamilton",
     "person-heine",
     "person-hilbert",
     "person-hipparchus",
@@ -22106,9 +22372,11 @@
     "person-galileo",
     "person-galois",
     "person-gauss",
+    "person-germain",
     "person-godel",
     "person-gregory",
     "person-halley",
+    "person-hamilton",
     "person-heine",
     "person-hilbert",
     "person-hipparchus",
@@ -22539,6 +22807,8 @@
     "person-frege",
     "person-galois",
     "person-gauss",
+    "person-germain",
+    "person-hamilton",
     "person-heine",
     "person-jacobi",
     "person-klein",
@@ -23010,7 +23280,8 @@
    ],
    "복소수": [
     "concept-complex-number",
-    "concept-complex-number-advanced"
+    "concept-complex-number-advanced",
+    "person-hamilton"
    ],
    "허수": [
     "concept-complex-number"
@@ -23025,7 +23296,8 @@
     "concept-complex-number",
     "concept-complex-number-advanced",
     "concept-probability-advanced",
-    "person-gauss"
+    "person-gauss",
+    "person-germain"
    ],
    "대수학의 기본정리": [
     "concept-complex-number-advanced"
@@ -23528,10 +23800,12 @@
     "concept-vector"
    ],
    "사원수": [
-    "concept-vector"
+    "concept-vector",
+    "person-hamilton"
    ],
    "해밀턴": [
-    "concept-vector"
+    "concept-vector",
+    "person-hamilton"
    ],
    "그라스만": [
     "concept-vector"
@@ -23962,7 +24236,8 @@
    "정수론": [
     "person-diophantus",
     "person-fermat",
-    "person-fibonacci"
+    "person-fibonacci",
+    "person-germain"
    ],
    "디오판토스방정식": [
     "person-diophantus"
@@ -24137,6 +24412,36 @@
     "person-hilbert",
     "person-klein"
    ],
+   "제르맹": [
+    "person-germain"
+   ],
+   "페르마의 마지막 정리": [
+    "person-germain",
+    "person-kummer"
+   ],
+   "나머지": [
+    "person-germain"
+   ],
+   "합동": [
+    "person-germain"
+   ],
+   "소수": [
+    "person-germain"
+   ],
+   "르장드르": [
+    "person-germain",
+    "person-jacobi",
+    "person-legendre"
+   ],
+   "르블랑": [
+    "person-germain"
+   ],
+   "탄성": [
+    "person-germain"
+   ],
+   "여성 수학자": [
+    "person-germain"
+   ],
    "연속체가설": [
     "person-godel"
    ],
@@ -24161,6 +24466,27 @@
    ],
    "핼리의 방법": [
     "person-halley"
+   ],
+   "세 짝": [
+    "person-hamilton"
+   ],
+   "교환법칙": [
+    "person-hamilton"
+   ],
+   "절댓값": [
+    "person-hamilton"
+   ],
+   "브룸 다리": [
+    "person-hamilton"
+   ],
+   "아일랜드": [
+    "person-hamilton"
+   ],
+   "원뿔 굴절": [
+    "person-hamilton"
+   ],
+   "해밀턴 역학": [
+    "person-hamilton"
    ],
    "하이네": [
     "person-heine",
@@ -24247,10 +24573,6 @@
    ],
    "네 제곱수 정리": [
     "person-jacobi"
-   ],
-   "르장드르": [
-    "person-jacobi",
-    "person-legendre"
    ],
    "로피탈": [
     "person-johann-bernoulli"
@@ -24339,9 +24661,6 @@
     "person-kummer"
    ],
    "아이디얼": [
-    "person-kummer"
-   ],
-   "페르마의 마지막 정리": [
     "person-kummer"
    ],
    "정규소수": [
@@ -24888,6 +25207,7 @@
     "concept-differentiation",
     "concept-probability",
     "episode-pascal-fermat-letters",
+    "person-germain",
     "person-huygens",
     "person-pascal"
    ],
@@ -25002,6 +25322,7 @@
     "person-abel",
     "person-dedekind",
     "person-dirichlet",
+    "person-germain",
     "person-heine",
     "person-laplace",
     "person-riemann"
@@ -25081,6 +25402,7 @@
     "concept-differentiation-advanced",
     "person-cauchy",
     "person-euler",
+    "person-germain",
     "person-laplace"
    ],
    "person-galileo": [
@@ -25297,7 +25619,8 @@
    ],
    "person-legendre": [
     "concept-non-euclidean-geometry",
-    "concept-probability-advanced"
+    "concept-probability-advanced",
+    "person-germain"
    ],
    "람베르트": [
     "concept-non-euclidean-geometry"
@@ -25415,10 +25738,10 @@
    "person-al-kashi": [
     "concept-trigonometry-advanced"
    ],
-   "person-stevin": [
+   "person-hamilton": [
     "concept-vector"
    ],
-   "윌리엄 로언 해밀턴": [
+   "person-stevin": [
     "concept-vector"
    ],
    "조사이어 윌러드 기브스": [
@@ -25440,6 +25763,16 @@
     "person-abel",
     "person-cauchy",
     "person-dedekind"
+   ],
+   "person-germain": [
+    "person-fermat",
+    "person-gauss",
+    "person-kummer",
+    "person-lagrange",
+    "person-legendre"
+   ],
+   "person-kummer": [
+    "person-germain"
    ]
   },
   "역링크": {
@@ -27345,6 +27678,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-hipparchus",
      "제목": "히파르코스",
      "유형": "인물",
@@ -27477,6 +27816,12 @@
      "제목": "카를 프리드리히 가우스",
      "유형": "인물",
      "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "본문"
     },
     {
      "슬러그": "person-kummer",
@@ -28365,6 +28710,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-huygens",
      "제목": "크리스티안 하위헌스",
      "유형": "인물",
@@ -29019,6 +29370,12 @@
     {
      "슬러그": "person-dedekind",
      "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
      "유형": "인물",
      "경로": "본문"
     },
@@ -30119,6 +30476,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-halley",
      "제목": "에드먼드 핼리",
      "유형": "인물",
@@ -30305,6 +30668,12 @@
     {
      "슬러그": "person-dirichlet",
      "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
      "유형": "인물",
      "경로": "관련인물"
     },
@@ -33589,6 +33958,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-riemann",
      "제목": "베른하르트 리만",
      "유형": "인물",
@@ -33707,6 +34082,12 @@
      "제목": "복소수 (확장편)",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "기여개념"
     },
     {
      "슬러그": "person-newton",
@@ -34219,6 +34600,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-jacobi",
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
@@ -34397,6 +34784,14 @@
      "경로": "본문"
     }
    ],
+   "person-hamilton": [
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "기여인물"
+    }
+   ],
    "person-galois": [
     {
      "슬러그": "person-abel",
@@ -34415,6 +34810,12 @@
      "제목": "리하르트 데데킨트",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "episode-bernoulli-tomb": [
@@ -34485,6 +34886,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-heine",
      "제목": "에두아르트 하이네",
      "유형": "인물",
@@ -34533,6 +34940,38 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "기여개념"
+    }
+   ],
+   "person-germain": [
+    {
+     "슬러그": "person-fermat",
+     "제목": "피에르 드 페르마",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-kummer",
+     "제목": "에른스트 쿠머",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-lagrange",
+     "제목": "조제프루이 라그랑주",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "episode-huygens-anagram": [
@@ -35366,6 +35805,17 @@
   "인물_카를 프리드리히 가우스": "person-gauss",
   "카를 프리드리히 가우스": "person-gauss",
   "칼 프리드리히 가우스": "person-gauss",
+  "Marie-Sophie Germain": "person-germain",
+  "Sophie Germain": "person-germain",
+  "person-germain": "person-germain",
+  "소피 제르맹": "person-germain",
+  "소피 제르맹 소수": "person-germain",
+  "소피제르맹": "person-germain",
+  "인물_제르맹": "person-germain",
+  "제르맹": "person-germain",
+  "제르맹 소수": "person-germain",
+  "제르맹의 정리": "person-germain",
+  "제르멩": "person-germain",
   "Kurt Gödel": "person-godel",
   "person-godel": "person-godel",
   "괴델": "person-godel",
@@ -35392,6 +35842,17 @@
   "인물_에드먼드 핼리": "person-halley",
   "핼리": "person-halley",
   "핼리의 방법": "person-halley",
+  "Hamilton": "person-hamilton",
+  "William Rowan Hamilton": "person-hamilton",
+  "person-hamilton": "person-hamilton",
+  "사원수": "person-hamilton",
+  "윌리엄 로언 해밀턴": "person-hamilton",
+  "윌리엄 해밀턴": "person-hamilton",
+  "윌리엄로언해밀턴": "person-hamilton",
+  "인물_해밀턴": "person-hamilton",
+  "쿼터니언": "person-hamilton",
+  "해밀턴": "person-hamilton",
+  "해밀톤": "person-hamilton",
   "Eduard Heine": "person-heine",
   "Heine": "person-heine",
   "person-heine": "person-heine",

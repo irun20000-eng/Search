@@ -39,7 +39,7 @@
     출처: 2
 선행개념: []
 후속개념: []
-기여인물: [person-stevin, person-newton]
+기여인물: [person-stevin, person-newton, person-hamilton]
 이미지:
   - 파일: assets/figures/vector-three-plus-four.svg
     출처: 직접 제작
