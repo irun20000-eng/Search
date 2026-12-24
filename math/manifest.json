@@ -3338,7 +3338,7 @@
    "세기전체": [
     3
    ],
-   "자수": 11615,
+   "자수": 11623,
    "시각화": 5
   },
   {
@@ -5118,6 +5118,125 @@
    "시각화": 9
   },
   {
+   "유형": "인물",
+   "제목": "주세걸",
+   "슬러그": "person-zhu-shijie",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "주스제",
+    "朱世傑",
+    "산학계몽",
+    "算學啓蒙",
+    "사원옥감",
+    "四元玉鑒",
+    "천원술",
+    "사원술",
+    "Zhu Shijie",
+    "Chu Shih-chieh"
+   ],
+   "볼트파일명": "인물_주세걸",
+   "세기": [
+    13,
+    14
+   ],
+   "분야": [
+    "대수학",
+    "산술",
+    "수학사"
+   ],
+   "교과": [
+    "공통수학1",
+    "대수",
+    "확률과 통계"
+   ],
+   "난이도": "표준",
+   "요약": "스무 해 넘게 떠돌며 가르친 원나라의 수학 선생. 미지수 넷을 판의 네 방향에 놓고 하나씩 지웠고, 쌓은 더미의 개수를 파스칼 삼각형의 수로 셌다. 그의 입문서는 조선 산학의 교과서가 되었다.",
+   "태그": [
+    "수학사",
+    "주세걸",
+    "산학계몽",
+    "사원옥감",
+    "천원술",
+    "사원술",
+    "연립방정식",
+    "파스칼의 삼각형",
+    "이항계수",
+    "계차",
+    "원나라",
+    "조선 산학"
+   ],
+   "생몰": {
+    "출생": 1260,
+    "사망": 1320,
+    "출생지": "연산(오늘의 베이징 부근). 태어나고 죽은 해는 책이 나온 해로 어림한 값이다"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/zhu-four-unknowns.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "왼쪽은 네 미지수의 자리다. 가운데 칸에 태가 있고 아래 칸이 천, 왼쪽 칸이 지, 오른쪽 칸이 인, 위 칸이 물이다. 오른쪽은 가로 세 칸, 세로 네 칸인 판에 방정식 하나를 놓은 것이다. 맨 윗줄은 왼쪽부터 2, 0, 태이고, 둘째 줄은 −1, 2, 0, 셋째 줄은 모두 0, 넷째 줄은 0, 0, 1이다."
+    },
+    {
+     "파일": "assets/figures/zhu-soldiers-differences.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "세제곱수 27, 64, 125, 216, 343을 맨 윗줄에 놓고 이웃한 수의 차를 아래로 적어 내려간 표다. 둘째 줄은 37, 61, 91, 127, 셋째 줄은 24, 30, 36, 넷째 줄은 6, 6이다. 각 줄의 맨 앞에 있는 27, 37, 24, 6에 색을 칠했다. 아래에는 15일 동안의 합을 구하는 식과 답 23400이 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Zhu Shijie — 책이 나온 해로만 어림한 생몰년, 막약의 서문에 나온 스무 해의 떠돌이 생활, 『산학계몽』과 『사원옥감』, 「옛 방법」이라 적힌 여덟 제곱까지의 삼각형, 병사 모집 문제의 답과 오늘의 식, 완원의 재발견",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Zhu_Shijie/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "주세걸, 『사원옥감』(위키문헌) — 1303년 막약과 조이의 서문, 고법칠승방도, 네 가지 보기 문제(일기혼원·양의화원·삼재운원·사상회원), 교초형단·과타첩장의 더미 문제, 여상초수의 병사 모집 문제",
+     "URL": "https://zh.wikisource.org/wiki/%E5%9B%9B%E5%85%83%E7%8E%89%E9%91%92",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "한국민족문화대백과사전, 신편산학계몽 — 1299년 편찬, 20문 259문제, 1280~1303년 무렵의 활동, 여말선초의 전래, 경오자본과 그 뒤의 조선 판본들",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0080257",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Wikipedia, Jade Mirror of the Four Unknowns — 미지수 개수별 문제 수, 보기 문제 넷의 방정식, 4차 보간 공식에 대한 평가",
+     "URL": "https://en.wikipedia.org/wiki/Jade_Mirror_of_the_Four_Unknowns",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "홍성사·홍영희·이승온, Siyuan Yujian in the Joseon Mathematics, 한국수학사학회지 30(4), 2017 — 천원술을 다룬 책으로 남은 것은 이야와 주세걸의 것뿐이라는 것, 『산학계몽』 끝 장의 천원술과 1430년 이전의 수입, 문제 수, 나사림의 1835년 풀이와 1839년 교정본, 19세기 중엽 조선의 사원옥감 연구",
+     "URL": "https://koreascience.kr/article/JAKO201726439418893.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "이상구·이재화, 최석정의 산학연구와 《양와집》의 저자 이세구, 한국수학사학회지 28(2), 2015 — 주세걸의 생몰을 1249~1314로 적은 것, 최석정이 편지에서 『산학계몽』의 이승동제를 쓴 것",
+     "URL": "https://koreascience.or.kr/article/JAKO201514751393431.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "한국민족문화대백과사전, 신편산학계몽 권중 — 중국에서 전하지 않던 『산학계몽』, 김시진의 1660년 중간본, 조선과 중국 산학의 갈림",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0033496",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-zhu-shijie/note.md",
+   "세기전체": [
+    13,
+    14
+   ],
+   "자수": 7184,
+   "시각화": 7
+  },
+  {
    "유형": "세기",
    "제목": "14세기",
    "슬러그": "century-14c",
@@ -6749,7 +6868,7 @@
    "세기전체": [
     16
    ],
-   "자수": 8850,
+   "자수": 8854,
    "시각화": 6
   },
   {
@@ -9307,7 +9426,7 @@
    "세기전체": [
     17
    ],
-   "자수": 8055,
+   "자수": 8059,
    "시각화": 5
   },
   {
@@ -11905,6 +12024,140 @@
   },
   {
    "유형": "인물",
+   "제목": "최석정",
+   "슬러그": "person-choi-seok-jeong",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "崔錫鼎",
+    "명곡",
+    "明谷",
+    "구수략",
+    "九數略",
+    "지수귀문도",
+    "구구모수변궁양도",
+    "Choi Seok-jeong"
+   ],
+   "볼트파일명": "인물_최석정",
+   "세기": [
+    17,
+    18
+   ],
+   "분야": [
+    "산술",
+    "천문학",
+    "철학"
+   ],
+   "교과": [
+    "중등수학",
+    "확률과 통계"
+   ],
+   "난이도": "표준",
+   "요약": "여러 차례 영의정을 지낸 조선의 문신. 『구수략』에 아홉 줄짜리 직교라틴방진과 거북 등 모양의 수 배치를 남겼다. 그가 적은 숫자를 옮겨 직접 셈하고, 「오일러보다 앞섰다」는 말의 근거를 따진다.",
+   "태그": [
+    "수학사",
+    "최석정",
+    "구수략",
+    "직교라틴방진",
+    "라틴방진",
+    "마방진",
+    "지수귀문도",
+    "오일러",
+    "조선 산학",
+    "조합론",
+    "17세기",
+    "18세기"
+   ],
+   "생몰": {
+    "출생": 1646,
+    "사망": 1715,
+    "출생지": "조선. 본관은 전주"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/choi-orthogonal-nine.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "가로세로 아홉 칸인 판의 칸마다 두 자리 숫자가 하나씩 적혀 있다. 굵은 선이 판을 세 칸씩 아홉 묶음으로 나눈다. 왼쪽 위에서 오른쪽 아래로 가는 대각선은 앞 숫자가 모두 5이고, 오른쪽 위에서 왼쪽 아래로 가는 대각선은 뒤 숫자가 모두 5이다. 두 대각선에 서로 다른 색을 칠했고, 가운데 칸 55에서 만난다."
+    },
+    {
+     "파일": "assets/figures/choi-turtle-hexagons.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "정육각형 아홉 개가 위에서부터 한 개, 두 개, 세 개, 두 개, 한 개로 붙어 마름모꼴을 이룬다. 꼭짓점 서른 개에 1부터 30까지가 한 번씩 적혀 있다. 맨 위 꼭짓점은 5, 맨 아래 꼭짓점은 1이고, 육각형 안에는 저마다 여섯 수의 합 93이 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Choi Seok-jeong — 생애, 『구수략』의 직교라틴방진과 지수귀문도의 원본 그림과 옮긴 숫자, 『조합론 디자인 편람』의 문장, 『구수략』에 대한 이상욱의 평가, 파커의 1959년 결과",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Choi_Seok-jeong/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "김성숙·강미경, 최석정의 직교라틴방진, 한국수학사학회지 23(3), 2010 — 『구수략』 부록의 방진 하나하나, 「한 번도 겹치지 않는다」와 「새로 정했다」는 원문, 구성법과 마방진에 대한 언급이 없다는 것, 구수음도의 잘못 적힌 두 수, 10차 방진, 오일러 추측의 역사",
+     "URL": "https://coding.yonsei.ac.kr/contents/src/KSHSBA_2010_v23n3_21.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "한국민족문화대백과사전, 최석정 — 가계와 양자, 관직, 1701년 영의정과 1710년까지의 열 차례 입상, 1711년 이후의 은퇴, 저서",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0057376",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "한국민족문화대백과사전, 구수략 — 4권 2책의 구성과 갑·을·병·정 네 편, 『구장산술』의 아홉 장을 음양의 네 갈래로 나눈 것, 보에티우스와의 비교",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0005877",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Jon-Lark Kim 외, Recent results on Choi’s orthogonal Latin squares, arXiv:1812.02202 — 아홉 줄 방진의 숫자, 세 줄짜리 두 방진에서 만들어지는 구조와 리궈웨이(Ko-Wei Lih)의 구성",
+     "URL": "https://arxiv.org/abs/1812.02202",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "송홍엽, 오일러를 앞선 최석정의 오일러방진, 한국수학사학회 초청강연 자료, 2013 — 61년과 67년의 셈법, 오일러의 1776년 발표와 1782년 출판, 두 대각선이 모두 5라서 마방진이 되는 것, 알려지게 된 경위",
+     "URL": "https://coding.yonsei.ac.kr/publications/csj/20131123presentation_song.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "이상구·이재화, 최석정의 산학연구와 《양와집》의 저자 이세구, 한국수학사학회지 28(2), 2015 — 이세구에게 보낸 편지 24통, 『산법통종』 필사, 『산학계몽』의 이승동제와 시각 환산",
+     "URL": "https://koreascience.or.kr/article/JAKO201514751393431.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "한상근, 우리나라 수학이야기: 조선시대 최석정, 서울대학교 수리과학부 소식지 17호, 2010 — 『구수략』을 1710년 무렵으로 추측한 것, 『산학원본』의 서문",
+     "URL": "https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_News&wr_id=575",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "위키백과, 구수략 — 아홉 줄 방진의 숫자, 간행 시기를 1710~1715년 무렵으로 추정한 것",
+     "URL": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%88%98%EB%9E%B5",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Donghwi Park, Range of magic constant on Hexagonal Tortoise Problem, arXiv:1501.03104 — 지수귀문도의 합이 77부터 109까지 될 수 있다는 것, 수를 거꾸로 바꾸는 정리",
+     "URL": "https://arxiv.org/abs/1501.03104",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-choi-seok-jeong/note.md",
+   "세기전체": [
+    17,
+    18
+   ],
+   "자수": 6689,
+   "시각화": 6
+  },
+  {
+   "유형": "인물",
    "제목": "아브라암 드무아브르",
    "슬러그": "person-de-moivre",
    "날짜": "2026-08-28",
@@ -13347,7 +13600,7 @@
    "세기전체": [
     17
    ],
-   "자수": 5961,
+   "자수": 5969,
    "시각화": 3
   },
   {
@@ -19994,7 +20247,8 @@
     "concept-trigonometry",
     "person-al-tusi",
     "person-fibonacci",
-    "person-qin-jiushao"
+    "person-qin-jiushao",
+    "person-zhu-shijie"
    ],
    "14": [
     "century-14c",
@@ -20003,7 +20257,8 @@
     "concept-trigonometry-advanced",
     "person-al-kashi",
     "person-madhava",
-    "person-oresme"
+    "person-oresme",
+    "person-zhu-shijie"
    ],
    "15": [
     "century-15c",
@@ -20074,6 +20329,7 @@
     "person-briggs",
     "person-burgi",
     "person-cavalieri",
+    "person-choi-seok-jeong",
     "person-de-moivre",
     "person-descartes",
     "person-fermat",
@@ -20118,6 +20374,7 @@
     "episode-priority-dispute",
     "person-bayes",
     "person-berkeley",
+    "person-choi-seok-jeong",
     "person-dalembert",
     "person-de-moivre",
     "person-euler",
@@ -20219,9 +20476,11 @@
     "century-bc2",
     "person-al-kashi",
     "person-al-khwarizmi",
+    "person-choi-seok-jeong",
     "person-fibonacci",
     "person-nicomachus",
-    "person-recorde"
+    "person-recorde",
+    "person-zhu-shijie"
    ],
    "대수": [
     "century-13c",
@@ -20268,6 +20527,7 @@
     "person-bhaskara-ii",
     "person-brahmagupta",
     "person-burgi",
+    "person-choi-seok-jeong",
     "person-copernicus",
     "person-eratosthenes",
     "person-euler",
@@ -20411,7 +20671,8 @@
     "person-recorde",
     "person-tartaglia",
     "person-viete",
-    "person-wallis"
+    "person-wallis",
+    "person-zhu-shijie"
    ],
    "기하학": [
     "century-16c",
@@ -20654,6 +20915,7 @@
    "철학": [
     "person-berkeley",
     "person-bolzano",
+    "person-choi-seok-jeong",
     "person-descartes",
     "person-leibniz"
    ],
@@ -20666,7 +20928,8 @@
    ],
    "수학사": [
     "person-copernicus",
-    "person-kepler"
+    "person-kepler",
+    "person-zhu-shijie"
    ],
    "미분방정식": [
     "person-dalembert",
@@ -20785,6 +21048,7 @@
     "person-archimedes",
     "person-bhaskara-ii",
     "person-brahmagupta",
+    "person-choi-seok-jeong",
     "person-eratosthenes",
     "person-euclid",
     "person-qin-jiushao"
@@ -20808,7 +21072,8 @@
     "person-qin-jiushao",
     "person-recorde",
     "person-tartaglia",
-    "person-viete"
+    "person-viete",
+    "person-zhu-shijie"
    ],
    "수학": [
     "concept-algebra-notation-advanced",
@@ -20888,12 +21153,14 @@
     "person-hipparchus",
     "person-legendre",
     "person-pitiscus",
-    "person-ptolemy"
+    "person-ptolemy",
+    "person-zhu-shijie"
    ],
    "확률과 통계": [
     "concept-normal-distribution",
     "concept-probability",
     "person-bayes",
+    "person-choi-seok-jeong",
     "person-de-moivre",
     "person-gauss",
     "person-halley",
@@ -20901,7 +21168,8 @@
     "person-jakob-bernoulli",
     "person-kolmogorov",
     "person-laplace",
-    "person-legendre"
+    "person-legendre",
+    "person-zhu-shijie"
    ],
    "미적분": [
     "concept-series",
@@ -21021,6 +21289,7 @@
     "person-cardano",
     "person-cauchy",
     "person-cavalieri",
+    "person-choi-seok-jeong",
     "person-copernicus",
     "person-dalembert",
     "person-de-moivre",
@@ -21083,6 +21352,7 @@
     "person-weierstrass",
     "person-zhang-heng",
     "person-zhao-shuang",
+    "person-zhu-shijie",
     "person-zu-chongzhi"
    ]
   },
@@ -21161,6 +21431,7 @@
     "person-burgi",
     "person-cardano",
     "person-cavalieri",
+    "person-choi-seok-jeong",
     "person-copernicus",
     "person-dalembert",
     "person-de-moivre",
@@ -21219,6 +21490,7 @@
     "person-wallis",
     "person-zhang-heng",
     "person-zhao-shuang",
+    "person-zhu-shijie",
     "person-zu-chongzhi"
    ],
    "13세기": [
@@ -21469,6 +21741,7 @@
     "person-briggs",
     "person-burgi",
     "person-cavalieri",
+    "person-choi-seok-jeong",
     "person-de-moivre",
     "person-descartes",
     "person-fermat",
@@ -21532,6 +21805,7 @@
     "episode-priority-dispute",
     "person-bayes",
     "person-berkeley",
+    "person-choi-seok-jeong",
     "person-dalembert",
     "person-de-moivre",
     "person-euler",
@@ -21558,6 +21832,7 @@
     "concept-series",
     "concept-series-advanced",
     "concept-trigonometry",
+    "person-choi-seok-jeong",
     "person-dalembert",
     "person-euler",
     "person-johann-bernoulli",
@@ -22914,6 +23189,31 @@
    "구엘딘": [
     "person-cavalieri"
    ],
+   "최석정": [
+    "person-choi-seok-jeong"
+   ],
+   "구수략": [
+    "person-choi-seok-jeong"
+   ],
+   "직교라틴방진": [
+    "person-choi-seok-jeong"
+   ],
+   "라틴방진": [
+    "person-choi-seok-jeong"
+   ],
+   "마방진": [
+    "person-choi-seok-jeong"
+   ],
+   "지수귀문도": [
+    "person-choi-seok-jeong"
+   ],
+   "조선 산학": [
+    "person-choi-seok-jeong",
+    "person-zhu-shijie"
+   ],
+   "조합론": [
+    "person-choi-seok-jeong"
+   ],
    "천구의 회전에 관하여": [
     "person-copernicus"
    ],
@@ -23721,6 +24021,36 @@
    ],
    "ICM2002": [
     "person-zhao-shuang"
+   ],
+   "주세걸": [
+    "person-zhu-shijie"
+   ],
+   "산학계몽": [
+    "person-zhu-shijie"
+   ],
+   "사원옥감": [
+    "person-zhu-shijie"
+   ],
+   "천원술": [
+    "person-zhu-shijie"
+   ],
+   "사원술": [
+    "person-zhu-shijie"
+   ],
+   "연립방정식": [
+    "person-zhu-shijie"
+   ],
+   "파스칼의 삼각형": [
+    "person-zhu-shijie"
+   ],
+   "이항계수": [
+    "person-zhu-shijie"
+   ],
+   "계차": [
+    "person-zhu-shijie"
+   ],
+   "원나라": [
+    "person-zhu-shijie"
    ],
    "조충지": [
     "person-zu-chongzhi"
@@ -24897,6 +25227,12 @@
      "제목": "유휘",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "century-16c": [
@@ -24995,6 +25331,12 @@
      "제목": "프랑수아 비에트",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-liu-hui": [
@@ -25037,6 +25379,12 @@
     {
      "슬러그": "person-zhao-shuang",
      "제목": "조상",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
      "유형": "인물",
      "경로": "본문"
     },
@@ -25359,6 +25707,12 @@
     {
      "슬러그": "person-barrow",
      "제목": "아이작 배로",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-choi-seok-jeong",
+     "제목": "최석정",
      "유형": "인물",
      "경로": "본문"
     },
@@ -26563,6 +26917,32 @@
      "경로": "본문"
     }
    ],
+   "person-zhu-shijie": [
+    {
+     "슬러그": "century-16c",
+     "제목": "16세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-choi-seok-jeong",
+     "제목": "최석정",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-liu-hui",
+     "제목": "유휘",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
    "century-17c": [
     {
      "슬러그": "century-16c",
@@ -26639,6 +27019,12 @@
     {
      "슬러그": "person-cavalieri",
      "제목": "보나벤투라 카발리에리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-choi-seok-jeong",
+     "제목": "최석정",
      "유형": "인물",
      "경로": "본문"
     },
@@ -26883,6 +27269,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-choi-seok-jeong",
+     "제목": "최석정",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-kepler",
      "제목": "요하네스 케플러",
      "유형": "인물",
@@ -26977,6 +27369,12 @@
     {
      "슬러그": "person-pappus",
      "제목": "알렉산드리아의 파푸스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
      "유형": "인물",
      "경로": "본문"
     }
@@ -27637,6 +28035,20 @@
      "경로": "본문"
     }
    ],
+   "person-choi-seok-jeong": [
+    {
+     "슬러그": "century-17c",
+     "제목": "17세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
    "person-euler": [
     {
      "슬러그": "century-18c",
@@ -27725,6 +28137,12 @@
     {
      "슬러그": "person-abel",
      "제목": "닐스 헨리크 아벨",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-choi-seok-jeong",
+     "제목": "최석정",
      "유형": "인물",
      "경로": "본문"
     },
@@ -31017,6 +31435,12 @@
      "제목": "레기오몬타누스",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-hipparchus": [
@@ -32735,6 +33159,12 @@
      "제목": "그레고리우스 드 생뱅상",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-burgi": [
@@ -33741,6 +34171,17 @@
   "보나벤투라카발리에리": "person-cavalieri",
   "인물_보나벤투라 카발리에리": "person-cavalieri",
   "카발리에리": "person-cavalieri",
+  "Choi Seok-jeong": "person-choi-seok-jeong",
+  "person-choi-seok-jeong": "person-choi-seok-jeong",
+  "九數略": "person-choi-seok-jeong",
+  "崔錫鼎": "person-choi-seok-jeong",
+  "明谷": "person-choi-seok-jeong",
+  "구구모수변궁양도": "person-choi-seok-jeong",
+  "구수략": "person-choi-seok-jeong",
+  "명곡": "person-choi-seok-jeong",
+  "인물_최석정": "person-choi-seok-jeong",
+  "지수귀문도": "person-choi-seok-jeong",
+  "최석정": "person-choi-seok-jeong",
   "Copernicus": "person-copernicus",
   "Mikołaj Kopernik": "person-copernicus",
   "Nicolaus Copernicus": "person-copernicus",
@@ -34270,6 +34711,19 @@
   "조군경": "person-zhao-shuang",
   "조상": "person-zhao-shuang",
   "현도": "person-zhao-shuang",
+  "Chu Shih-chieh": "person-zhu-shijie",
+  "Zhu Shijie": "person-zhu-shijie",
+  "person-zhu-shijie": "person-zhu-shijie",
+  "四元玉鑒": "person-zhu-shijie",
+  "朱世傑": "person-zhu-shijie",
+  "算學啓蒙": "person-zhu-shijie",
+  "사원술": "person-zhu-shijie",
+  "사원옥감": "person-zhu-shijie",
+  "산학계몽": "person-zhu-shijie",
+  "인물_주세걸": "person-zhu-shijie",
+  "주세걸": "person-zhu-shijie",
+  "주스제": "person-zhu-shijie",
+  "천원술": "person-zhu-shijie",
   "Tsu Ch'ung-chih": "person-zu-chongzhi",
   "Zu Chongzhi": "person-zu-chongzhi",
   "person-zu-chongzhi": "person-zu-chongzhi",
