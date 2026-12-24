@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="네 칸이 원을 따라 시계 방향으로 놓여 있다. 위쪽 시작 칸은 x = 1, y = 8, 어긋난 수 −3이다. 화살표를 따라 m = 7로 오른쪽 칸 x = 5, y = 41, 어긋난 수 6, m = 5로 아래 칸 x = 11, y = 90, 어긋난 수 −7, m = 9로 왼쪽 칸 x = 27, y = 221, 어긋난 수 −2에 이른다. 오른쪽 설명에는 칸마다 67x² + k = y²이 맞고, −2에 이르면 자기 자신과 합성해 x = 5967, y = 48842를 얻는다고 적혀 있다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">67의 문제, 한 바퀴씩</text>
+  <rect x="143" y="60" width="124" height="56" rx="6" fill="#F0E0CA" stroke="#6B6152" stroke-width="1.8"/>
+  <text x="205.0" y="83.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">x = 1, y = 8</text>
+  <text x="205.0" y="104.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">시작, k = −3</text>
+  <rect x="260" y="190" width="124" height="56" rx="6" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.8"/>
+  <text x="322.0" y="213.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">x = 5, y = 41</text>
+  <text x="322.0" y="234.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#9C5A2C" text-anchor="middle">k = 6</text>
+  <rect x="143" y="320" width="124" height="56" rx="6" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.8"/>
+  <text x="205.0" y="343.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">x = 11, y = 90</text>
+  <text x="205.0" y="364.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#9C5A2C" text-anchor="middle">k = −7</text>
+  <rect x="26" y="190" width="124" height="56" rx="6" fill="#F0E0CA" stroke="#3F6B7D" stroke-width="1.8"/>
+  <text x="88.0" y="213.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">x = 27, y = 221</text>
+  <text x="88.0" y="234.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#3F6B7D" text-anchor="middle">k = −2</text>
+  <path d="M270.00 118.00L308.57 177.60" fill="none" stroke="#221E18" stroke-width="2"/>
+  <polygon points="314.00,186.00 304.37,180.32 312.77,174.89" fill="#221E18"/>
+  <path d="M314.00 250.00L275.32 311.53" fill="none" stroke="#221E18" stroke-width="2"/>
+  <polygon points="270.00,320.00 271.09,308.87 279.55,314.19" fill="#221E18"/>
+  <path d="M140.00 320.00L101.32 258.47" fill="none" stroke="#221E18" stroke-width="2"/>
+  <polygon points="96.00,250.00 105.55,255.81 97.09,261.13" fill="#221E18"/>
+  <text x="302.0" y="146.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">m = 7</text>
+  <text x="302.0" y="300.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">m = 5</text>
+  <text x="108.0" y="300.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="end">m = 9</text>
+  <text x="420.0" y="128.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#221E18" text-anchor="start" font-weight="600">칸마다 67x² + k = y²</text>
+  <text x="420.0" y="156.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#6B6152" text-anchor="start">67·25 + 6 = 1681 = 41²</text>
+  <text x="420.0" y="184.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#6B6152" text-anchor="start">67·121 − 7 = 8100 = 90²</text>
+  <text x="420.0" y="212.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#6B6152" text-anchor="start">67·729 − 2 = 48841 = 221²</text>
+  <text x="420.0" y="268.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#3F6B7D" text-anchor="start" font-weight="600">−2에 이르면 합성한다</text>
+  <text x="420.0" y="296.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#221E18" text-anchor="start">x = 27 × 221 = 5967</text>
+  <text x="420.0" y="324.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14.5" fill="#221E18" text-anchor="start">y = 48842</text>
+</svg>

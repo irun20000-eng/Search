@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="너비 30인 가로선을 함께 밑변으로 삼는 이등변삼각형 둘이 위아래로 붙어 있다. 위쪽은 빗변이 39이고 높이가 36, 넓이가 540이다. 아래쪽은 빗변이 25이고 높이가 20, 넓이가 300이다. 오른쪽 설명에는 넓이의 합 840이 밭의 넓이이고, 넓이의 차 240도 같은 방정식의 근이라고 적혀 있다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">뾰족한 밭 둘</text>
+  <polygon points="100.0,270.0 280.0,270.0 190.0,54.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.8"/>
+  <polygon points="100.0,270.0 280.0,270.0 190.0,390.0" fill="#E3ECEF" stroke="#221E18" stroke-width="1.8"/>
+  <path d="M190.00 270.00L190.00 54.00" fill="none" stroke="#6B6152" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M190.00 270.00L190.00 390.00" fill="none" stroke="#6B6152" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="132.0" y="160.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="end">39</text>
+  <text x="248.0" y="160.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">39</text>
+  <text x="132.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="end">25</text>
+  <text x="248.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">25</text>
+  <text x="197.0" y="200.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13.5" fill="#6B6152" text-anchor="start">36</text>
+  <text x="197.0" y="312.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13.5" fill="#6B6152" text-anchor="start">20</text>
+  <text x="290.0" y="275.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">너비 30</text>
+  <text x="400.0" y="140.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start">위 밭: 30 × 36 ÷ 2 = 540</text>
+  <text x="400.0" y="174.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="start">아래 밭: 30 × 20 ÷ 2 = 300</text>
+  <text x="400.0" y="208.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start" font-weight="600">합 840이 밭의 넓이</text>
+  <text x="400.0" y="242.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#6B6152" text-anchor="start">차 240도 같은 방정식의 근</text>
+</svg>
