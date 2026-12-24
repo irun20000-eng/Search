@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="잔의 수마다 찍어서 다 맞힐 확률을 나타낸 막대그래프다. 네 잔은 6분의 1로 16.7%, 여섯 잔은 20분의 1로 5.0%, 여덟 잔은 70분의 1로 1.4%, 열 잔은 252분의 1로 0.4%, 열두 잔은 924분의 1로 0.1%다. 5% 자리에 점선이 있다.">
-  <rect width="680" height="430" fill="#FFFDF7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" role="img" aria-label="잔의 수마다 찍어서 다 맞힐 확률을 나타낸 막대그래프다. 네 잔은 6분의 1로 16.7%, 여섯 잔은 20분의 1로 5.0%, 여덟 잔은 70분의 1로 1.4%, 열 잔은 252분의 1로 0.4%, 열두 잔은 924분의 1로 0.1%다. 5% 자리에 점선이 있다.">
+  <rect width="680" height="470" fill="#FFFDF7"/>
   <text x="28.0" y="34.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">찍어서 다 맞힐 확률</text>
-  <rect x="110.0" y="102.7" width="64.0" height="233.3" fill="#F0E0CA" stroke="#221E18" stroke-width="1.2"/>
-  <text x="142.0" y="73.7" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/6</text>
-  <text x="142.0" y="92.7" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">16.7%</text>
-  <text x="142.0" y="362.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">4잔</text>
-  <rect x="218.0" y="266.0" width="64.0" height="70.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.2"/>
-  <text x="250.0" y="233.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/20</text>
-  <text x="250.0" y="252.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">5.0%</text>
-  <text x="250.0" y="362.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">6잔</text>
-  <rect x="326.0" y="316.0" width="64.0" height="20.0" fill="#9C5A2C" stroke="#221E18" stroke-width="1.2"/>
-  <text x="358.0" y="287.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/70</text>
-  <text x="358.0" y="306.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">1.4%</text>
-  <text x="358.0" y="362.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">8잔</text>
-  <rect x="434.0" y="330.4" width="64.0" height="5.6" fill="#9C5A2C" stroke="#221E18" stroke-width="1.2"/>
-  <text x="466.0" y="301.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/252</text>
-  <text x="466.0" y="320.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">0.4%</text>
-  <text x="466.0" y="362.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">10잔</text>
-  <rect x="542.0" y="334.5" width="64.0" height="1.5" fill="#9C5A2C" stroke="#221E18" stroke-width="1.2"/>
-  <text x="574.0" y="305.5" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/924</text>
-  <text x="574.0" y="324.5" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">0.1%</text>
-  <text x="574.0" y="362.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">12잔</text>
-  <line x1="80.0" y1="336.0" x2="640.0" y2="336.0" stroke="#221E18" stroke-width="1.4"/>
-  <line x1="80.0" y1="266.0" x2="640.0" y2="266.0" stroke="#3F6B7D" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="72.0" y="271.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="end" font-weight="600">5%</text>
-  <text x="28.0" y="412.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">여섯 잔은 다 맞혀도 5%다. 여덟 잔부터 선 아래로 내려간다.</text>
+  <rect x="110.0" y="109.3" width="64.0" height="266.7" fill="#F0E0CA" stroke="#221E18" stroke-width="1.2"/>
+  <text x="142.0" y="73.3" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/6</text>
+  <text x="142.0" y="99.3" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">16.7%</text>
+  <text x="142.0" y="402.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">4잔</text>
+  <rect x="218.0" y="296.0" width="64.0" height="80.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.2"/>
+  <text x="250.0" y="256.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/20</text>
+  <text x="250.0" y="282.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">5.0%</text>
+  <text x="250.0" y="402.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">6잔</text>
+  <rect x="326.0" y="353.1" width="64.0" height="22.9" fill="#9C5A2C" stroke="#221E18" stroke-width="1.2"/>
+  <text x="358.0" y="317.1" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/70</text>
+  <text x="358.0" y="343.1" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">1.4%</text>
+  <text x="358.0" y="402.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">8잔</text>
+  <rect x="434.0" y="369.7" width="64.0" height="6.3" fill="#9C5A2C" stroke="#221E18" stroke-width="1.2"/>
+  <text x="466.0" y="333.7" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/252</text>
+  <text x="466.0" y="359.7" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">0.4%</text>
+  <text x="466.0" y="402.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">10잔</text>
+  <rect x="542.0" y="374.3" width="64.0" height="1.7" fill="#9C5A2C" stroke="#221E18" stroke-width="1.2"/>
+  <text x="574.0" y="338.3" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1/924</text>
+  <text x="574.0" y="364.3" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">0.1%</text>
+  <text x="574.0" y="402.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">12잔</text>
+  <line x1="80.0" y1="376.0" x2="640.0" y2="376.0" stroke="#221E18" stroke-width="1.4"/>
+  <line x1="80.0" y1="296.0" x2="640.0" y2="296.0" stroke="#3F6B7D" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="72.0" y="301.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="end" font-weight="600">5%</text>
+  <text x="28.0" y="452.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">여섯 잔은 다 맞혀도 5%다. 여덟 잔부터 선 아래로 내려간다.</text>
 </svg>
