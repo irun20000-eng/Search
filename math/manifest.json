@@ -15210,7 +15210,8 @@
    "기여인물": [
     "person-de-moivre",
     "person-gauss",
-    "person-laplace"
+    "person-laplace",
+    "person-fisher"
    ],
    "이미지": [
     {
@@ -15599,7 +15600,8 @@
    ],
    "관련인물": [
     "person-laplace",
-    "person-de-moivre"
+    "person-de-moivre",
+    "person-fisher"
    ],
    "이미지": [
     {
@@ -17798,7 +17800,8 @@
     "person-dedekind",
     "person-weierstrass",
     "person-frege",
-    "person-heine"
+    "person-heine",
+    "person-turing"
    ],
    "이미지": [
     {
@@ -18816,7 +18819,8 @@
     "person-poincare",
     "person-frege",
     "person-klein",
-    "person-noether"
+    "person-noether",
+    "person-turing"
    ],
    "이미지": [
     {
@@ -20886,6 +20890,134 @@
   },
   {
    "유형": "인물",
+   "제목": "로널드 피셔",
+   "슬러그": "person-fisher",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "피셔",
+    "로널드피셔",
+    "로널드 에일머 피셔",
+    "R. A. 피셔",
+    "Ronald Fisher",
+    "Ronald Aylmer Fisher",
+    "R. A. Fisher",
+    "홍차 맛보는 여인",
+    "귀무가설",
+    "유의수준"
+   ],
+   "볼트파일명": "인물_피셔",
+   "세기": [
+    20
+   ],
+   "분야": [
+    "통계학",
+    "확률론",
+    "유전학"
+   ],
+   "교과": [
+    "공통수학1",
+    "확률과 통계"
+   ],
+   "난이도": "표준",
+   "요약": "홍차 여덟 잔으로 실험을 어떻게 짜고 어떻게 읽는지를 설명한 영국 통계학자. 8개에서 4개를 고르는 70가지로 우연의 몫을 셈하고 5%라는 선이 어디서 왔는지 본다. 홍차 이야기가 정말 있었는지, 담배와 우생학을 두고 한 말이 어떻게 평가되는지도 적는다.",
+   "태그": [
+    "수학사",
+    "피셔",
+    "통계",
+    "실험 계획",
+    "귀무가설",
+    "유의수준",
+    "조합",
+    "무작위",
+    "홍차",
+    "우생학",
+    "흡연",
+    "20세기"
+   ],
+   "생몰": {
+    "출생": 1890,
+    "사망": 1962,
+    "출생지": "영국 런던"
+   },
+   "기여개념": [
+    "concept-normal-distribution"
+   ],
+   "관련인물": [
+    "person-bayes"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/fisher-seventy-ways.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "네 잔 가운데 맞힌 수마다 방법의 수를 나타낸 막대그래프다. 0잔은 1가지, 1잔은 16가지, 2잔은 36가지, 3잔은 16가지, 4잔은 1가지이고 모두 70가지다. 3잔과 4잔을 합치면 17가지라고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/fisher-how-many-cups.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "잔의 수마다 찍어서 다 맞힐 확률을 나타낸 막대그래프다. 네 잔은 6분의 1로 16.7%, 여섯 잔은 20분의 1로 5.0%, 여덟 잔은 70분의 1로 1.4%, 열 잔은 252분의 1로 0.4%, 열두 잔은 924분의 1로 0.1%다. 5% 자리에 점선이 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "로널드 피셔, Mathematics of a Lady Tasting Tea(『실험 계획법』 1935의 2장을 다시 실은 글, 맥길 대학교) — 홍차 여덟 잔, 70가지, 귀무가설, 무작위",
+     "URL": "https://www.jhanley.biostat.mcgill.ca/c607/ch06/lady_tasting_tea.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "존 리처드슨, A Closer Look at the Lady Tasting Tea, Significance 18(5), 2021 — 두 가지 이야기의 대조, 뮤리얼 브리스틀의 삶",
+     "URL": "https://academic.oup.com/jrssig/article/18/5/34/7038291",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor History of Mathematics, Ronald Aylmer Fisher — 학교와 로담스테드, 피어슨과의 다툼, 상과 자리",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "로널드 피셔, Statistical Methods for Research Workers, 1925, 3장(Classics in the History of Psychology) — 20번에 1번이라는 선",
+     "URL": "https://psychclassics.yorku.ca/Fisher/Methods/chap3.htm",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "로널드 피셔, Lung Cancer and Cigarettes, Nature 182, 1958(요크 대학교) — 쌍둥이의 흡연 습관",
+     "URL": "https://www.york.ac.uk/depts/maths/histstat/fisher275.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 6,
+     "제목": "스티븐 센, The Smoking Controversy — 흡연 논쟁에서 피셔가 한 말과 그 잘못",
+     "URL": "https://www.senns.uk/FisherSmoking.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "월터 보드머 외, The outstanding scientist, R.A. Fisher: his views on eugenics and race, Heredity 126, 2021 — 우생학과 인종에 관한 피셔의 글과 편지",
+     "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115641/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "앨릭스 에일워드, A Backwards Book, 옥스퍼드 대학교 역사학부 — 창을 떼어 낸 일과 1930년 책의 우생학",
+     "URL": "https://www.history.ox.ac.uk/backwards-book-new-perspectives-classic-scientific-text",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-fisher/note.md",
+   "세기전체": [
+    20
+   ],
+   "자수": 6953,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "쿠르트 괴델",
    "슬러그": "person-godel",
    "날짜": "2026-08-28",
@@ -20931,7 +21063,8 @@
    "관련인물": [
     "person-hilbert",
     "person-poincare",
-    "person-frege"
+    "person-frege",
+    "person-turing"
    ],
    "이미지": [
     {
@@ -21102,6 +21235,127 @@
    ],
    "자수": 5930,
    "시각화": 5
+  },
+  {
+   "유형": "인물",
+   "제목": "앨런 튜링",
+   "슬러그": "person-turing",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "튜링",
+    "앨런튜링",
+    "앨런 매시슨 튜링",
+    "Alan Turing",
+    "Alan Mathison Turing",
+    "튜링 기계",
+    "튜링기계",
+    "튜링 머신",
+    "정지 문제",
+    "결정 문제"
+   ],
+   "볼트파일명": "인물_튜링",
+   "세기": [
+    20
+   ],
+   "분야": [
+    "수학기초론",
+    "계산이론",
+    "암호학"
+   ],
+   "교과": [
+    "공통수학2"
+   ],
+   "난이도": "심화",
+   "요약": "종이띠에 0과 1을 적는 상상 속 기계로 「계산한다」는 말의 뜻을 정하고, 어떤 기계도 풀 수 없는 물음이 있음을 증명한 영국 수학자. 네 줄짜리 규칙표를 손으로 돌려 보고 증명을 따라간다. 정지 문제라는 이름과 죽음의 원인처럼 자료가 갈리는 자리를 나란히 적는다.",
+   "태그": [
+    "수학사",
+    "튜링",
+    "튜링 기계",
+    "계산 가능성",
+    "대각선 논법",
+    "결정 문제",
+    "정지 문제",
+    "귀류법",
+    "에니그마",
+    "봄브",
+    "인공지능",
+    "20세기"
+   ],
+   "생몰": {
+    "출생": 1912,
+    "사망": 1954,
+    "출생지": "영국 런던"
+   },
+   "기여개념": [],
+   "관련인물": [
+    "person-hilbert",
+    "person-godel",
+    "person-cantor"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/turing-tape-steps.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "기계가 띠에 숫자를 적는 다섯 장면이다. 처음에는 띠가 비어 있고 상태 가로 첫 칸을 본다. 한 걸음마다 오른쪽으로 한 칸 간다. 첫 칸에 0, 셋째 칸에 1이 적히고 네 걸음 뒤 다섯째 칸에서 다시 상태 가가 된다."
+    },
+    {
+     "파일": "assets/figures/turing-diagonal-table.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "0과 1이 다섯 개씩 적힌 줄 다섯이 있다. 첫째 줄 01010, 둘째 줄 11111, 셋째 줄 00100, 넷째 줄 10101, 다섯째 줄 01101이다. 대각선에 칠한 숫자는 0, 1, 1, 0, 1이고 아래에 뒤집은 줄 1, 0, 0, 1, 0이 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "앨런 튜링, On Computable Numbers, with an Application to the Entscheidungsproblem, 1936(옥스퍼드 대학교 전산학과에 놓인 옮겨 적은 글) — 기계의 정의, 첫 보기, 대각선 논법, 결정 문제",
+     "URL": "https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/tp2-ie.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor History of Mathematics, Alan Mathison Turing — 학교와 케임브리지, 뉴먼의 강의, 논문이 나온 과정, 전쟁과 그 뒤",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "앤드루 호지스, Alan Turing, Stanford Encyclopedia of Philosophy — 1936년 논문의 뜻, 1952년의 체포, 죽음",
+     "URL": "https://plato.stanford.edu/entries/turing/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "조엘 데이비드 햄킨스 · 테오도르 네누, Did Turing prove the undecidability of the halting problem?, arXiv 2407.00680 — 정지 문제라는 이름의 유래와 1936년 논문이 증명한 것",
+     "URL": "https://arxiv.org/abs/2407.00680",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "앨런 튜링, Computing Machinery and Intelligence, Mind, 1950 — 흉내 내기 놀이와 쉰 해 뒤의 내다봄",
+     "URL": "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 6,
+     "제목": "롤런드 피즈, Alan Turing: Inquest's suicide verdict 'not supportable', BBC News, 2012년 6월 26일 — 잭 코플런드의 반론",
+     "URL": "https://www.bbc.co.uk/news/science-environment-18561092",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "영국 법무부, Royal pardon for WW2 code-breaker Dr Alan Turing, 2013년 12월 24일",
+     "URL": "https://www.gov.uk/government/news/royal-pardon-for-ww2-code-breaker-dr-alan-turing",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/person-turing/note.md",
+   "세기전체": [
+    20
+   ],
+   "자수": 6323,
+   "시각화": 6
   },
   {
    "유형": "일화",
@@ -21630,6 +21884,7 @@
     "episode-lebesgue-coins",
     "episode-namdaemun-1947",
     "person-cantor",
+    "person-fisher",
     "person-frege",
     "person-godel",
     "person-hilbert",
@@ -21637,7 +21892,8 @@
     "person-kolmogorov",
     "person-lebesgue",
     "person-noether",
-    "person-poincare"
+    "person-poincare",
+    "person-turing"
    ]
   },
   "분야": {
@@ -21926,6 +22182,7 @@
     "person-cardano",
     "person-de-moivre",
     "person-fermat",
+    "person-fisher",
     "person-gauss",
     "person-huygens",
     "person-jakob-bernoulli",
@@ -22002,6 +22259,7 @@
     "person-godel",
     "person-hilbert",
     "person-kronecker",
+    "person-turing",
     "person-weierstrass"
    ],
    "논리학": [
@@ -22060,6 +22318,7 @@
    "통계학": [
     "concept-normal-distribution",
     "concept-probability-advanced",
+    "person-fisher",
     "person-halley",
     "person-legendre"
    ],
@@ -22129,6 +22388,9 @@
    ],
    "복소수": [
     "person-de-moivre"
+   ],
+   "유전학": [
+    "person-fisher"
    ],
    "수리논리학": [
     "person-frege"
@@ -22223,6 +22485,12 @@
     "person-theon",
     "person-zhao-shuang"
    ],
+   "계산이론": [
+    "person-turing"
+   ],
+   "암호학": [
+    "person-turing"
+   ],
    "기계": [
     "person-zhang-heng"
    ],
@@ -22261,6 +22529,7 @@
     "person-brahmagupta",
     "person-cardano",
     "person-diophantus",
+    "person-fisher",
     "person-galois",
     "person-germain",
     "person-hamilton",
@@ -22311,6 +22580,7 @@
     "person-liu-hui",
     "person-noether",
     "person-oresme",
+    "person-turing",
     "person-zhao-shuang"
    ],
    "기하": [
@@ -22373,6 +22643,7 @@
     "person-bayes",
     "person-choi-seok-jeong",
     "person-de-moivre",
+    "person-fisher",
     "person-gauss",
     "person-halley",
     "person-huygens",
@@ -22514,6 +22785,7 @@
     "person-euler",
     "person-fermat",
     "person-fibonacci",
+    "person-fisher",
     "person-fourier",
     "person-frege",
     "person-galileo",
@@ -22566,6 +22838,7 @@
     "person-stevin",
     "person-tartaglia",
     "person-theon",
+    "person-turing",
     "person-viete",
     "person-wallis",
     "person-weierstrass",
@@ -22663,6 +22936,7 @@
     "person-euler",
     "person-fermat",
     "person-fibonacci",
+    "person-fisher",
     "person-fourier",
     "person-frege",
     "person-galileo",
@@ -22713,6 +22987,7 @@
     "person-stevin",
     "person-tartaglia",
     "person-theon",
+    "person-turing",
     "person-viete",
     "person-wallis",
     "person-zhang-heng",
@@ -23184,6 +23459,7 @@
     "episode-koenigsberg-1930",
     "episode-lebesgue-coins",
     "episode-namdaemun-1947",
+    "person-fisher",
     "person-frege",
     "person-godel",
     "person-hilbert",
@@ -23191,7 +23467,8 @@
     "person-kolmogorov",
     "person-lebesgue",
     "person-noether",
-    "person-poincare"
+    "person-poincare",
+    "person-turing"
    ],
    "공리주의": [
     "century-20c",
@@ -23910,7 +24187,8 @@
     "concept-non-euclidean-geometry"
    ],
    "통계": [
-    "concept-normal-distribution"
+    "concept-normal-distribution",
+    "person-fisher"
    ],
    "정규분포": [
     "concept-normal-distribution",
@@ -23933,7 +24211,8 @@
     "concept-normal-distribution"
    ],
    "피셔": [
-    "concept-normal-distribution"
+    "concept-normal-distribution",
+    "person-fisher"
    ],
    "표본": [
     "concept-normal-distribution"
@@ -24045,7 +24324,8 @@
     "concept-sets-propositions"
    ],
    "귀류법": [
-    "concept-sets-propositions"
+    "concept-sets-propositions",
+    "person-turing"
    ],
    "사인": [
     "concept-trigonometry"
@@ -24631,6 +24911,30 @@
    "제곱수의 책": [
     "person-fibonacci"
    ],
+   "실험 계획": [
+    "person-fisher"
+   ],
+   "귀무가설": [
+    "person-fisher"
+   ],
+   "유의수준": [
+    "person-fisher"
+   ],
+   "조합": [
+    "person-fisher"
+   ],
+   "무작위": [
+    "person-fisher"
+   ],
+   "홍차": [
+    "person-fisher"
+   ],
+   "우생학": [
+    "person-fisher"
+   ],
+   "흡연": [
+    "person-fisher"
+   ],
    "열방정식": [
     "person-fourier",
     "person-kovalevskaya"
@@ -24754,7 +25058,8 @@
     "person-godel"
    ],
    "튜링": [
-    "person-godel"
+    "person-godel",
+    "person-turing"
    ],
    "반사망원경": [
     "person-gregory"
@@ -25386,6 +25691,30 @@
    "페라르": [
     "person-theon"
    ],
+   "튜링 기계": [
+    "person-turing"
+   ],
+   "계산 가능성": [
+    "person-turing"
+   ],
+   "대각선 논법": [
+    "person-turing"
+   ],
+   "결정 문제": [
+    "person-turing"
+   ],
+   "정지 문제": [
+    "person-turing"
+   ],
+   "에니그마": [
+    "person-turing"
+   ],
+   "봄브": [
+    "person-turing"
+   ],
+   "인공지능": [
+    "person-turing"
+   ],
    "암호해독": [
     "person-viete",
     "person-wallis"
@@ -25576,6 +25905,7 @@
     "person-dedekind",
     "person-frege",
     "person-heine",
+    "person-turing",
     "person-weierstrass"
    ],
    "person-cauchy": [
@@ -25649,7 +25979,8 @@
     "person-klein",
     "person-kolmogorov",
     "person-noether",
-    "person-poincare"
+    "person-poincare",
+    "person-turing"
    ],
    "person-klein": [
     "concept-analysis-rigor-advanced",
@@ -25925,6 +26256,7 @@
     "concept-differentiation-advanced",
     "concept-probability-advanced",
     "person-de-moivre",
+    "person-fisher",
     "person-laplace"
    ],
    "로빈슨": [
@@ -26005,6 +26337,10 @@
    "사케리": [
     "concept-non-euclidean-geometry"
    ],
+   "person-fisher": [
+    "concept-normal-distribution",
+    "person-bayes"
+   ],
    "고셋": [
     "concept-normal-distribution"
    ],
@@ -26012,9 +26348,6 @@
     "concept-normal-distribution"
    ],
    "케틀레": [
-    "concept-normal-distribution"
-   ],
-   "피셔": [
     "concept-normal-distribution"
    ],
    "피어슨": [
@@ -26125,12 +26458,18 @@
     "episode-koenigsberg-1930",
     "person-frege",
     "person-hilbert",
-    "person-poincare"
+    "person-poincare",
+    "person-turing"
    ],
    "person-galois": [
     "person-abel",
     "person-cauchy",
     "person-dedekind"
+   ],
+   "person-turing": [
+    "person-cantor",
+    "person-godel",
+    "person-hilbert"
    ],
    "person-germain": [
     "person-fermat",
@@ -29293,6 +29632,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-fisher",
+     "제목": "로널드 피셔",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-huygens",
      "제목": "크리스티안 하위헌스",
      "유형": "인물",
@@ -32103,6 +32448,12 @@
      "제목": "베른하르트 리만",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-turing",
+     "제목": "앨런 튜링",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-nam-byeong-gil": [
@@ -32523,6 +32874,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-turing",
+     "제목": "앨런 튜링",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-weierstrass",
      "제목": "카를 바이어슈트라스",
      "유형": "인물",
@@ -32767,6 +33124,12 @@
      "제목": "알렉산드리아의 메넬라오스",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-turing",
+     "제목": "앨런 튜링",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "episode-koenigsberg-1930": [
@@ -32849,6 +33212,12 @@
     {
      "슬러그": "person-poincare",
      "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-turing",
+     "제목": "앨런 튜링",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -34821,6 +35190,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-fisher",
+     "제목": "로널드 피셔",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-laplace",
      "제목": "피에르시몽 라플라스",
      "유형": "인물",
@@ -34881,6 +35256,12 @@
     {
      "슬러그": "person-de-moivre",
      "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-fisher",
+     "제목": "로널드 피셔",
      "유형": "인물",
      "경로": "기여개념"
     },
@@ -35109,6 +35490,20 @@
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "person-fisher": [
+    {
+     "슬러그": "concept-normal-distribution",
+     "제목": "정규분포와 통계",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-bayes",
+     "제목": "토마스 베이즈",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-aryabhata": [
@@ -35363,6 +35758,26 @@
      "제목": "리하르트 데데킨트",
      "유형": "인물",
      "경로": "관련일화"
+    }
+   ],
+   "person-turing": [
+    {
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-godel",
+     "제목": "쿠르트 괴델",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hilbert",
+     "제목": "다비트 힐베르트",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-kummer": [
@@ -36262,6 +36677,19 @@
   "인물_피사의 레오나르도": "person-fibonacci",
   "피보나치": "person-fibonacci",
   "피사의 레오나르도": "person-fibonacci",
+  "R. A. Fisher": "person-fisher",
+  "R. A. 피셔": "person-fisher",
+  "Ronald Aylmer Fisher": "person-fisher",
+  "Ronald Fisher": "person-fisher",
+  "person-fisher": "person-fisher",
+  "귀무가설": "person-fisher",
+  "로널드 에일머 피셔": "person-fisher",
+  "로널드 피셔": "person-fisher",
+  "로널드피셔": "person-fisher",
+  "유의수준": "person-fisher",
+  "인물_피셔": "person-fisher",
+  "피셔": "person-fisher",
+  "홍차 맛보는 여인": "person-fisher",
   "Joseph Fourier": "person-fourier",
   "person-fourier": "person-fourier",
   "열방정식": "person-fourier",
@@ -36733,6 +37161,19 @@
   "인물_알렉산드리아의 테온": "person-theon",
   "테온": "person-theon",
   "테온의 원론": "person-theon",
+  "Alan Mathison Turing": "person-turing",
+  "Alan Turing": "person-turing",
+  "person-turing": "person-turing",
+  "결정 문제": "person-turing",
+  "앨런 매시슨 튜링": "person-turing",
+  "앨런 튜링": "person-turing",
+  "앨런튜링": "person-turing",
+  "인물_튜링": "person-turing",
+  "정지 문제": "person-turing",
+  "튜링": "person-turing",
+  "튜링 기계": "person-turing",
+  "튜링 머신": "person-turing",
+  "튜링기계": "person-turing",
   "François Viète": "person-viete",
   "Vieta": "person-viete",
   "Viete": "person-viete",

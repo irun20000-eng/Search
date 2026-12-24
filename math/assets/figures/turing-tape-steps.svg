@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="기계가 띠에 숫자를 적는 다섯 장면이다. 처음에는 띠가 비어 있고 상태 가로 첫 칸을 본다. 한 걸음마다 오른쪽으로 한 칸 간다. 첫 칸에 0, 셋째 칸에 1이 적히고 네 걸음 뒤 다섯째 칸에서 다시 상태 가가 된다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+  <text x="28.0" y="34.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">네 걸음</text>
+  <text x="150.0" y="34.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="start">칠한 칸이 지금 보는 칸</text>
+  <text x="28.0" y="89.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">처음</text>
+  <rect x="130.0" y="62.0" width="50.0" height="40.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.2"/>
+  <rect x="180.0" y="62.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="230.0" y="62.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="280.0" y="62.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="330.0" y="62.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="380.0" y="62.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="430.0" y="62.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="130.0" y="62.0" width="50.0" height="40.0" fill="none" stroke="#9C5A2C" stroke-width="2.4"/>
+  <text x="510.0" y="89.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">상태 가</text>
+  <text x="28.0" y="159.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">1걸음 뒤</text>
+  <rect x="130.0" y="132.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <text x="155.0" y="159.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">0</text>
+  <rect x="180.0" y="132.0" width="50.0" height="40.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.2"/>
+  <rect x="230.0" y="132.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="280.0" y="132.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="330.0" y="132.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="380.0" y="132.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="430.0" y="132.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="180.0" y="132.0" width="50.0" height="40.0" fill="none" stroke="#9C5A2C" stroke-width="2.4"/>
+  <text x="510.0" y="159.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">상태 나</text>
+  <text x="28.0" y="229.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">2걸음 뒤</text>
+  <rect x="130.0" y="202.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <text x="155.0" y="229.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">0</text>
+  <rect x="180.0" y="202.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="230.0" y="202.0" width="50.0" height="40.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.2"/>
+  <rect x="280.0" y="202.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="330.0" y="202.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="380.0" y="202.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="430.0" y="202.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="230.0" y="202.0" width="50.0" height="40.0" fill="none" stroke="#9C5A2C" stroke-width="2.4"/>
+  <text x="510.0" y="229.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">상태 다</text>
+  <text x="28.0" y="299.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">3걸음 뒤</text>
+  <rect x="130.0" y="272.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <text x="155.0" y="299.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">0</text>
+  <rect x="180.0" y="272.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="230.0" y="272.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <text x="255.0" y="299.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">1</text>
+  <rect x="280.0" y="272.0" width="50.0" height="40.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.2"/>
+  <rect x="330.0" y="272.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="380.0" y="272.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="430.0" y="272.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="280.0" y="272.0" width="50.0" height="40.0" fill="none" stroke="#9C5A2C" stroke-width="2.4"/>
+  <text x="510.0" y="299.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">상태 라</text>
+  <text x="28.0" y="369.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">4걸음 뒤</text>
+  <rect x="130.0" y="342.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <text x="155.0" y="369.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">0</text>
+  <rect x="180.0" y="342.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="230.0" y="342.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <text x="255.0" y="369.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">1</text>
+  <rect x="280.0" y="342.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="330.0" y="342.0" width="50.0" height="40.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="1.2"/>
+  <rect x="380.0" y="342.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="430.0" y="342.0" width="50.0" height="40.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <rect x="330.0" y="342.0" width="50.0" height="40.0" fill="none" stroke="#9C5A2C" stroke-width="2.4"/>
+  <text x="510.0" y="369.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">상태 가</text>
+  <text x="28.0" y="418.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">네 걸음마다 상태 가로 돌아오니 0과 1을 끝없이 적는다.</text>
+</svg>

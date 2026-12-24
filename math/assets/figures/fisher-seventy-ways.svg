@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" role="img" aria-label="네 잔 가운데 맞힌 수마다 방법의 수를 나타낸 막대그래프다. 0잔은 1가지, 1잔은 16가지, 2잔은 36가지, 3잔은 16가지, 4잔은 1가지이고 모두 70가지다. 3잔과 4잔을 합치면 17가지라고 적혀 있다.">
+  <rect width="680" height="410" fill="#FFFDF7"/>
+  <text x="28.0" y="34.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">찍었을 때 나오는 70가지</text>
+  <rect x="100.0" y="311.4" width="68.0" height="6.6" fill="#FFFDF7" stroke="#221E18" stroke-width="1.3"/>
+  <text x="134.0" y="301.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">1가지</text>
+  <text x="134.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">0잔</text>
+  <rect x="204.0" y="212.4" width="68.0" height="105.6" fill="#FFFDF7" stroke="#221E18" stroke-width="1.3"/>
+  <text x="238.0" y="202.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">16가지</text>
+  <text x="238.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">1잔</text>
+  <rect x="308.0" y="80.4" width="68.0" height="237.6" fill="#FFFDF7" stroke="#221E18" stroke-width="1.3"/>
+  <text x="342.0" y="70.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">36가지</text>
+  <text x="342.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">2잔</text>
+  <rect x="412.0" y="212.4" width="68.0" height="105.6" fill="#F0E0CA" stroke="#221E18" stroke-width="1.3"/>
+  <text x="446.0" y="202.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">16가지</text>
+  <text x="446.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">3잔</text>
+  <rect x="516.0" y="311.4" width="68.0" height="6.6" fill="#9C5A2C" stroke="#221E18" stroke-width="1.3"/>
+  <text x="550.0" y="301.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">1가지</text>
+  <text x="550.0" y="344.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">4잔</text>
+  <line x1="80.0" y1="318.0" x2="604.0" y2="318.0" stroke="#221E18" stroke-width="1.4"/>
+  <text x="28.0" y="372.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#6B6152" text-anchor="start">우유를 먼저 부은 네 잔 가운데 맞힌 수</text>
+  <text x="28.0" y="397.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start">3잔 이상 맞힐 방법은 16 + 1 = 17가지, 70가지 가운데 약 24%다.</text>
+</svg>
