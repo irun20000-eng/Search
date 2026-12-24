@@ -32,7 +32,7 @@
 
 선행개념: [concept-differentiation, concept-integration]
 후속개념: [concept-differential-equation]
-기여인물: [person-euler, person-lagrange, person-jakob-bernoulli, person-johann-bernoulli]
+기여인물: [person-euler, person-lagrange, person-jakob-bernoulli, person-johann-bernoulli, person-noether]
 
 이미지:
   - 파일: assets/figures/brachistochrone-three-paths.svg

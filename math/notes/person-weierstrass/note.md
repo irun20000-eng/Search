@@ -17,7 +17,7 @@
   출생지: 독일 오스텐펠데
 
 기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced]
-관련인물: [person-cantor, person-abel, person-heine, person-klein, person-riemann]
+관련인물: [person-cantor, person-abel, person-heine, person-klein, person-riemann, person-kovalevskaya]
 
 이미지:
   - 파일: assets/portraits/weierstrass-fehr-1895.webp
