@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 396" role="img" aria-label="둥근 돌을 한가운데로 자른 단면이다. 지름 14촌인 원 안에 한 변이 5촌인 정사각형이 있고, 정사각형의 꼭짓점은 원에 닿지 않는다. 정사각형의 오른쪽 변 한가운데에서 원까지의 길이가 4촌 5분이다. 오른쪽 설명에는 지름은 5 + 4.5 + 4.5 = 14, 돌 껍질의 부피는 9/16 × 14³ − 5³ = 1418.5, 무게는 1418.5 × 3 = 4255.5냥이고 265근 15냥 5전과 같다고 적혀 있다.">
+  <rect width="680" height="396" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">돌 속의 옥</text>
+  <circle cx="190.0" cy="200.0" r="140.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.6"/>
+  <rect x="140.0" y="150.0" width="100.0" height="100.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.6"/>
+  <text x="190.0" y="196.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#FFFDF7" text-anchor="middle" font-weight="600">옥</text>
+  <text x="190.0" y="220.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#FFFDF7" text-anchor="middle">5촌</text>
+  <line x1="240.0" y1="200.0" x2="330.0" y2="200.0" stroke="#9C5A2C" stroke-width="1.8"/>
+  <text x="285.0" y="190.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="middle">4촌 5분</text>
+  <line x1="50.0" y1="356.0" x2="330.0" y2="356.0" stroke="#6B6152" stroke-width="1.4"/>
+  <line x1="50.0" y1="350.0" x2="50.0" y2="362.0" stroke="#6B6152" stroke-width="1.4"/>
+  <line x1="330.0" y1="350.0" x2="330.0" y2="362.0" stroke="#6B6152" stroke-width="1.4"/>
+  <text x="190.0" y="378.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">지름 14촌</text>
+  <text x="385.0" y="120.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">돌의 지름</text>
+  <text x="385.0" y="146.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">5 + 4.5 + 4.5 = 14</text>
+  <text x="385.0" y="188.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">돌 껍질의 부피</text>
+  <text x="385.0" y="214.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">9/16 × 14³ − 5³ = 1418.5</text>
+  <text x="385.0" y="256.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">돌 껍질의 무게</text>
+  <text x="385.0" y="282.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">1418.5 × 3 = 4255.5냥</text>
+  <text x="385.0" y="306.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">265근 15냥 5전</text>
+</svg>

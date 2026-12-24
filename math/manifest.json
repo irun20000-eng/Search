@@ -2882,7 +2882,7 @@
    "세기전체": [
     3
    ],
-   "자수": 10691,
+   "자수": 10695,
    "시각화": 6
   },
   {
@@ -3338,7 +3338,7 @@
    "세기전체": [
     3
    ],
-   "자수": 11623,
+   "자수": 11627,
    "시각화": 5
   },
   {
@@ -5233,7 +5233,7 @@
     13,
     14
    ],
-   "자수": 7184,
+   "자수": 7188,
    "시각화": 7
   },
   {
@@ -6868,7 +6868,7 @@
    "세기전체": [
     16
    ],
-   "자수": 8854,
+   "자수": 8862,
    "시각화": 6
   },
   {
@@ -9420,13 +9420,19 @@
      "제목": "KAIST 수리과학과 소식지, 최석정(2018) — 최석정이 공부한 여러 서양 수학이 『구수략』에 망라되어 있고, 그 가운데 네이피어 계산자 사용법인 주산(籌算) 설명도 들어 있다는 것",
      "URL": "https://mathsci.kaist.ac.kr/newsletter/article/choi-seok-jeong/",
      "유형": "2차"
+    },
+    {
+     "번호": 20,
+     "제목": "송홍엽, 오일러를 앞선 최석정의 오일러방진, 한국수학사학회 초청강연 자료(2013) — 61년과 67년의 셈법, 『구수략』을 쓴 때를 1710~1715년으로 추정한 것",
+     "URL": "https://coding.yonsei.ac.kr/publications/csj/20131123presentation_song.pdf",
+     "유형": "2차"
     }
    ],
    "path": "notes/century-17c/note.md",
    "세기전체": [
     17
    ],
-   "자수": 8059,
+   "자수": 8196,
    "시각화": 5
   },
   {
@@ -14504,7 +14510,7 @@
    "세기전체": [
     18
    ],
-   "자수": 8084,
+   "자수": 8088,
    "시각화": 6
   },
   {
@@ -16139,6 +16145,151 @@
   },
   {
    "유형": "인물",
+   "제목": "홍정하",
+   "슬러그": "person-hong-jeong-ha",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "洪正夏",
+    "여광",
+    "汝光",
+    "구일집",
+    "九一集",
+    "하국주",
+    "Hong Jeong-ha",
+    "Hong Jung Ha"
+   ],
+   "볼트파일명": "인물_홍정하",
+   "세기": [
+    18
+   ],
+   "분야": [
+    "대수학",
+    "산술",
+    "기하학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1",
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "호조에서 셈을 맡은 조선의 산원. 1713년 청나라 천문 관리와 문제를 주고받은 일을 『구일집』에 남겼다. 그가 낸 옥 문제를 다시 풀고, 곱을 펼치는 계단 모양 셈과 최소공배수 구하는 법을 따라가 본다.",
+   "태그": [
+    "수학사",
+    "홍정하",
+    "구일집",
+    "천원술",
+    "증승개방법",
+    "조립제법",
+    "최소공배수",
+    "산가지",
+    "산원",
+    "하국주",
+    "조선 산학",
+    "18세기"
+   ],
+   "생몰": {
+    "출생": 1684,
+    "사망": "미상(1727년으로 적은 자료가 있다)",
+    "출생지": "조선. 본관은 남양"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/hong-jade-in-stone.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "둥근 돌을 한가운데로 자른 단면이다. 지름 14촌인 원 안에 한 변이 5촌인 정사각형이 있고, 정사각형의 꼭짓점은 원에 닿지 않는다. 정사각형의 오른쪽 변 한가운데에서 원까지의 길이가 4촌 5분이다. 오른쪽 설명에는 지름은 5 + 4.5 + 4.5 = 14, 돌 껍질의 부피는 9/16 × 14³ − 5³ = 1418.5, 무게는 1418.5 × 3 = 4255.5냥이고 265근 15냥 5전과 같다고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/hong-staircase-expansion.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "네 식의 곱을 펼치는 계단 모양 표다. 맨 윗줄은 1, 0, 0, 0, 0이다. 4, 8, 12, 16을 차례로 곱해 더하면 둘째 줄이 1, 4, 32, 384, 6144가 되고, 8, 12, 16으로 하면 셋째 줄이 1, 12, 176, 3200, 12와 16으로 하면 넷째 줄이 1, 24, 560, 16으로 하면 마지막 줄이 1, 40이 된다. 줄 끝의 6144, 3200, 560, 40과 마지막 줄의 1에 색을 칠했다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "한국민족문화대백과사전, 홍정하 — 남양 홍씨 산원 집안과 경선징 · 이상혁 집안의 혼인, 1706년 취재 입격과 1718년 훈도 · 1720년 교수, 1713년 대담에 대한 평가",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0064383",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "한국민족문화대백과사전, 구일집 — 1724년에 완성되었다고 보는 근거, 앞의 여덟 권이 1713년보다 먼저라는 추정, 20문 493문제, 권마다의 내용, 최소공배수와 10차 마방진, 뒤 시대에 준 영향",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0005994",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "홍성사·홍영희·김영욱, Hong JeongHa’s Tianyuanshu and Zhengcheng Kaifangfa, 한국수학사학회지 27(3), 2014 — 네 식의 곱을 펼치는 셈과 그 풀이 그림, (x + 28)³에 같은 방법을 쓴다는 원문, 증승개방법과의 관계",
+     "URL": "https://koreascience.or.kr/article/JAKO201420947476593.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "홍성사·홍영희·김창일, 洪正夏의 數論, 한국수학사학회지 24(4), 2011 — 최소공배수 문제 셋의 원문과 풀이, 앞선 책들의 최소공배수, 양휘의 문제를 바로잡은 것",
+     "URL": "https://koreascience.or.kr/article/JAKO201134953224664.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "디지털장서각, 구일집 해제 — 9권 8책의 필사본, 잡록을 뺀 473문제, 천원술로 푼 문제 166개와 『산학계몽』의 27개",
+     "URL": "https://jsg.aks.ac.kr/dir/view?dataId=JSG_K3-412",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "임종태, 청나라·조선 수학자의 맞대결, 다산연구소, 2024 — 잡록의 첫 문장과 옥 문제의 번역, 아제도의 말, 정오각형과 서양 수학, 산가지 마흔 개, 이 이야기의 짜임에 대한 읽기",
+     "URL": "http://www.edasan.org/sub03/board03_list.html?bid=b32&idx=18976&page=56&ptype=view",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "홍성사·홍영희·이승온, Siyuan Yujian in the Joseon Mathematics, 한국수학사학회지 30(4), 2017 — 홍정하의 생몰을 1684~1727로 적은 것, 1868년 『구일집』 재간행과 남병길의 서문 · 이상혁의 발문",
+     "URL": "https://koreascience.kr/article/JAKO201726439418893.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "위키백과, 홍정하 — 옥 문제의 답(약 5치와 14치), 하국주가 낸 두 정사각형 문제, 1684~1727이라는 생몰",
+     "URL": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%A0%95%ED%95%98",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "『손자산경』 원문, 위키문헌 — 한 치 세제곱의 무게(옥 10냥, 돌 3냥)",
+     "URL": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E7%AE%97%E7%B6%93",
+     "유형": "1차"
+    },
+    {
+     "번호": 10,
+     "제목": "『구장산술』 원문, 위키문헌 — 개립원술(부피에 16을 곱하고 9로 나눈 다음 세제곱근을 구하면 공의 지름)",
+     "URL": "https://zh.wikisource.org/wiki/%E4%B9%9D%E7%AB%A0%E7%AE%97%E8%A1%93",
+     "유형": "1차"
+    },
+    {
+     "번호": 11,
+     "제목": "조선 후기 천원술과 산목 계산법의 변화, 서울대학교 학위논문 초록 — 홍정하가 산가지의 움직임을 줄이는 쪽으로 천원술을 다듬었다는 것, 천원술이 개방법의 아래에 놓였다는 것",
+     "URL": "https://s-space.snu.ac.kr/handle/10371/176135",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "유클리드 『원론』 제7권 명제 34, 조이스 영역본 — 두 수가 함께 재는 가장 작은 수를 찾는 명제",
+     "URL": "https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/propVII34.html",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/person-hong-jeong-ha/note.md",
+   "세기전체": [
+    18
+   ],
+   "자수": 6839,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "조제프루이 라그랑주",
    "슬러그": "person-lagrange",
    "날짜": "2026-08-21",
@@ -16824,7 +16975,7 @@
    "세기전체": [
     19
    ],
-   "자수": 9923,
+   "자수": 9931,
    "시각화": 8
   },
   {
@@ -18867,6 +19018,150 @@
   },
   {
    "유형": "인물",
+   "제목": "남병길",
+   "슬러그": "person-nam-byeong-gil",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "南秉吉",
+    "남상길",
+    "南相吉",
+    "육일재",
+    "산학정의",
+    "무이해",
+    "집고연단",
+    "구장술해",
+    "측량도해",
+    "Nam Byeong-gil",
+    "Nam Byung Gil"
+   ],
+   "볼트파일명": "인물_남병길",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "대수학",
+    "기하학",
+    "천문학",
+    "수학사"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1",
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "판서를 지낸 조선의 천문학자이자 수학자. 동양의 천원술과 서양의 차근방이 같은 방법이라고 주장했고, 중인 수학자 이상혁과 함께 책을 썼으며, 널리 읽히지 않던 『구일집』을 다시 찍었다.",
+   "태그": [
+    "수학사",
+    "남병길",
+    "이상혁",
+    "무이해",
+    "산학정의",
+    "집고연단",
+    "천원술",
+    "차근방",
+    "측원해경",
+    "익고연단",
+    "이차방정식",
+    "조선 산학",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1820,
+    "사망": 1869,
+    "출생지": "조선. 본관은 의령"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/nam-round-town.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "둥근 성을 품은 직각삼각형이다. 원이 성벽이고 위쪽이 북쪽이다. 성의 서쪽 끝에 서문, 북쪽 끝에 북문이 있다. 서문에서 남쪽으로 480보 내려간 곳에 나무가 있고, 북문에서 동쪽으로 200보 간 곳에 사람이 있다. 나무와 사람을 잇는 빗변이 성벽에 닿는다. 오른쪽 설명에는 세 변이 320, 600, 680이고 성의 반지름이 120보라고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/nam-pond-field.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "한 변이 60보인 정사각형 밭 한가운데에 지름 20보인 둥근 못이 있다. 못의 왼쪽 끝과 오른쪽 끝에서 밭의 변까지가 저마다 20보다. 오른쪽 설명에는 밭 3600에서 못 300을 빼면 3300이고, 원주율은 3으로 셈했다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "전용훈, 남병길, 규장각 역사문화콘텐츠 — 가계와 벼슬, 이름을 바꾼 것, 1853년 무렵부터의 연구, 천문학 책들, 김정희 문하, 중인 학자들과의 교류, 「서글픈 마지막」이라는 유경로의 말",
+     "URL": "http://kyudb.snu.ac.kr/contents/content_detail.do?code=A07B01&limit=20&listtype=grid&ridx=17&sort=&year=",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "홍성사·홍영희, 南秉吉의 方程式論, 한국수학사학회지 20(2), 2007 — 산서 일곱 권과 쓴 때의 추정, 『집고연단』이 『집고산경』의 해설서라는 것, 『무이해』의 일곱 문제와 머리글 원문, 1869년 『산학습유』의 앞글 원문",
+     "URL": "https://koreascience.kr/article/JAKO200721138196884.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "홍성사·홍영희·이승온, Siyuan Yujian in the Joseon Mathematics, 한국수학사학회지 30(4), 2017 — 유수석의 『구고술요』, 1868년 『구일집』 재간행, 『산학정의』 천원 문제의 수와 49번 식의 원문, 이상혁의 몫",
+     "URL": "https://koreascience.kr/article/JAKO201726439418893.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "한국민족문화대백과사전, 남병길 — 생몰과 가계, 1850년 문과 급제라는 기록, 저서 목록",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0011915",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "한국민족문화대백과사전, 무이해 — 이예에 대한 논박, 둥근 못이 있는 밭 문제와 성 문제, 같다고 본 것은 오해라는 평가",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0019213",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "한국민족문화대백과사전, 집고연단 — 『익고연단』의 해설서로 소개한 것",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0055031",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "한국민족문화대백과사전, 유씨구고술요도해 — 224문제, 첫 문제와 끝 문제의 숫자, 지은이를 유수석으로 짐작한 서문",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0041630",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "한국민족문화대백과사전, 산학정의 — 1867년 간행, 세 권의 내용, 이상혁의 교정, 머리글의 취지",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0026398",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Wikipedia, Ceyuan haijing — 1248년 이야가 쓴 『측원해경』이 둥근 성 하나를 두고 만든 170문제라는 것, 제2권 14번 문제(서문에서 남쪽 480보, 북문에서 동쪽 200보)",
+     "URL": "https://en.wikipedia.org/wiki/Ceyuan_haijing",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "조선 후기 천원술과 산목 계산법의 변화, 서울대학교 학위논문 초록 — 남병길은 붓셈의 지식으로 천원술을 설명하려 했고 이상혁은 천원술의 틀을 기준으로 삼았다는 견줌",
+     "URL": "https://s-space.snu.ac.kr/handle/10371/176135",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "한국민족문화대백과사전, 측량도해 — 1858년, 유휘와 진구소의 측량 문제 스물여섯에 그림을 붙인 것",
+     "URL": "https://encykorea.aks.ac.kr/Article/E0006007",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-nam-byeong-gil/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 6846,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "앙리 푸앵카레",
    "슬러그": "person-poincare",
    "날짜": "2026-08-28",
@@ -20381,6 +20676,7 @@
     "person-fourier",
     "person-gauss",
     "person-halley",
+    "person-hong-jeong-ha",
     "person-jakob-bernoulli",
     "person-johann-bernoulli",
     "person-lagrange",
@@ -20437,6 +20733,7 @@
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
+    "person-nam-byeong-gil",
     "person-poincare",
     "person-riemann",
     "person-weierstrass"
@@ -20478,6 +20775,7 @@
     "person-al-khwarizmi",
     "person-choi-seok-jeong",
     "person-fibonacci",
+    "person-hong-jeong-ha",
     "person-nicomachus",
     "person-recorde",
     "person-zhu-shijie"
@@ -20540,6 +20838,7 @@
     "person-kepler",
     "person-khayyam",
     "person-menelaus",
+    "person-nam-byeong-gil",
     "person-pappus",
     "person-pitiscus",
     "person-ptolemy",
@@ -20662,10 +20961,12 @@
     "person-diophantus",
     "person-fibonacci",
     "person-hilbert",
+    "person-hong-jeong-ha",
     "person-jakob-bernoulli",
     "person-khayyam",
     "person-kronecker",
     "person-kummer",
+    "person-nam-byeong-gil",
     "person-napier",
     "person-qin-jiushao",
     "person-recorde",
@@ -20702,12 +21003,14 @@
     "person-gauss",
     "person-halley",
     "person-hilbert",
+    "person-hong-jeong-ha",
     "person-huygens",
     "person-kepler",
     "person-khayyam",
     "person-klein",
     "person-legendre",
     "person-menelaus",
+    "person-nam-byeong-gil",
     "person-pappus",
     "person-pascal",
     "person-qin-jiushao",
@@ -20929,6 +21232,7 @@
    "수학사": [
     "person-copernicus",
     "person-kepler",
+    "person-nam-byeong-gil",
     "person-zhu-shijie"
    ],
    "미분방정식": [
@@ -21051,6 +21355,8 @@
     "person-choi-seok-jeong",
     "person-eratosthenes",
     "person-euclid",
+    "person-hong-jeong-ha",
+    "person-nam-byeong-gil",
     "person-qin-jiushao"
    ],
    "공통수학1": [
@@ -21067,7 +21373,9 @@
     "person-brahmagupta",
     "person-cardano",
     "person-diophantus",
+    "person-hong-jeong-ha",
     "person-khayyam",
+    "person-nam-byeong-gil",
     "person-napier",
     "person-qin-jiushao",
     "person-recorde",
@@ -21123,6 +21431,7 @@
     "person-khayyam",
     "person-klein",
     "person-menelaus",
+    "person-nam-byeong-gil",
     "person-pappus",
     "person-poincare",
     "person-riemann",
@@ -21151,6 +21460,7 @@
     "person-aryabhata",
     "person-fibonacci",
     "person-hipparchus",
+    "person-hong-jeong-ha",
     "person-legendre",
     "person-pitiscus",
     "person-ptolemy",
@@ -21312,6 +21622,7 @@
     "person-heine",
     "person-hilbert",
     "person-hipparchus",
+    "person-hong-jeong-ha",
     "person-huygens",
     "person-jacobi",
     "person-jakob-bernoulli",
@@ -21330,6 +21641,7 @@
     "person-liu-hui",
     "person-madhava",
     "person-menelaus",
+    "person-nam-byeong-gil",
     "person-napier",
     "person-newton",
     "person-nicomachus",
@@ -21453,6 +21765,7 @@
     "person-heine",
     "person-hilbert",
     "person-hipparchus",
+    "person-hong-jeong-ha",
     "person-jacobi",
     "person-johann-bernoulli",
     "person-kepler",
@@ -21469,6 +21782,7 @@
     "person-liu-hui",
     "person-madhava",
     "person-menelaus",
+    "person-nam-byeong-gil",
     "person-napier",
     "person-newton",
     "person-nicomachus",
@@ -21811,6 +22125,7 @@
     "person-euler",
     "person-gauss",
     "person-halley",
+    "person-hong-jeong-ha",
     "person-johann-bernoulli",
     "person-lagrange",
     "person-laplace",
@@ -21883,6 +22198,7 @@
     "person-laplace",
     "person-lebesgue",
     "person-legendre",
+    "person-nam-byeong-gil",
     "person-poincare",
     "person-riemann"
    ],
@@ -22979,7 +23295,8 @@
    "이차방정식": [
     "person-al-khwarizmi",
     "person-bhaskara-ii",
-    "person-brahmagupta"
+    "person-brahmagupta",
+    "person-nam-byeong-gil"
    ],
    "지혜의 집": [
     "person-al-khwarizmi"
@@ -23209,6 +23526,8 @@
    ],
    "조선 산학": [
     "person-choi-seok-jeong",
+    "person-hong-jeong-ha",
+    "person-nam-byeong-gil",
     "person-zhu-shijie"
    ],
    "조합론": [
@@ -23474,6 +23793,36 @@
    "기원전2세기": [
     "person-hipparchus"
    ],
+   "홍정하": [
+    "person-hong-jeong-ha"
+   ],
+   "구일집": [
+    "person-hong-jeong-ha"
+   ],
+   "천원술": [
+    "person-hong-jeong-ha",
+    "person-nam-byeong-gil",
+    "person-zhu-shijie"
+   ],
+   "증승개방법": [
+    "person-hong-jeong-ha"
+   ],
+   "조립제법": [
+    "person-hong-jeong-ha",
+    "person-qin-jiushao"
+   ],
+   "최소공배수": [
+    "person-hong-jeong-ha"
+   ],
+   "산가지": [
+    "person-hong-jeong-ha"
+   ],
+   "산원": [
+    "person-hong-jeong-ha"
+   ],
+   "하국주": [
+    "person-hong-jeong-ha"
+   ],
    "세타함수": [
     "person-jacobi"
    ],
@@ -23671,7 +24020,8 @@
     "person-liu-hui"
    ],
    "남병길": [
-    "person-liu-hui"
+    "person-liu-hui",
+    "person-nam-byeong-gil"
    ],
    "측량": [
     "person-liu-hui"
@@ -23710,6 +24060,27 @@
     "person-menelaus",
     "person-nicomachus",
     "person-zhang-heng"
+   ],
+   "이상혁": [
+    "person-nam-byeong-gil"
+   ],
+   "무이해": [
+    "person-nam-byeong-gil"
+   ],
+   "산학정의": [
+    "person-nam-byeong-gil"
+   ],
+   "집고연단": [
+    "person-nam-byeong-gil"
+   ],
+   "차근방": [
+    "person-nam-byeong-gil"
+   ],
+   "측원해경": [
+    "person-nam-byeong-gil"
+   ],
+   "익고연단": [
+    "person-nam-byeong-gil"
    ],
    "계산": [
     "person-napier"
@@ -23853,9 +24224,6 @@
     "person-qin-jiushao"
    ],
    "고차방정식": [
-    "person-qin-jiushao"
-   ],
-   "조립제법": [
     "person-qin-jiushao"
    ],
    "호너의 방법": [
@@ -24029,9 +24397,6 @@
     "person-zhu-shijie"
    ],
    "사원옥감": [
-    "person-zhu-shijie"
-   ],
-   "천원술": [
     "person-zhu-shijie"
    ],
    "사원술": [
@@ -25229,6 +25594,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-nam-byeong-gil",
+     "제목": "남병길",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-zhu-shijie",
      "제목": "주세걸",
      "유형": "인물",
@@ -25362,6 +25733,12 @@
      "슬러그": "century-bc2",
      "제목": "기원전 2세기",
      "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-nam-byeong-gil",
+     "제목": "남병길",
+     "유형": "인물",
      "경로": "본문"
     },
     {
@@ -26931,8 +27308,20 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-hong-jeong-ha",
+     "제목": "홍정하",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-liu-hui",
      "제목": "유휘",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-nam-byeong-gil",
+     "제목": "남병길",
      "유형": "인물",
      "경로": "본문"
     },
@@ -28043,8 +28432,40 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-hong-jeong-ha",
+     "제목": "홍정하",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-zhu-shijie",
      "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-hong-jeong-ha": [
+    {
+     "슬러그": "century-17c",
+     "제목": "17세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-18c",
+     "제목": "18세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-nam-byeong-gil",
+     "제목": "남병길",
      "유형": "인물",
      "경로": "본문"
     }
@@ -29597,6 +30018,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-nam-byeong-gil",
+     "제목": "남병길",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-poincare",
      "제목": "앙리 푸앵카레",
      "유형": "인물",
@@ -29991,6 +30418,12 @@
     {
      "슬러그": "person-halley",
      "제목": "에드먼드 핼리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-hong-jeong-ha",
+     "제목": "홍정하",
      "유형": "인물",
      "경로": "본문"
     },
@@ -30415,6 +30848,38 @@
     {
      "슬러그": "person-riemann",
      "제목": "베른하르트 리만",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-nam-byeong-gil": [
+    {
+     "슬러그": "century-19c",
+     "제목": "19세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-3c",
+     "제목": "3세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-hong-jeong-ha",
+     "제목": "홍정하",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-liu-hui",
+     "제목": "유휘",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
      "유형": "인물",
      "경로": "본문"
     }
@@ -34370,6 +34835,17 @@
   "인물_히파르코스": "person-hipparchus",
   "히파르코스": "person-hipparchus",
   "히파르쿠스": "person-hipparchus",
+  "Hong Jeong-ha": "person-hong-jeong-ha",
+  "Hong Jung Ha": "person-hong-jeong-ha",
+  "person-hong-jeong-ha": "person-hong-jeong-ha",
+  "九一集": "person-hong-jeong-ha",
+  "汝光": "person-hong-jeong-ha",
+  "洪正夏": "person-hong-jeong-ha",
+  "구일집": "person-hong-jeong-ha",
+  "여광": "person-hong-jeong-ha",
+  "인물_홍정하": "person-hong-jeong-ha",
+  "하국주": "person-hong-jeong-ha",
+  "홍정하": "person-hong-jeong-ha",
   "Christiaan Huygens": "person-huygens",
   "person-huygens": "person-huygens",
   "인물_크리스티안 하위헌스": "person-huygens",
@@ -34526,6 +35002,20 @@
   "메넬라우스의 정리": "person-menelaus",
   "알렉산드리아의 메넬라오스": "person-menelaus",
   "인물_알렉산드리아의 메넬라오스": "person-menelaus",
+  "Nam Byeong-gil": "person-nam-byeong-gil",
+  "Nam Byung Gil": "person-nam-byeong-gil",
+  "person-nam-byeong-gil": "person-nam-byeong-gil",
+  "南相吉": "person-nam-byeong-gil",
+  "南秉吉": "person-nam-byeong-gil",
+  "구장술해": "person-nam-byeong-gil",
+  "남병길": "person-nam-byeong-gil",
+  "남상길": "person-nam-byeong-gil",
+  "무이해": "person-nam-byeong-gil",
+  "산학정의": "person-nam-byeong-gil",
+  "육일재": "person-nam-byeong-gil",
+  "인물_남병길": "person-nam-byeong-gil",
+  "집고연단": "person-nam-byeong-gil",
+  "측량도해": "person-nam-byeong-gil",
   "Napier": "person-napier",
   "person-napier": "person-napier",
   "네이피어": "person-napier",
