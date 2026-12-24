@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="네 변이 모두 10인 사각형 두 개가 나란히 있다. 왼쪽은 정사각형이고 네 꼭짓점을 모두 지나는 원이 점선으로 그려져 있으며, 아래에 실제 넓이 100, 공식의 값 100이라고 적혀 있다. 오른쪽은 옆으로 기울어진 마름모이고 높이 6이 점선으로 표시되어 있으며, 아래에 실제 넓이 60, 공식의 값 100이라고 적혀 있다. 맨 아래에 네 변이 같아도 넓이는 다를 수 있고 공식은 네 꼭짓점이 한 원 위에 있을 때 맞는다고 적혀 있다.">
+  <rect width="640" height="380" fill="#FFFDF7"/>
+  <text x="28" y="32" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">네 변이 모두 10인 두 사각형</text>
+  <circle cx="165" cy="165" r="91.92" fill="none" stroke="#3F6B7D" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <rect x="100" y="100" width="130" height="130" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2"/>
+  <text x="165" y="170" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle">10 × 10</text>
+  <polygon points="350,215 480,215 584,137 454,137" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2"/>
+  <path d="M454 137V215" stroke="#3F6B7D" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="464" y="181" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="start">높이 6</text>
+  <text x="415" y="235" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">10</text>
+  <text x="165" y="290" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">실제 넓이 100</text>
+  <text x="165" y="311" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">공식의 값 100</text>
+  <text x="467" y="290" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">실제 넓이 60</text>
+  <text x="467" y="311" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">공식의 값 100</text>
+  <text x="28" y="352" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="start">네 변이 같아도 넓이는 다를 수 있다. 공식은 네 꼭짓점이 한 원 위에 있을 때 맞는다.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="img" aria-label="가로축과 세로축이 있는 그림에 두 곡선이 있다. 갈색 포물선은 원점에서 시작해 오른쪽 위로 올라가고, 푸른 반원은 원점에서 가로축의 10까지를 지름으로 한다. 두 곡선은 원점 말고 한 점에서 더 만나며 그 점에 (2, 4)라고 적혀 있다. 그 점에서 가로축으로 내린 점선의 발에 2가 적혀 있다. 위쪽에 x³ + x = 10을 두 곡선으로 풀기라는 제목이 있고, 오른쪽에 포물선은 x² = y, 반원은 y² = x(10 − x)라고 적혀 있다. 맨 아래에 만나는 점의 가로 거리 2가 답이고 8 + 2 = 10이라고 적혀 있다.">
+  <rect width="640" height="430" fill="#FFFDF7"/>
+  <text x="28" y="32" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">x³ + x = 10을 두 곡선으로 풀기</text>
+  <path d="M45 350H510M60 362V72.8" stroke="#A89A84" stroke-width="1.2"/>
+  <path d="M60 350A210 210 0 0 1 480 350" fill="none" stroke="#3F6B7D" stroke-width="2"/>
+  <path d="M60 350Q113.13 350 166.25 81.20" fill="none" stroke="#9C5A2C" stroke-width="2"/>
+  <path d="M144 182V350" stroke="#221E18" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="144" cy="182" r="4.5" fill="#221E18"/>
+  <text x="158" y="200" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start" font-weight="600">(2, 4)</text>
+  <text x="144" y="370" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="middle" font-weight="600">2</text>
+  <text x="480" y="370" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">10</text>
+  <text x="180.253" y="98" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="start">포물선 x² = y</text>
+  <text x="433.8" y="169.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#3F6B7D" text-anchor="start">반원 y² = x(10 − x)</text>
+  <text x="28" y="408" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="start">만나는 점의 가로 거리 2가 답이다. 2³ + 2 = 8 + 2 = 10.</text>
+</svg>

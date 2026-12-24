@@ -1603,7 +1603,7 @@
     17,
     18
    ],
-   "자수": 8629,
+   "자수": 8633,
    "시각화": 7
   },
   {
@@ -3715,6 +3715,117 @@
    "시각화": 7
   },
   {
+   "유형": "인물",
+   "제목": "브라마굽타",
+   "슬러그": "person-brahmagupta",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "브라흐마굽타",
+    "브라마굽타의 공식",
+    "브라마스푸타싯단타",
+    "Brahmagupta",
+    "Brahmegupta"
+   ],
+   "볼트파일명": "인물_브라마굽타",
+   "세기": [
+    7
+   ],
+   "분야": [
+    "대수학",
+    "기하학",
+    "수론",
+    "천문학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1"
+   ],
+   "난이도": "표준",
+   "요약": "628년의 책에서 재산과 빚의 말로 양수와 음수와 0의 셈을 한자리에 적은 인도의 천문학자. 0 나누기 0은 0이라고 적은 까닭에 틀린 사람으로도 기억된다. 그가 적은 규칙과 적지 않은 조건을 원문 번역에서 읽는다.",
+   "태그": [
+    "수학사",
+    "브라마굽타",
+    "브라마스푸타싯단타",
+    "인도 수학",
+    "음수",
+    "영",
+    "이차방정식",
+    "내접사각형",
+    "펠 방정식",
+    "바스카라",
+    "7세기"
+   ],
+   "생몰": {
+    "출생": 598,
+    "사망": 668,
+    "출생지": "빌라말라(오늘날 빈말) 또는 우자인. 자료마다 다르고 죽은 해도 668 무렵과 670으로 갈린다"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/brahmagupta-same-sides.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "네 변이 모두 10인 사각형 두 개가 나란히 있다. 왼쪽은 정사각형이고 네 꼭짓점을 모두 지나는 원이 점선으로 그려져 있으며, 아래에 실제 넓이 100, 공식의 값 100이라고 적혀 있다. 오른쪽은 옆으로 기울어진 마름모이고 높이 6이 점선으로 표시되어 있으며, 아래에 실제 넓이 60, 공식의 값 100이라고 적혀 있다. 맨 아래에 네 변이 같아도 넓이는 다를 수 있고 공식은 네 꼭짓점이 한 원 위에 있을 때 맞는다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Brahmagupta — 628년의 책과 25개 장, 빌라말라와 우자인, 0과 재산·빚의 규칙, 넓이 공식에 조건이 적혀 있지 않다는 논점, 665년의 둘째 책과 사인 보간",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "H. T. Colebrooke 옮김, Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (1817) — 산술 장 21·28절과 주석의 보기, 대수 장 31~36절의 부호와 0, 48절의 이차방정식, 64~69절의 합성, 바스카라 『릴라바티』 169~172절의 비판",
+     "URL": "https://archive.org/details/algebrawitharith00brahuoft",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, A history of Zero — 0과 음수로 셈을 넓히려 한, 알려진 첫 사람이라는 평가, 마하비라의 0으로 나누기",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor, Pell's equation — 브라마굽타의 합성, 한 해에서 여러 해를 얻는 법, 83의 보기, 바스카라의 순환법",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pell/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Brahmagupta — 빌라말라 출생과 668년 무렵의 죽음, 이차방정식의 두 규칙, 알파자리의 아랍어 번역",
+     "URL": "https://en.wikipedia.org/wiki/Brahmagupta",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Wikipedia, Brahmagupta's formula — 원에 내접하는 볼록사각형이라는 조건, 헤론의 공식과의 관계, 내접하지 않을 때의 일반화",
+     "URL": "https://en.wikipedia.org/wiki/Brahmagupta%27s_formula",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "위키백과, 브라마굽타 — 598~668년, 『브라마스푸타싯단타』를 21장으로 적는 국내 서술",
+     "URL": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%9D%BC%EB%A7%88%EA%B5%BD%ED%83%80",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Quadratic, cubic and quartic equations — 음수를 받아들인 브라마굽타의 이차방정식 풀이와 미지수의 줄임 표기",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Quadratic_etc_equations/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-brahmagupta/note.md",
+   "세기전체": [
+    7
+   ],
+   "자수": 6018,
+   "시각화": 6
+  },
+  {
    "유형": "세기",
    "제목": "9세기",
    "슬러그": "century-9c",
@@ -3894,7 +4005,7 @@
    "세기전체": [
     9
    ],
-   "자수": 8651,
+   "자수": 8659,
    "시각화": 5
   },
   {
@@ -4031,8 +4142,123 @@
    "세기전체": [
     9
    ],
-   "자수": 7317,
+   "자수": 7321,
    "시각화": 7
+  },
+  {
+   "유형": "인물",
+   "제목": "오마르 하이얌",
+   "슬러그": "person-khayyam",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "하이얌",
+    "오마르 카이얌",
+    "카이얌",
+    "우마르 하이얌",
+    "Omar Khayyam",
+    "Umar Khayyam",
+    "al-Khayyami",
+    "Alkhayyami"
+   ],
+   "볼트파일명": "인물_오마르 하이얌",
+   "세기": [
+    11,
+    12
+   ],
+   "분야": [
+    "대수학",
+    "기하학",
+    "천문학"
+   ],
+   "교과": [
+    "공통수학1",
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "시인으로 더 유명한 페르시아의 수학자. 삼차방정식을 빠짐없이 갈래 짓고 포물선과 원을 겹쳐 하나씩 풀었다. 수로 푸는 법은 찾지 못했다고 적으며 뒤에 올 사람에게 자리를 남겼다.",
+   "태그": [
+    "수학사",
+    "오마르 하이얌",
+    "삼차방정식",
+    "원뿔곡선",
+    "포물선",
+    "평행선 공준",
+    "사케리 사각형",
+    "잘랄리 달력",
+    "루바이야트",
+    "이슬람 수학",
+    "11세기"
+   ],
+   "생몰": {
+    "출생": 1048,
+    "사망": 1131,
+    "출생지": "니샤푸르. 죽은 해는 1131, 1123 무렵, 1124~1129로 자료마다 다르다"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/khayyam-parabola-circle.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "가로축과 세로축이 있는 그림에 두 곡선이 있다. 갈색 포물선은 원점에서 시작해 오른쪽 위로 올라가고, 푸른 반원은 원점에서 가로축의 10까지를 지름으로 한다. 두 곡선은 원점 말고 한 점에서 더 만나며 그 점에 (2, 4)라고 적혀 있다. 그 점에서 가로축으로 내린 점선의 발에 2가 적혀 있다. 위쪽에 x³ + x = 10을 두 곡선으로 풀기라는 제목이 있고, 오른쪽에 포물선은 x² = y, 반원은 y² = x(10 − x)라고 적혀 있다. 맨 아래에 만나는 점의 가로 거리 2가 답이고 8 + 2 = 10이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Omar Khayyam — 생애와 천문대, 1년의 길이, 사분원 문제와 삼차방정식, 두 개의 해, 잃어버린 책, 평행선과 비례, 『루바이야트』",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "F. Woepcke 옮김, L’Algèbre d’Omar Alkhayyâmî (1851) — 스물다섯 유형의 표, 수로 푸는 법을 찾지 못했다는 문장, 포물선과 반원의 작도, 거듭제곱근 책에 대한 언급, 옮긴이가 짚은 놓친 해",
+     "URL": "https://fr.wikisource.org/wiki/L%E2%80%99Alg%C3%A8bre_d%E2%80%99Omar_Alkhayyami/Texte_entier",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "Stanford Encyclopedia of Philosophy, Umar Khayyam — 열네 유형을 체계적으로 다룬 첫 사람이라는 본인의 주장과 앞선 사람들, 평행선 공준을 두 문장으로 바꾼 것, 비와 무리수, 이항정리",
+     "URL": "https://plato.stanford.edu/entries/umar-khayyam/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Biographical Encyclopedia of Astronomers, Khayyām — 잘랄리 달력의 구조, 윤년의 원래 규칙과 실제 정확도는 열린 문제라는 것",
+     "URL": "https://islamsci.mcgill.ca/RASI/BEA/Khayyam_BEA.htm",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Omar Khayyam — 저작의 차례와 연대, 사행시가 그의 것인지에 대한 의심",
+     "URL": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MAA Convergence, Mathematical Treasures: Omar Khayyam’s Algebra — 원과 쌍곡선이 두 번 만나 양의 해가 둘인 유형",
+     "URL": "https://old.maa.org/press/periodicals/convergence/mathematical-treasures-omar-khayyam-s-algebra",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "한국일보 「오마르 카이얌」 (2016년 5월 18일) — 국내에서 『루바이야트』의 시인으로 더 널리 기억된다는 서술",
+     "URL": "https://www.hankookilbo.com/news/article/201605180463898184",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "Ring of Four Almonds and the Omar Khayyam’s Triangle in Islamic Art Design, Journal for History of Mathematics (2019) — 하이얌의 직각삼각형과 무늬 장인들의 만남에 대한 추정",
+     "URL": "https://koreascience.kr/article/JAKO201926359196130.do",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-khayyam/note.md",
+   "세기전체": [
+    11,
+    12
+   ],
+   "자수": 5886,
+   "시각화": 4
   },
   {
    "유형": "세기",
@@ -4460,7 +4686,7 @@
    "세기전체": [
     13
    ],
-   "자수": 9722,
+   "자수": 9726,
    "시각화": 5
   },
   {
@@ -18621,13 +18847,19 @@
      "제목": "MacTutor History of Mathematics, Henri Lebesgue, the Scientist, the Professor, the Man — 당주아·펠릭스·몽텔이 함께 쓴 1957년 논문의 영역. 르베그 본인의 말로 인용된 동전 비유, 당시 대가들의 유보적 반응과 다르부의 적대, 부시네스크의 \"함수는 도함수를 가질 때에만 흥미롭다\", 피카르만이 르베그의 연구를 옹호했다는 서술",
      "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Lebesgue_extra/",
      "유형": "2차"
+    },
+    {
+     "번호": 16,
+     "제목": "Stanford Encyclopedia of Philosophy, The Early Development of Set Theory — 칸토어의 1895년 정의를 개념마다 집합이 있다는 논리주의자들의 생각과 반대편에 둔 설명",
+     "URL": "https://plato.stanford.edu/entries/settheory-early/",
+     "유형": "2차"
     }
    ],
    "path": "notes/century-20c/note.md",
    "세기전체": [
     20
    ],
-   "자수": 12297,
+   "자수": 12386,
    "시각화": 9
   },
   {
@@ -19127,6 +19359,9 @@
     "concept-trigonometry",
     "person-aryabhata"
    ],
+   "7": [
+    "person-brahmagupta"
+   ],
    "9": [
     "century-9c",
     "concept-algebra-notation",
@@ -19134,6 +19369,12 @@
    ],
    "10": [
     "concept-trigonometry"
+   ],
+   "11": [
+    "person-khayyam"
+   ],
+   "12": [
+    "person-khayyam"
    ],
    "13": [
     "century-13c",
@@ -19404,6 +19645,7 @@
     "person-al-tusi",
     "person-apollonius",
     "person-aryabhata",
+    "person-brahmagupta",
     "person-burgi",
     "person-copernicus",
     "person-eratosthenes",
@@ -19415,6 +19657,7 @@
     "person-hipparchus",
     "person-huygens",
     "person-kepler",
+    "person-khayyam",
     "person-menelaus",
     "person-pappus",
     "person-pitiscus",
@@ -19527,6 +19770,7 @@
     "episode-namdaemun-1947",
     "person-abel",
     "person-al-khwarizmi",
+    "person-brahmagupta",
     "person-cardano",
     "person-cauchy",
     "person-dedekind",
@@ -19535,6 +19779,7 @@
     "person-fibonacci",
     "person-hilbert",
     "person-jakob-bernoulli",
+    "person-khayyam",
     "person-kronecker",
     "person-kummer",
     "person-napier",
@@ -19560,6 +19805,7 @@
     "person-apollonius",
     "person-archimedes",
     "person-barrow",
+    "person-brahmagupta",
     "person-cavalieri",
     "person-descartes",
     "person-euclid",
@@ -19569,6 +19815,7 @@
     "person-hilbert",
     "person-huygens",
     "person-kepler",
+    "person-khayyam",
     "person-klein",
     "person-legendre",
     "person-menelaus",
@@ -19584,6 +19831,7 @@
     "century-16c",
     "century-9c",
     "century-bc3",
+    "person-brahmagupta",
     "person-euclid",
     "person-fibonacci",
     "person-riemann"
@@ -19900,6 +20148,7 @@
    "중등수학": [
     "concept-algebra-notation",
     "person-archimedes",
+    "person-brahmagupta",
     "person-eratosthenes",
     "person-euclid"
    ],
@@ -19913,8 +20162,10 @@
     "concept-matrix",
     "person-abel",
     "person-al-khwarizmi",
+    "person-brahmagupta",
     "person-cardano",
     "person-diophantus",
+    "person-khayyam",
     "person-napier",
     "person-recorde",
     "person-tartaglia",
@@ -19963,6 +20214,7 @@
     "person-euler",
     "person-gauss",
     "person-kepler",
+    "person-khayyam",
     "person-klein",
     "person-menelaus",
     "person-pappus",
@@ -20118,6 +20370,7 @@
     "person-bayes",
     "person-berkeley",
     "person-bolzano",
+    "person-brahmagupta",
     "person-briggs",
     "person-burgi",
     "person-cantor",
@@ -20151,6 +20404,7 @@
     "person-jakob-bernoulli",
     "person-johann-bernoulli",
     "person-kepler",
+    "person-khayyam",
     "person-klein",
     "person-kolmogorov",
     "person-kronecker",
@@ -20254,6 +20508,7 @@
     "person-barrow",
     "person-bayes",
     "person-berkeley",
+    "person-brahmagupta",
     "person-briggs",
     "person-burgi",
     "person-cardano",
@@ -20282,6 +20537,7 @@
     "person-jacobi",
     "person-johann-bernoulli",
     "person-kepler",
+    "person-khayyam",
     "person-klein",
     "person-kolmogorov",
     "person-kronecker",
@@ -20516,6 +20772,7 @@
    "삼차방정식": [
     "century-16c",
     "person-cardano",
+    "person-khayyam",
     "person-tartaglia"
    ],
    "카르다노": [
@@ -21023,7 +21280,8 @@
    ],
    "원뿔곡선": [
     "century-bc3",
-    "person-halley"
+    "person-halley",
+    "person-khayyam"
    ],
    "소진법": [
     "century-bc3",
@@ -21739,7 +21997,8 @@
     "person-al-khwarizmi"
    ],
    "이차방정식": [
-    "person-al-khwarizmi"
+    "person-al-khwarizmi",
+    "person-brahmagupta"
    ],
    "지혜의 집": [
     "person-al-khwarizmi"
@@ -21771,7 +22030,8 @@
     "person-apollonius"
    ],
    "포물선": [
-    "person-apollonius"
+    "person-apollonius",
+    "person-khayyam"
    ],
    "타원": [
     "person-apollonius"
@@ -21811,7 +22071,8 @@
     "person-aryabhata"
    ],
    "인도 수학": [
-    "person-aryabhata"
+    "person-aryabhata",
+    "person-brahmagupta"
    ],
    "천문학": [
     "person-aryabhata"
@@ -21851,6 +22112,30 @@
    ],
    "타르물": [
     "person-berkeley"
+   ],
+   "브라마굽타": [
+    "person-brahmagupta"
+   ],
+   "브라마스푸타싯단타": [
+    "person-brahmagupta"
+   ],
+   "음수": [
+    "person-brahmagupta"
+   ],
+   "영": [
+    "person-brahmagupta"
+   ],
+   "내접사각형": [
+    "person-brahmagupta"
+   ],
+   "펠 방정식": [
+    "person-brahmagupta"
+   ],
+   "바스카라": [
+    "person-brahmagupta"
+   ],
+   "7세기": [
+    "person-brahmagupta"
    ],
    "플라크": [
     "person-briggs"
@@ -22216,6 +22501,27 @@
    ],
    "초상": [
     "person-kepler"
+   ],
+   "오마르 하이얌": [
+    "person-khayyam"
+   ],
+   "평행선 공준": [
+    "person-khayyam"
+   ],
+   "사케리 사각형": [
+    "person-khayyam"
+   ],
+   "잘랄리 달력": [
+    "person-khayyam"
+   ],
+   "루바이야트": [
+    "person-khayyam"
+   ],
+   "이슬람 수학": [
+    "person-khayyam"
+   ],
+   "11세기": [
+    "person-khayyam"
    ],
    "에를랑겐프로그램": [
     "person-klein"
@@ -23436,6 +23742,12 @@
      "제목": "요하네스 케플러",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-copernicus": [
@@ -23742,6 +24054,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-cavalieri",
      "제목": "보나벤투라 카발리에리",
      "유형": "인물",
@@ -23854,6 +24172,12 @@
     {
      "슬러그": "person-kepler",
      "제목": "요하네스 케플러",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
      "유형": "인물",
      "경로": "본문"
     },
@@ -24022,6 +24346,12 @@
     {
      "슬러그": "person-aryabhata",
      "제목": "아리아바타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
      "유형": "인물",
      "경로": "본문"
     },
@@ -24566,6 +24896,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-oresme",
      "제목": "니콜 오렘",
      "유형": "인물",
@@ -24628,6 +24964,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-menelaus",
      "제목": "알렉산드리아의 메넬라오스",
      "유형": "인물",
@@ -24669,6 +25011,12 @@
      "슬러그": "concept-matrix",
      "제목": "행렬",
      "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
      "경로": "본문"
     },
     {
@@ -25002,6 +25350,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-ptolemy",
      "제목": "클라우디오스 프톨레마이오스",
      "유형": "인물",
@@ -25276,6 +25630,12 @@
     {
      "슬러그": "person-galileo",
      "제목": "갈릴레오 갈릴레이",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
      "유형": "인물",
      "경로": "본문"
     }
@@ -25866,6 +26226,12 @@
     {
      "슬러그": "person-barrow",
      "제목": "아이작 배로",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
      "유형": "인물",
      "경로": "본문"
     },
@@ -28166,6 +28532,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-klein",
      "제목": "펠릭스 클라인",
      "유형": "인물",
@@ -29306,6 +29678,44 @@
      "경로": "기여개념"
     }
    ],
+   "concept-sets-propositions": [
+    {
+     "슬러그": "century-20c",
+     "제목": "20세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-integration",
+     "제목": "적분법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-euler",
+     "제목": "레온하르트 오일러",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-menelaus",
+     "제목": "알렉산드리아의 메넬라오스",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
    "episode-koenigsberg-1930": [
     {
      "슬러그": "century-20c",
@@ -29794,6 +30204,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-fibonacci",
      "제목": "피사의 레오나르도",
      "유형": "인물",
@@ -29938,6 +30354,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-diophantus",
      "제목": "디오판토스",
      "유형": "인물",
@@ -29946,6 +30368,12 @@
     {
      "슬러그": "person-fibonacci",
      "제목": "피사의 레오나르도",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
      "유형": "인물",
      "경로": "본문"
     },
@@ -30006,6 +30434,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-pappus",
      "제목": "알렉산드리아의 파푸스",
      "유형": "인물",
@@ -30014,6 +30448,52 @@
     {
      "슬러그": "person-viete",
      "제목": "프랑수아 비에트",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-brahmagupta": [
+    {
+     "슬러그": "century-9c",
+     "제목": "9세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-al-khwarizmi",
+     "제목": "알콰리즈미",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-khayyam": [
+    {
+     "슬러그": "century-9c",
+     "제목": "9세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-fibonacci",
+     "제목": "피사의 레오나르도",
      "유형": "인물",
      "경로": "본문"
     }
@@ -31016,38 +31496,6 @@
      "경로": "본문"
     }
    ],
-   "concept-sets-propositions": [
-    {
-     "슬러그": "concept-integration",
-     "제목": "적분법",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-cantor",
-     "제목": "게오르크 칸토어",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-dedekind",
-     "제목": "리하르트 데데킨트",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-euler",
-     "제목": "레온하르트 오일러",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-menelaus",
-     "제목": "알렉산드리아의 메넬라오스",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "concept-normal-distribution": [
     {
      "슬러그": "concept-integration",
@@ -31299,6 +31747,12 @@
      "슬러그": "concept-trigonometry-advanced",
      "제목": "삼각법 (확장편)",
      "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
      "경로": "본문"
     },
     {
@@ -32132,6 +32586,14 @@
   "볼차노 정리": "person-bolzano",
   "볼차노-바이어슈트라스": "person-bolzano",
   "인물_베른하르트 볼차노": "person-bolzano",
+  "Brahmagupta": "person-brahmagupta",
+  "Brahmegupta": "person-brahmagupta",
+  "person-brahmagupta": "person-brahmagupta",
+  "브라마굽타": "person-brahmagupta",
+  "브라마굽타의 공식": "person-brahmagupta",
+  "브라마스푸타싯단타": "person-brahmagupta",
+  "브라흐마굽타": "person-brahmagupta",
+  "인물_브라마굽타": "person-brahmagupta",
   "Briggs": "person-briggs",
   "Henry Briggs": "person-briggs",
   "person-briggs": "person-briggs",
@@ -32413,6 +32875,17 @@
   "케플러": "person-kepler",
   "케플러 법칙": "person-kepler",
   "케플러의 법칙": "person-kepler",
+  "Alkhayyami": "person-khayyam",
+  "Omar Khayyam": "person-khayyam",
+  "Umar Khayyam": "person-khayyam",
+  "al-Khayyami": "person-khayyam",
+  "person-khayyam": "person-khayyam",
+  "오마르 카이얌": "person-khayyam",
+  "오마르 하이얌": "person-khayyam",
+  "우마르 하이얌": "person-khayyam",
+  "인물_오마르 하이얌": "person-khayyam",
+  "카이얌": "person-khayyam",
+  "하이얌": "person-khayyam",
   "Felix Klein": "person-klein",
   "Klein": "person-klein",
   "person-klein": "person-klein",
