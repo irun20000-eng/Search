@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 344" role="img" aria-label="한 변이 60보인 정사각형 밭 한가운데에 지름 20보인 둥근 못이 있다. 못의 왼쪽 끝과 오른쪽 끝에서 밭의 변까지가 저마다 20보다. 오른쪽 설명에는 밭 3600에서 못 300을 빼면 3300이고, 원주율은 3으로 셈했다고 적혀 있다.">
+  <rect width="680" height="344" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">밭 가운데의 못</text>
+  <rect x="50.0" y="56.0" width="240.0" height="240.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.6"/>
+  <circle cx="170.0" cy="176.0" r="40.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.6"/>
+  <text x="170.0" y="172.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#FFFDF7" text-anchor="middle" font-weight="600">못</text>
+  <text x="170.0" y="192.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#FFFDF7" text-anchor="middle">20보</text>
+  <line x1="50.0" y1="176.0" x2="130.0" y2="176.0" stroke="#9C5A2C" stroke-width="1.8"/>
+  <line x1="210.0" y1="176.0" x2="290.0" y2="176.0" stroke="#9C5A2C" stroke-width="1.8"/>
+  <text x="90.0" y="167.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="middle">20보</text>
+  <text x="250.0" y="167.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="middle">20보</text>
+  <text x="170.0" y="322.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">밭의 한 변 60보</text>
+  <text x="370.0" y="116.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">밭 전체</text>
+  <text x="370.0" y="142.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">60 × 60 = 3600</text>
+  <text x="370.0" y="184.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="start" font-weight="600">못 (원주율 3)</text>
+  <text x="370.0" y="210.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">3 × 10 × 10 = 300</text>
+  <text x="370.0" y="252.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start" font-weight="600">못을 뺀 밭</text>
+  <text x="370.0" y="278.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">3600 − 300 = 3300</text>
+</svg>

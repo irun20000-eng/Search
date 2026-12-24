@@ -4,7 +4,7 @@ Claude Code 세션이 **오케스트레이터**다. 백엔드·크론·서버 �
 
 ## 작업 시작 전 필수 (preflight)
 1. **`PIPELINE.md`를 먼저 읽는다** — 보고서 작업의 정본 런북(트리거·수집·합성·검수·배포 전 절차). 이 CLAUDE.md는 요약·포인터일 뿐, 상세는 PIPELINE이 정본.
-2. **`LESSONS.md`의 "방지 규칙 체크리스트"를 로드**한다 — 같은 실수 재발 차단(품질 복리). 검수 후 새 교훈을 거기에 append.
+2. **`LESSONS.md`의 "방지 규칙 체크리스트"를 로드**한다 — 같은 실수 재발 차단(품질 복리). 검수 후 새 교훈을 거기에 append. **수학사(`math/`)는 예외다** — 원장 대신 한 장짜리 `math/CHECKLIST.md` 만 읽고, 막힌 것은 `math/review-log.csv` 에 적는다.
 2-1. **세션을 이어받는 자리라면 `HANDOVER.md` 를 먼저 본다** — 지금 무엇이 열려 있나(서가 가로지르는 것·리포 바깥 일). 수학사는 그쪽이 아니라 `math/ROADMAP.md` §11 이 인계를 맡는다. **계약문서(이 파일·PIPELINE)는 잘 안 바뀌고, HANDOVER 는 살아 있는 목록이다.**
 3. 스펙 정본: `E:\AI_Project\.omc\specs\deep-interview-topic-research-pipeline.md` (로컬).
 

@@ -108,6 +108,9 @@ UI에 배지로 노출된다. 수업에서 잘못된 일화를 사실처럼 말�
 
 ## 3. 절차 M1~M6
 
+> 시작할 때 `math/CHECKLIST.md` 한 장을 읽는다. 검수에 넘기기 전에 `python tools/check_math_draft.py <슬러그> --urls` 를 돌린다.
+> 독립 검수가 막은 것은 `math/review-log.csv` 에 유형과 함께 한 줄씩 적는다. `LESSONS.md` 는 찾아볼 때만 연다.
+
 ### M1 수집
 1차 사료 우선. 주장↔URL fact-ledger를 만든다. **국내(네이버 MCP) + 해외(WebSearch) 이중 출처.**
 상충하면 한쪽을 고르지 말고 양쪽을 병기한다. 단일 출처 사실은 "한 자료에 따르면"으로 한정한다.
