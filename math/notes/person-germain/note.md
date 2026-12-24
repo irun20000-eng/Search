@@ -15,7 +15,7 @@
   출생: 1776
   사망: 1831
   출생지: 프랑스 파리
-관련인물: [person-gauss, person-legendre, person-fermat, person-lagrange, person-kummer]
+관련인물: [person-gauss, person-legendre, person-fermat, person-lagrange, person-kummer, person-kovalevskaya]
 이미지:
   - 파일: assets/figures/germain-residue-clocks.svg
     출처: 직접 제작

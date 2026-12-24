@@ -17,7 +17,7 @@
   출생지: 프랑스 파리
 
 기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced, concept-matrix]
-관련인물: [person-bolzano, person-lagrange, person-laplace, person-dirichlet, person-abel, person-galois]
+관련인물: [person-bolzano, person-lagrange, person-laplace, person-dirichlet, person-abel, person-galois, person-kovalevskaya]
 
 관련일화: [episode-prague-1834]
 이미지:

@@ -10220,7 +10220,8 @@
     "person-euler",
     "person-lagrange",
     "person-jakob-bernoulli",
-    "person-johann-bernoulli"
+    "person-johann-bernoulli",
+    "person-noether"
    ],
    "이미지": [
     {
@@ -14808,7 +14809,8 @@
     "person-dalembert",
     "person-fourier",
     "person-dirichlet",
-    "person-poincare"
+    "person-poincare",
+    "person-kovalevskaya"
    ],
    "이미지": [
     {
@@ -16403,7 +16405,8 @@
     "person-legendre",
     "person-fermat",
     "person-lagrange",
-    "person-kummer"
+    "person-kummer",
+    "person-kovalevskaya"
    ],
    "이미지": [
     {
@@ -17909,7 +17912,8 @@
     "person-laplace",
     "person-dirichlet",
     "person-abel",
-    "person-galois"
+    "person-galois",
+    "person-kovalevskaya"
    ],
    "이미지": [
     {
@@ -18018,7 +18022,8 @@
     "person-dirichlet",
     "person-gauss",
     "person-riemann",
-    "person-galois"
+    "person-galois",
+    "person-noether"
    ],
    "이미지": [
     {
@@ -18810,7 +18815,8 @@
     "person-kolmogorov",
     "person-poincare",
     "person-frege",
-    "person-klein"
+    "person-klein",
+    "person-noether"
    ],
    "이미지": [
     {
@@ -19094,7 +19100,8 @@
    "관련인물": [
     "person-poincare",
     "person-hilbert",
-    "person-weierstrass"
+    "person-weierstrass",
+    "person-noether"
    ],
    "이미지": [
     {
@@ -19185,6 +19192,150 @@
    ],
    "자수": 6204,
    "시각화": 6
+  },
+  {
+   "유형": "인물",
+   "제목": "소피야 코발렙스카야",
+   "슬러그": "person-kovalevskaya",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "코발렙스카야",
+    "코발레프스카야",
+    "소피아 코발렙스카야",
+    "소냐 코발렙스카야",
+    "Sofia Kovalevskaya",
+    "Sofya Kovalevskaya",
+    "Sonya Kovalevsky",
+    "Kowalevski",
+    "코발렙스카야 팽이",
+    "코시 코발렙스카야 정리"
+   ],
+   "볼트파일명": "인물_코발렙스카야",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "해석학",
+    "미분방정식",
+    "역학"
+   ],
+   "교과": [
+    "미적분Ⅰ",
+    "미적분Ⅱ"
+   ],
+   "난이도": "심화",
+   "요약": "대학이 받아 주지 않아 선생의 집에서 수학을 배운 러시아 수학자. 열이 퍼지는 식을 급수로 풀면 항이 작아지다가 다시 끝없이 커진다는 것을 보기로, 그가 찾은 경계를 셈한다. 상을 받은 팽이와 스톡홀름의 교수 자리, 해가 엇갈리는 자료도 함께 살핀다.",
+   "태그": [
+    "수학사",
+    "코발렙스카야",
+    "편미분방정식",
+    "열방정식",
+    "급수",
+    "발산",
+    "바이어슈트라스",
+    "팽이",
+    "보르댕 상",
+    "스톡홀름",
+    "여성 수학자",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1850,
+    "사망": 1891,
+    "출생지": "러시아 모스크바"
+   },
+   "기여개념": [
+    "concept-differential-equation-advanced"
+   ],
+   "관련인물": [
+    "person-weierstrass",
+    "person-cauchy",
+    "person-poincare",
+    "person-germain",
+    "person-noether"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/kovalevskaya-terms-turn-back.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "급수의 항 크기를 점으로 찍은 그래프다. 가로는 t의 지수 0부터 80까지, 세로는 항의 크기이고 한 칸이 10만 배다. t는 0.01이다. 점은 1에서 시작해 지수 25에서 가장 작아지고 다시 올라가 지수 68에서 1을 넘는다."
+    },
+    {
+     "파일": "assets/figures/kovalevskaya-three-tops.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "받친 점과 무게중심의 자리로 나눈 팽이 셋이다. 첫째 오일러의 팽이는 무게중심이 받친 점과 같다. 둘째 라그랑주의 팽이는 무게중심이 축 위에 있다. 셋째 코발렙스카야의 팽이는 무게중심이 축과 수직인 쪽에 있고 돌리기 힘든 정도가 2 : 2 : 1이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor History of Mathematics, Sofia Kovalevskaya — 가족과 벽지, 하이델베르크와 베를린, 1874년 학위, 스톡홀름, 보르댕 상, 병과 죽음",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Kovalevskaya/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "캐런 래퍼포트, S. Kovalevsky: A Mathematical Lesson, American Mathematical Monthly 88, 1981 — 바이어슈트라스의 수업과 편지, 상과 학술원 전보, 추도의 말",
+     "URL": "https://manilsuri.umbc.edu/wp-content/uploads/sites/261/2017/11/sonya_math_monthly1981.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "촉트게렐 간투무르, The Cauchy-Kovalevskaya Theorem(맥길 대학교 강의록) — 정리의 조건과 열방정식 반례",
+     "URL": "https://www.math.mcgill.ca/gantumur/math580f14/analytic.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "트리스탕 리비에르, Exploring the Unknown: the Work of Louis Nirenberg on Partial Differential Equations, 2015 — 코시와 코발렙스카야의 정리, 처음 온도 1/(1−x)의 보기",
+     "URL": "https://people.math.ethz.ch/~riviere/pdf/pub/Abel-lecture-2015-05-20.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "미셸 오댕, Two notions of integrability — 팽이 논문의 물음과 방법, 세 가지 경우",
+     "URL": "https://audin.pages.math.unistra.fr/mathematiques/TwoNotionsInteg.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "마리아 탐부쿠, A Princess of Science? Becoming the first Woman Professor in Mathematics in Modern Europe, Nordic Journal of Educational History 11(2), 2024 — 스톡홀름과 웁살라의 반응, 스트린드베리의 글, 편지",
+     "URL": "https://journals.ub.umu.se/index.php/njedh/article/download/1059/479",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "마리아 탐부쿠, Dark horizons: Sofia Kovalevskaya's journey through academia, Women's History Review, 2026 — 무급 임용에서 정교수까지, 상의 주제가 정해진 과정",
+     "URL": "https://www.tandfonline.com/doi/full/10.1080/09612025.2026.2727314",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Sofia Kovalevskaya(엘리슨의 연구) 5장 — 코시-코발렙스카야 정리와 바이어슈트라스의 기대",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Projects/Ellison/chapter-5/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "MacTutor, Sofia Kovalevskaya(엘리슨의 연구) 10장 — 빛의 굴절 논문과 볼테라가 찾은 잘못",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Projects/Ellison/chapter-10/",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "MacTutor, Sofia Kovalevskaya(엘리슨의 연구) 13장 — 보르댕 상의 주제와 심사위원, 1888년의 원고",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Projects/Ellison/chapter-13/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-kovalevskaya/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 6600,
+   "시각화": 4
   },
   {
    "유형": "인물",
@@ -19749,6 +19900,133 @@
   },
   {
    "유형": "인물",
+   "제목": "에미 뇌터",
+   "슬러그": "person-noether",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "뇌터",
+    "네터",
+    "에미뇌터",
+    "아말리에 에미 뇌터",
+    "Emmy Noether",
+    "Amalie Emmy Noether",
+    "뇌터 정리",
+    "뇌터의 정리"
+   ],
+   "볼트파일명": "인물_뇌터",
+   "세기": [
+    19,
+    20
+   ],
+   "분야": [
+    "대수학",
+    "변분법",
+    "수리물리학"
+   ],
+   "교과": [
+    "공통수학1",
+    "공통수학2",
+    "미적분Ⅰ"
+   ],
+   "난이도": "심화",
+   "요약": "바꾸어도 그대로인 것이 있으면 변하지 않는 양이 있다는 정리를 증명한 독일 수학자. 던진 공으로 그 뜻을 셈하고, 배수의 집합으로 그가 새로 짠 대수를 엿본다. 강의할 자격을 얻는 데 4년이 걸린 과정과 목욕탕 이야기가 문서에 있는지 따진다.",
+   "태그": [
+    "수학사",
+    "뇌터",
+    "뇌터 정리",
+    "대칭",
+    "보존량",
+    "운동량",
+    "에너지",
+    "이데알",
+    "환",
+    "괴팅겐",
+    "힐베르트",
+    "여성 수학자",
+    "20세기"
+   ],
+   "생몰": {
+    "출생": 1882,
+    "사망": 1935,
+    "출생지": "독일 에를랑겐"
+   },
+   "기여개념": [
+    "concept-calculus-of-variations"
+   ],
+   "관련인물": [
+    "person-hilbert",
+    "person-klein",
+    "person-dedekind",
+    "person-kovalevskaya"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/noether-thrown-ball.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "비스듬히 던진 공의 자리를 0초부터 4초까지 1초마다 찍은 그림이다. 가로 자리는 0, 10, 20, 30, 40으로 간격이 모두 10이다. 높이는 0, 15, 20, 15, 0으로 간격이 15, 5, 5, 15로 변한다."
+    },
+    {
+     "파일": "assets/figures/noether-chain-of-multiples.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "안쪽부터 60의 배수, 30의 배수, 15의 배수, 5의 배수, 모든 정수라고 적힌 네모 다섯이 차례로 겹쳐 있다. 오른쪽에 더 큰 것이 없으니 사슬이 멈춘다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "코르둘라 톨미엔, 에미 뇌터 전기이자 괴팅겐 대학교 여성 교수자격의 역사(독일어), Göttinger Jahrbuch 38, 1990 — 대학과 정부의 문서로 되짚은 1915~1923년의 과정, 급여, 1933년의 해임",
+     "URL": "https://cordula-tollmien.de/pdf/tollmiennoether1990.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "코르둘라 톨미엔, Hundert Jahre Noether-Theoreme, Physik in unserer Zeit 49, 2018 — 두 정리의 뜻, 목욕탕 발언, 아인슈타인의 편지, 정리가 잊혔다가 다시 알려진 과정",
+     "URL": "https://cordula-tollmien.de/pdf/tollmiennoether2018.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "에미 뇌터, Invariante Variationsprobleme, 1918(타벨의 영역, arXiv physics/0503066v3) — 두 정리의 원문과 가장 단순한 보기",
+     "URL": "https://arxiv.org/pdf/physics/0503066",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "데이비드 로, Emmy Noether on Energy Conservation in General Relativity, arXiv 1912.03269 — 논문이 나온 배경, 두 정리의 관계, 1926년 아인슈타인에게 보낸 편지",
+     "URL": "https://arxiv.org/abs/1912.03269",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor History of Mathematics, Emmy Noether — 가족과 공부, 1921년 논문, 판데르바르던, 미국에서의 마지막 두 해",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "헤르만 바일, 에미 뇌터 장례식 추도사, 1935년 4월 18일(보몬트의 영역, MacTutor)",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Weyl_Noether/",
+     "유형": "1차"
+    },
+    {
+     "번호": 7,
+     "제목": "알베르트 아인슈타인, 뉴욕 타임스에 보낸 편지, 1935년 5월 4일 게재(MacTutor)",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Obituaries/Noether_Emmy_Einstein/",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/person-noether/note.md",
+   "세기전체": [
+    19,
+    20
+   ],
+   "자수": 6759,
+   "시각화": 7
+  },
+  {
+   "유형": "인물",
    "제목": "앙리 푸앵카레",
    "슬러그": "person-poincare",
    "날짜": "2026-08-28",
@@ -19807,7 +20085,8 @@
     "person-godel",
     "person-laplace",
     "person-frege",
-    "person-klein"
+    "person-klein",
+    "person-kovalevskaya"
    ],
    "이미지": [
     {
@@ -20088,7 +20367,8 @@
     "person-abel",
     "person-heine",
     "person-klein",
-    "person-riemann"
+    "person-riemann",
+    "person-kovalevskaya"
    ],
    "이미지": [
     {
@@ -21320,6 +21600,7 @@
     "person-hilbert",
     "person-jacobi",
     "person-klein",
+    "person-kovalevskaya",
     "person-kronecker",
     "person-kummer",
     "person-lagrange",
@@ -21327,6 +21608,7 @@
     "person-lebesgue",
     "person-legendre",
     "person-nam-byeong-gil",
+    "person-noether",
     "person-poincare",
     "person-riemann",
     "person-weierstrass"
@@ -21354,6 +21636,7 @@
     "person-klein",
     "person-kolmogorov",
     "person-lebesgue",
+    "person-noether",
     "person-poincare"
    ]
   },
@@ -21494,6 +21777,7 @@
     "person-heine",
     "person-jacobi",
     "person-jakob-bernoulli",
+    "person-kovalevskaya",
     "person-lagrange",
     "person-laplace",
     "person-lebesgue",
@@ -21564,6 +21848,7 @@
     "person-kummer",
     "person-nam-byeong-gil",
     "person-napier",
+    "person-noether",
     "person-qin-jiushao",
     "person-recorde",
     "person-tartaglia",
@@ -21661,6 +21946,7 @@
     "person-galileo",
     "person-huygens",
     "person-jacobi",
+    "person-kovalevskaya",
     "person-lagrange",
     "person-newton",
     "person-stevin",
@@ -21788,6 +22074,7 @@
     "concept-vector",
     "person-dirichlet",
     "person-fourier",
+    "person-noether",
     "person-poincare"
    ],
    "지리학": [
@@ -21837,6 +22124,7 @@
     "person-dalembert",
     "person-fourier",
     "person-johann-bernoulli",
+    "person-kovalevskaya",
     "person-poincare"
    ],
    "복소수": [
@@ -21860,7 +22148,8 @@
    "변분법": [
     "person-jakob-bernoulli",
     "person-johann-bernoulli",
-    "person-lagrange"
+    "person-lagrange",
+    "person-noether"
    ],
    "미적분학": [
     "person-johann-bernoulli"
@@ -21979,6 +22268,7 @@
     "person-khayyam",
     "person-nam-byeong-gil",
     "person-napier",
+    "person-noether",
     "person-qin-jiushao",
     "person-recorde",
     "person-tartaglia",
@@ -22003,8 +22293,10 @@
     "person-cauchy",
     "person-dedekind",
     "person-fermat",
+    "person-kovalevskaya",
     "person-leibniz",
     "person-newton",
+    "person-noether",
     "person-weierstrass"
    ],
    "공통수학2": [
@@ -22017,6 +22309,7 @@
     "person-galileo",
     "person-klein",
     "person-liu-hui",
+    "person-noether",
     "person-oresme",
     "person-zhao-shuang"
    ],
@@ -22052,6 +22345,7 @@
     "person-euler",
     "person-gregory",
     "person-heine",
+    "person-kovalevskaya",
     "person-lagrange",
     "person-napier",
     "person-riemann"
@@ -22242,6 +22536,7 @@
     "person-khayyam",
     "person-klein",
     "person-kolmogorov",
+    "person-kovalevskaya",
     "person-kronecker",
     "person-kummer",
     "person-lagrange",
@@ -22256,6 +22551,7 @@
     "person-napier",
     "person-newton",
     "person-nicomachus",
+    "person-noether",
     "person-oresme",
     "person-pappus",
     "person-pascal",
@@ -22387,6 +22683,7 @@
     "person-khayyam",
     "person-klein",
     "person-kolmogorov",
+    "person-kovalevskaya",
     "person-kronecker",
     "person-kummer",
     "person-lagrange",
@@ -22401,6 +22698,7 @@
     "person-napier",
     "person-newton",
     "person-nicomachus",
+    "person-noether",
     "person-oresme",
     "person-pappus",
     "person-pascal",
@@ -22514,6 +22812,7 @@
    ],
    "발산": [
     "century-14c",
+    "person-kovalevskaya",
     "person-oresme"
    ],
    "원주율": [
@@ -22812,6 +23111,7 @@
     "person-heine",
     "person-jacobi",
     "person-klein",
+    "person-kovalevskaya",
     "person-kronecker",
     "person-kummer",
     "person-laplace",
@@ -22847,6 +23147,7 @@
    "바이어슈트라스": [
     "century-19c",
     "concept-differentiation-advanced",
+    "person-kovalevskaya",
     "person-kronecker"
    ],
    "데데킨트": [
@@ -22889,6 +23190,7 @@
     "person-klein",
     "person-kolmogorov",
     "person-lebesgue",
+    "person-noether",
     "person-poincare"
    ],
    "공리주의": [
@@ -22903,7 +23205,8 @@
     "person-godel",
     "person-hilbert",
     "person-klein",
-    "person-kolmogorov"
+    "person-kolmogorov",
+    "person-noether"
    ],
    "괴델": [
     "century-20c",
@@ -23692,7 +23995,8 @@
     "concept-sequence-induction"
    ],
    "급수": [
-    "concept-series"
+    "concept-series",
+    "person-kovalevskaya"
    ],
    "바젤 문제": [
     "concept-series"
@@ -24328,7 +24632,8 @@
     "person-fibonacci"
    ],
    "열방정식": [
-    "person-fourier"
+    "person-fourier",
+    "person-kovalevskaya"
    ],
    "함수 개념": [
     "person-fourier"
@@ -24410,7 +24715,8 @@
    "괴팅겐": [
     "person-gauss",
     "person-hilbert",
-    "person-klein"
+    "person-klein",
+    "person-noether"
    ],
    "제르맹": [
     "person-germain"
@@ -24440,7 +24746,9 @@
     "person-germain"
    ],
    "여성 수학자": [
-    "person-germain"
+    "person-germain",
+    "person-kovalevskaya",
+    "person-noether"
    ],
    "연속체가설": [
     "person-godel"
@@ -24630,6 +24938,21 @@
    ],
    "러시아": [
     "person-kolmogorov"
+   ],
+   "코발렙스카야": [
+    "person-kovalevskaya"
+   ],
+   "편미분방정식": [
+    "person-kovalevskaya"
+   ],
+   "팽이": [
+    "person-kovalevskaya"
+   ],
+   "보르댕 상": [
+    "person-kovalevskaya"
+   ],
+   "스톡홀름": [
+    "person-kovalevskaya"
    ],
    "크로네커": [
     "person-kronecker"
@@ -24828,6 +25151,30 @@
    ],
    "니코마코스의 정리": [
     "person-nicomachus"
+   ],
+   "뇌터": [
+    "person-noether"
+   ],
+   "뇌터 정리": [
+    "person-noether"
+   ],
+   "대칭": [
+    "person-noether"
+   ],
+   "보존량": [
+    "person-noether"
+   ],
+   "운동량": [
+    "person-noether"
+   ],
+   "에너지": [
+    "person-noether"
+   ],
+   "이데알": [
+    "person-noether"
+   ],
+   "환": [
+    "person-noether"
    ],
    "평균속도정리": [
     "person-oresme"
@@ -25245,6 +25592,7 @@
     "person-bolzano",
     "person-dirichlet",
     "person-galois",
+    "person-kovalevskaya",
     "person-lagrange",
     "person-laplace"
    ],
@@ -25259,6 +25607,7 @@
     "person-dirichlet",
     "person-galois",
     "person-gauss",
+    "person-noether",
     "person-riemann"
    ],
    "person-heine": [
@@ -25279,6 +25628,7 @@
     "person-cantor",
     "person-heine",
     "person-klein",
+    "person-kovalevskaya",
     "person-riemann"
    ],
    "뉴턴·라이프니츠": [
@@ -25298,6 +25648,7 @@
     "person-godel",
     "person-klein",
     "person-kolmogorov",
+    "person-noether",
     "person-poincare"
    ],
    "person-klein": [
@@ -25305,6 +25656,7 @@
     "concept-analytic-geometry-advanced",
     "concept-non-euclidean-geometry",
     "person-hilbert",
+    "person-noether",
     "person-poincare",
     "person-weierstrass"
    ],
@@ -25334,6 +25686,7 @@
     "person-godel",
     "person-hilbert",
     "person-klein",
+    "person-kovalevskaya",
     "person-laplace"
    ],
    "person-riemann": [
@@ -25404,6 +25757,13 @@
     "person-euler",
     "person-germain",
     "person-laplace"
+   ],
+   "person-noether": [
+    "concept-calculus-of-variations",
+    "person-dedekind",
+    "person-hilbert",
+    "person-klein",
+    "person-kovalevskaya"
    ],
    "person-galileo": [
     "concept-calculus-of-variations"
@@ -25529,6 +25889,14 @@
     "person-gauss",
     "person-heine",
     "person-riemann"
+   ],
+   "person-kovalevskaya": [
+    "concept-differential-equation-advanced",
+    "person-cauchy",
+    "person-germain",
+    "person-noether",
+    "person-poincare",
+    "person-weierstrass"
    ],
    "person-laplace": [
     "concept-differential-equation-advanced",
@@ -25767,6 +26135,7 @@
    "person-germain": [
     "person-fermat",
     "person-gauss",
+    "person-kovalevskaya",
     "person-kummer",
     "person-lagrange",
     "person-legendre"
@@ -29416,6 +29785,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-riemann",
      "제목": "베른하르트 리만",
      "유형": "인물",
@@ -30314,6 +30689,12 @@
      "제목": "조제프루이 라그랑주",
      "유형": "인물",
      "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
+     "유형": "인물",
+     "경로": "기여개념"
     }
    ],
    "concept-probability-advanced": [
@@ -30492,6 +30873,12 @@
      "제목": "피에르시몽 라플라스",
      "유형": "인물",
      "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-laplace": [
@@ -30914,6 +31301,12 @@
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-kovalevskaya",
+     "제목": "소피야 코발렙스카야",
+     "유형": "인물",
+     "경로": "기여개념"
     },
     {
      "슬러그": "person-lagrange",
@@ -31388,6 +31781,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-poincare",
      "제목": "앙리 푸앵카레",
      "유형": "인물",
@@ -31608,6 +32007,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-riemann",
      "제목": "베른하르트 리만",
      "유형": "인물",
@@ -31678,6 +32083,12 @@
     {
      "슬러그": "person-kolmogorov",
      "제목": "안드레이 콜모고로프",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
      "유형": "인물",
      "경로": "관련인물"
     },
@@ -31874,6 +32285,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-kovalevskaya",
+     "제목": "소피야 코발렙스카야",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-lagrange",
      "제목": "조제프루이 라그랑주",
      "유형": "인물",
@@ -31974,6 +32391,12 @@
     {
      "슬러그": "person-klein",
      "제목": "펠릭스 클라인",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-kovalevskaya",
+     "제목": "소피야 코발렙스카야",
      "유형": "인물",
      "경로": "관련인물"
     },
@@ -33692,6 +34115,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-kovalevskaya",
+     "제목": "소피야 코발렙스카야",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-laplace",
      "제목": "피에르시몽 라플라스",
      "유형": "인물",
@@ -33806,6 +34235,38 @@
     {
      "슬러그": "person-jakob-bernoulli",
      "제목": "야코프 베르누이",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-noether": [
+    {
+     "슬러그": "concept-calculus-of-variations",
+     "제목": "변분법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hilbert",
+     "제목": "다비트 힐베르트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-klein",
+     "제목": "펠릭스 클라인",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-kovalevskaya",
+     "제목": "소피야 코발렙스카야",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -34250,6 +34711,44 @@
      "제목": "아드리앵마리 르장드르",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "person-kovalevskaya": [
+    {
+     "슬러그": "concept-differential-equation-advanced",
+     "제목": "미분방정식 확장편",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-cauchy",
+     "제목": "오귀스탱루이 코시",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-germain",
+     "제목": "소피 제르맹",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-noether",
+     "제목": "에미 뇌터",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-weierstrass",
+     "제목": "카를 바이어슈트라스",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-berkeley": [
@@ -34952,6 +35451,12 @@
     {
      "슬러그": "person-gauss",
      "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-kovalevskaya",
+     "제목": "소피야 코발렙스카야",
      "유형": "인물",
      "경로": "관련인물"
     },
@@ -35966,6 +36471,19 @@
   "콜모고로프": "person-kolmogorov",
   "콜모고로프의 공리": "person-kolmogorov",
   "확률론의 기초 개념": "person-kolmogorov",
+  "Kowalevski": "person-kovalevskaya",
+  "Sofia Kovalevskaya": "person-kovalevskaya",
+  "Sofya Kovalevskaya": "person-kovalevskaya",
+  "Sonya Kovalevsky": "person-kovalevskaya",
+  "person-kovalevskaya": "person-kovalevskaya",
+  "소냐 코발렙스카야": "person-kovalevskaya",
+  "소피아 코발렙스카야": "person-kovalevskaya",
+  "소피야 코발렙스카야": "person-kovalevskaya",
+  "인물_코발렙스카야": "person-kovalevskaya",
+  "코발레프스카야": "person-kovalevskaya",
+  "코발렙스카야": "person-kovalevskaya",
+  "코발렙스카야 팽이": "person-kovalevskaya",
+  "코시 코발렙스카야 정리": "person-kovalevskaya",
   "Kronecker": "person-kronecker",
   "Leopold Kronecker": "person-kronecker",
   "person-kronecker": "person-kronecker",
@@ -36083,6 +36601,17 @@
   "니코마쿠스": "person-nicomachus",
   "산술 입문": "person-nicomachus",
   "인물_게라사의 니코마코스": "person-nicomachus",
+  "Amalie Emmy Noether": "person-noether",
+  "Emmy Noether": "person-noether",
+  "person-noether": "person-noether",
+  "네터": "person-noether",
+  "뇌터": "person-noether",
+  "뇌터 정리": "person-noether",
+  "뇌터의 정리": "person-noether",
+  "아말리에 에미 뇌터": "person-noether",
+  "에미 뇌터": "person-noether",
+  "에미뇌터": "person-noether",
+  "인물_뇌터": "person-noether",
   "Nicholas Oresme": "person-oresme",
   "Nicole Oresme": "person-oresme",
   "person-oresme": "person-oresme",

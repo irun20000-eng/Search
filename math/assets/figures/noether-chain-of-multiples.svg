@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-label="안쪽부터 60의 배수, 30의 배수, 15의 배수, 5의 배수, 모든 정수라고 적힌 네모 다섯이 차례로 겹쳐 있다. 오른쪽에 더 큰 것이 없으니 사슬이 멈춘다고 적혀 있다.">
+  <rect width="680" height="380" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">커지는 배수의 집합</text>
+  <rect x="28.0" y="54.0" width="400.0" height="300.0" fill="#FFFDF7" stroke="#221E18" stroke-width="1.4"/>
+  <text x="228.0" y="80.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">모든 정수</text>
+  <rect x="50.0" y="94.0" width="356.0" height="244.0" fill="#FAF1E2" stroke="#221E18" stroke-width="1.4"/>
+  <text x="228.0" y="120.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">5의 배수</text>
+  <rect x="72.0" y="134.0" width="312.0" height="188.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.4"/>
+  <text x="228.0" y="160.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">15의 배수</text>
+  <rect x="94.0" y="174.0" width="268.0" height="132.0" fill="#E4C9A6" stroke="#221E18" stroke-width="1.4"/>
+  <text x="228.0" y="200.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600">30의 배수</text>
+  <rect x="116.0" y="214.0" width="224.0" height="76.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.4"/>
+  <text x="228.0" y="258.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#FFFDF7" text-anchor="middle" font-weight="600">60의 배수</text>
+  <text x="456.0" y="80.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">60 → 30 → 15 → 5 → 1</text>
+  <text x="456.0" y="112.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">앞의 수가 약수로 바뀐다.</text>
+  <text x="456.0" y="138.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">약수는 끝이 있다.</text>
+  <text x="456.0" y="178.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">더 큰 것이 없으니</text>
+  <text x="456.0" y="202.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start" font-weight="600">사슬이 멈춘다.</text>
+</svg>

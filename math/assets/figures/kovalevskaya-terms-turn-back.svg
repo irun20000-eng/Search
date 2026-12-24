@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="급수의 항 크기를 점으로 찍은 그래프다. 가로는 t의 지수 0부터 80까지, 세로는 항의 크기이고 한 칸이 10만 배다. t는 0.01이다. 점은 1에서 시작해 지수 25에서 가장 작아지고 다시 올라가 지수 68에서 1을 넘는다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">t = 0.01일 때 항의 크기</text>
+  <line x1="150.0" y1="69.0" x2="652.0" y2="69.0" stroke="#6B6152" stroke-width="0.7" stroke-dasharray="3 5"/>
+  <text x="140.0" y="74.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="end">100000</text>
+  <line x1="150.0" y1="164.0" x2="652.0" y2="164.0" stroke="#221E18" stroke-width="1.2"/>
+  <text x="140.0" y="169.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="end">1</text>
+  <line x1="150.0" y1="259.0" x2="652.0" y2="259.0" stroke="#6B6152" stroke-width="0.7" stroke-dasharray="3 5"/>
+  <text x="140.0" y="264.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="end">0.00001</text>
+  <line x1="150.0" y1="354.0" x2="652.0" y2="354.0" stroke="#6B6152" stroke-width="0.7" stroke-dasharray="3 5"/>
+  <text x="140.0" y="359.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="end">0.0000000001</text>
+  <circle cx="150.0" cy="164.0" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="156.2" cy="196.3" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="162.4" cy="219.5" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="168.6" cy="238.5" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="174.8" cy="254.7" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="181.0" cy="268.9" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="187.2" cy="281.4" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="193.4" cy="292.5" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="199.6" cy="302.4" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="205.8" cy="311.3" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="212.0" cy="319.3" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="218.2" cy="326.5" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="224.4" cy="332.9" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="230.6" cy="338.6" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="236.8" cy="343.7" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="243.0" cy="348.2" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="249.2" cy="352.1" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="255.4" cy="355.5" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="261.6" cy="358.5" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="267.8" cy="361.0" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="274.0" cy="363.0" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="280.2" cy="364.7" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="286.4" cy="365.9" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="292.6" cy="366.8" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="298.8" cy="367.3" r="2.8" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0.5"/>
+  <circle cx="305.0" cy="367.4" r="5.0" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="311.2" cy="367.3" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="317.4" cy="366.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="323.6" cy="366.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="329.8" cy="364.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="336.0" cy="363.6" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="342.2" cy="361.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="348.4" cy="360.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="354.6" cy="357.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="360.8" cy="355.4" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="367.0" cy="352.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="373.2" cy="349.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="379.4" cy="346.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="385.6" cy="343.4" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="391.8" cy="339.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="398.0" cy="336.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="404.2" cy="332.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="410.4" cy="327.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="416.6" cy="323.5" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="422.8" cy="319.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="429.0" cy="314.2" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="435.2" cy="309.3" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="441.4" cy="304.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="447.6" cy="298.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="453.8" cy="293.4" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="460.0" cy="287.7" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="466.2" cy="281.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="472.4" cy="276.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="478.6" cy="269.9" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="484.8" cy="263.6" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="491.0" cy="257.2" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="497.2" cy="250.6" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="503.4" cy="243.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="509.6" cy="237.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="515.8" cy="230.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="522.0" cy="222.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="528.2" cy="215.5" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="534.4" cy="208.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="540.6" cy="200.5" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="546.8" cy="192.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="553.0" cy="185.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="559.2" cy="177.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="565.4" cy="169.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="571.6" cy="160.8" r="5.0" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="577.8" cy="152.5" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="584.0" cy="144.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="590.2" cy="135.5" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="596.4" cy="126.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="602.6" cy="118.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="608.8" cy="109.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="615.0" cy="100.1" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="621.2" cy="91.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="627.4" cy="81.8" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="633.6" cy="72.4" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="639.8" cy="63.0" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <circle cx="646.0" cy="53.4" r="2.8" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0.5"/>
+  <text x="305.0" y="393.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="middle" font-weight="600">25에서 돌아선다</text>
+  <text x="561.6" y="152.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="end" font-weight="600">68에서 1을 넘는다</text>
+  <text x="150.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">0</text>
+  <text x="274.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">20</text>
+  <text x="398.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">40</text>
+  <text x="522.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">60</text>
+  <text x="646.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#6B6152" text-anchor="middle">80</text>
+  <text x="28.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">t의 지수</text>
+</svg>
