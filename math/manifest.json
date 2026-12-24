@@ -1197,6 +1197,9 @@
     "사망": -265,
     "출생지": "알 수 없음"
    },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/euclid-book2-square-cut.svg",
@@ -4388,6 +4391,9 @@
     "사망": 1131,
     "출생지": "니샤푸르. 죽은 해는 1131, 1123 무렵, 1124~1129로 자료마다 다르다"
    },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/khayyam-parabola-circle.svg",
@@ -9957,7 +9963,6 @@
    "날짜": "2026-08-21",
    "별칭": [
     "해석기하 확장편",
-    "비유클리드 기하",
     "사영기하",
     "리만 기하학",
     "에를랑겐 프로그램",
@@ -14914,6 +14919,203 @@
   },
   {
    "유형": "개념",
+   "제목": "비유클리드 기하",
+   "슬러그": "concept-non-euclidean-geometry",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "비유클리드 기하",
+    "비유클리드 기하학",
+    "비유클리드기하",
+    "쌍곡기하",
+    "쌍곡 기하",
+    "평행선 공준",
+    "평행각",
+    "로바쳅스키 기하",
+    "Non-Euclidean geometry"
+   ],
+   "볼트파일명": "개념_비유클리드기하",
+   "트랙": "이해편",
+   "세기": [
+    18,
+    19
+   ],
+   "분야": [
+    "기하학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "세 각이 모두 45도인 정삼각형을 그릴 수 있을까? 평행선에 관한 약속 하나를 바꾸면 그릴 수 있다. 모순을 찾으려다 새 기하를 넓혀 간 사람들, 만나는 선과 만나지 않는 선의 경계, 모자란 각이 넓이가 되는 까닭, 별로 재어 본 셈을 따라간다.",
+   "태그": [
+    "수학사",
+    "비유클리드 기하",
+    "평행선 공준",
+    "사케리",
+    "람베르트",
+    "보여이",
+    "로바쳅스키",
+    "평행각",
+    "벨트라미",
+    "원판 모형",
+    "삼각형의 내각",
+    "19세기"
+   ],
+   "발전단계": [
+    {
+     "세기": 18,
+     "인물": "사케리",
+     "변화": "1733년 책에서 평행선 공준을 부정해 모순을 얻으려 했고, 그 과정에서 새 기하의 정리를 여럿 얻었다.",
+     "출처": 2
+    },
+    {
+     "세기": 18,
+     "인물": "람베르트",
+     "변화": "1766년에 쓴 글에서 삼각형의 넓이가 180도에서 모자란 각으로 정해지는 것을 보였다. 글은 살아 있을 때 펴내지 않았다.",
+     "출처": 3
+    },
+    {
+     "세기": 19,
+     "인물": "로바쳅스키",
+     "변화": "1829년 『카잔 통보』에 새 기하를 다룬 첫 인쇄물을 냈다.",
+     "출처": 5
+    },
+    {
+     "세기": 19,
+     "인물": "보여이",
+     "변화": "아버지의 책에 붙인 부록에서 평행선 공준과 관계없이 참인 정리와 새 기하의 정리를 함께 다루었다.",
+     "출처": 4
+    },
+    {
+     "세기": 19,
+     "인물": "벨트라미",
+     "변화": "1868년 휜 곡면 위의 가장 짧은 선으로 새 기하를 풀이했다.",
+     "출처": 8
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [
+    "concept-analytic-geometry-advanced"
+   ],
+   "기여인물": [
+    "person-euclid",
+    "person-khayyam",
+    "person-gauss",
+    "person-legendre",
+    "person-klein"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/noneuclid-cutting-lines.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "원판 안에 점 P와 직선 ℓ이 있다. 이 원판에서는 현이 직선이다. P는 원판의 한가운데에 있고 ℓ은 그 아래에 가로로 놓인 현이다. P에서 ℓ에 내린 수선의 길이가 p다. P를 지나는 갈색 현 둘이 ℓ의 두 끝을 향해 뻗어 ℓ과 원의 둘레에서만 닿는다. 두 갈색 선 사이로 지나는 검은 선은 ℓ과 만나고, 바깥쪽의 푸른 점선 둘은 ℓ과 만나지 않는다. 수선과 갈색 선 사이의 각이 평행각이고 약 53.1도라고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/noneuclid-growing-triangles.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "원판 안에 가운데가 같은 정삼각형 셋이 겹쳐 있다. 변은 안쪽으로 휜 곡선이다. 가장 작은 삼각형은 한 각이 45도, 가운데는 30도, 가장 큰 것은 10도이고, 클수록 모서리가 뾰족하다. 오른쪽에 세 각의 합과 180도에서 모자란 각이 적혀 있다. 작은 것부터 135도와 45도, 90도와 90도, 30도와 150도다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor History of Mathematics, Non-Euclidean geometry — 다섯 공준과 첫 28개 명제, 플레이페어의 공리, 람베르트와 르장드르, 보여이와 로바쳅스키의 글이 받은 대접, 벨트라미와 클라인의 모형",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor History of Mathematics, Giovanni Girolamo Saccheri — 1733년 책의 사각형, 두 가정을 다룬 방식과 그 스스로 적은 차이, 1889년 벨트라미가 다시 알린 것",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Saccheri/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Johann Heinrich Lambert's memoir Theorie der Parallellinien: A review with commentary, arXiv 2602.08420 — 1766년에 쓴 글의 목적, 넓이와 모자란 각(81 · 82절), 길이의 절대 기준(80절), 상상의 구",
+     "URL": "https://arxiv.org/html/2602.08420v2",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor History of Mathematics, János Bolyai — 1825년 아버지의 반응, 1831년의 부록, 두 체계와 절대적인 정리, 1833년 퇴역, 1848년 로바쳅스키의 책을 읽은 일, 2만 쪽이 넘는 원고",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor History of Mathematics, Nikolai Ivanovich Lobachevsky — 1826년 발표와 사라진 글, 1829년 『카잔 통보』, 학술원의 거절, 1840년 베를린 책, 가우스와 얽힌 헛소문들",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Lobachevsky",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "로바쳅스키, 『평행선 이론에 관한 기하학 연구』(1840), 홀스테드 영역본 — 16절의 만나는 선과 만나지 않는 선, 평행각의 정의",
+     "URL": "https://archive.org/details/cu31924001167513",
+     "유형": "1차"
+    },
+    {
+     "번호": 7,
+     "제목": "야노시 보여이가 아버지에게 보낸 편지, 1823년 11월 3일, 헝가리어 전사와 영역(MacTutor)",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Bolyai_letter/",
+     "유형": "1차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor History of Mathematics, Eugenio Beltrami — 1868년 논문이 하려던 일과 하지 않은 일, 크레모나의 걱정, 우엘의 지적",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Beltrami",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Stanford Encyclopedia of Philosophy, Nineteenth Century Geometry — 넓이와 모자란 각의 비례, 닮은 삼각형은 합동이라는 것, 상대적 무모순성을 처음 주장한 사람으로 로바쳅스키를 꼽는 것",
+     "URL": "https://plato.stanford.edu/entries/geometry-19th",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Encyclopedia of Mathematics, Lobachevskii geometry — 평행각의 식 Π(a) = 2 arctan(e의 −a/k제곱)",
+     "URL": "https://encyclopediaofmath.org/wiki/Lobachevskii_geometry",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "Wolfram MathWorld, Hyperbolic Triangle — 넓이 R²(π − A − B − C)와 변 · 각의 관계",
+     "URL": "https://mathworld.wolfram.com/HyperbolicTriangle.html",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "로바쳅스키, 「기하학의 기초에 대하여」, 『알베르트 아인슈타인과 중력 이론』(모스크바, 1979)에 다시 실린 러시아어 본문 14~15쪽 — 별의 시차로 어림한 a/k, a는 지구 궤도의 지름, 두 변이 a인 삼각형의 0.00000372초, 유클리드 기하에 대한 맺음말, 인쇄본 숫자가 틀렸다는 편집자 주",
+     "URL": "http://booksshare.net/index.php/books/lunguistics/kuznecov-ps/1958/files/index.php?author=kuranskiy-e&book=1979&category=physics&id1=4&page=5",
+     "유형": "1차"
+    },
+    {
+     "번호": 13,
+     "제목": "헬게 크라그, Geometry and Astronomy: Pre-Einstein Speculations of Non-Euclidean Space, arXiv 1205.4909 — 세 산봉우리 이야기에 대한 역사가들의 판단, 로바쳅스키의 시차와 오늘날의 값",
+     "URL": "https://arxiv.org/pdf/1205.4909",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "Wolfram MathWorld, Klein-Beltrami Model — 원판의 현을 직선으로 읽는 모형",
+     "URL": "https://mathworld.wolfram.com/Klein-BeltramiModel.html",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-non-euclidean-geometry/note.md",
+   "세기전체": [
+    18,
+    19
+   ],
+   "자수": 8191,
+   "시각화": 7
+  },
+  {
+   "유형": "개념",
    "제목": "정규분포와 통계",
    "슬러그": "concept-normal-distribution",
    "날짜": "2026-12-23",
@@ -16060,7 +16262,8 @@
     "concept-analytic-geometry-advanced",
     "concept-complex-number",
     "concept-normal-distribution",
-    "concept-matrix"
+    "concept-matrix",
+    "concept-non-euclidean-geometry"
    ],
    "관련일화": [],
    "관련인물": [
@@ -16606,6 +16809,9 @@
     "사망": 1833,
     "출생지": "파리 — 툴루즈라는 자료도 있다"
    },
+   "기여개념": [
+    "concept-non-euclidean-geometry"
+   ],
    "이미지": [
     {
      "파일": "assets/portraits/legendre-boilly-1820.webp",
@@ -17221,7 +17427,8 @@
    "관련인물": [
     "person-cauchy",
     "person-gauss",
-    "person-weierstrass"
+    "person-weierstrass",
+    "person-galois"
    ],
    "이미지": [
     {
@@ -17572,7 +17779,8 @@
     "person-lagrange",
     "person-laplace",
     "person-dirichlet",
-    "person-abel"
+    "person-abel",
+    "person-galois"
    ],
    "이미지": [
     {
@@ -17680,7 +17888,8 @@
     "person-cantor",
     "person-dirichlet",
     "person-gauss",
-    "person-riemann"
+    "person-riemann",
+    "person-galois"
    ],
    "이미지": [
     {
@@ -18037,6 +18246,129 @@
    ],
    "자수": 10276,
    "시각화": 7
+  },
+  {
+   "유형": "인물",
+   "제목": "에바리스트 갈루아",
+   "슬러그": "person-galois",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "갈루아",
+    "에바리스트갈루아",
+    "Galois",
+    "Évariste Galois",
+    "Evariste Galois",
+    "갈루아 이론",
+    "갈루아 군",
+    "방정식의 군"
+   ],
+   "볼트파일명": "인물_갈루아",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "대수학"
+   ],
+   "교과": [
+    "공통수학1",
+    "대수"
+   ],
+   "난이도": "심화",
+   "요약": "스무 살에 결투로 죽은 프랑스 수학자. 방정식의 근을 서로 바꾸어 앉히는 방법의 수를 세어, 거듭제곱근으로 풀리는 방정식과 풀리지 않는 방정식을 갈랐다. 그 셈을 작은 보기로 따라가고, 마지막 밤에 이론을 다 썼다는 이야기를 원고와 견준다.",
+   "태그": [
+    "수학사",
+    "갈루아",
+    "갈루아 이론",
+    "군",
+    "방정식",
+    "오차방정식",
+    "거듭제곱근",
+    "치환",
+    "슈발리에",
+    "푸아송",
+    "리우빌",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1811,
+    "사망": 1832,
+    "출생지": "프랑스 부르라렌"
+   },
+   "관련인물": [
+    "person-abel",
+    "person-cauchy",
+    "person-dedekind"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/galois-shrinking-groups.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "왼쪽에는 네제곱 방정식의 자리바꿈 수가 24, 12, 4, 2, 1로 내려가는 계단이 있고, 사이마다 2, 3, 2, 2로 나눈다고 적혀 있다. 오른쪽에는 다섯제곱 방정식의 수가 120에서 2로 나누어 60으로 내려간 뒤 멈춘다. 60 아래에는 60은 소수가 아니다, 제대로 나눌 길이 없다고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/galois-quintic-graph.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "y는 x의 다섯제곱 빼기 4x 더하기 2의 그래프다. 왼쪽 아래에서 올라와 x축을 세 번 지나고 오른쪽 위로 올라간다. x축과 만나는 세 점에 약 −1.52, 0.51, 1.24라고 적혀 있다. 오른쪽에는 실수인 근이 셋, 허수인 근이 둘이고 실수 둘로는 허수를 만들 수 없다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "피터 노이만, The mathematical writings of Évariste Galois(유럽수학회, 2011)의 머리글 — 생애 연표, 자료마다 다른 날짜, 결투에 대한 근거가 적다는 판단, 스물한 살로 잘못 적힌 나이",
+     "URL": "https://ems.press/content/book-chapter-files/20742",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "갈루아, 「방정식이 거듭제곱근으로 풀릴 조건에 관한 논문」, 노이만의 전사와 영역 — 명제 1 · 2 · 5 · 7 · 8, 네제곱 방정식의 보기, 「시간이 없다」는 주, 1831년 심사 보고 전문",
+     "URL": "https://uberty.org/wp-content/uploads/2015/11/Peter_M._Neumann_The_Mathematical_Writings.pdf",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "갈루아가 슈발리에에게 보낸 편지, 1832년 5월 29일, 영역(Resonance, 1999년 10월) — 군을 나누는 두 방식, 5 · 4 · 3, 야코비와 가우스에게 부탁한 말",
+     "URL": "https://www.ias.ac.in/article/fulltext/reso/004/10/0093-0100",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "토니 로스먼, Genius and Biographers: The Fictionalization of Evariste Galois, American Mathematical Monthly 89(2), 1982 — 코시의 1830년 편지, 푸리에와 심사 위원들, 결투의 근거, 마지막 밤 이야기가 부풀려진 과정",
+     "URL": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor History of Mathematics, Évariste Galois — 학교와 시험, 두 번의 체포, 1843년 리우빌의 발표와 1846년 출판, 가우스와 야코비의 답이 남아 있지 않다는 것",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "해럴드 에드워즈, Galois for 21st-Century Readers, Notices of the AMS 59(7), 2012 — 명제 8의 뜻과 심사자들이 바란 것",
+     "URL": "https://www.ams.org/notices/201207/rtx120700912p.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor 학생 연구, The development of Galois theory, 3장 — 두 논문이 죽은 지 14년 뒤에 나왔고 증명과 용어는 뒷사람들이 다듬었다는 것",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Projects/Brunk/chapter-3",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "존 바에즈, Galois' Fatal Duel, The n-Category Café, 2023 — 결투 상대로 거론되는 두 사람",
+     "URL": "https://golem.ph.utexas.edu/category/2023/05/galois_fatal_duel.html",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-galois/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 8140,
+   "시각화": 8
   },
   {
    "유형": "인물",
@@ -18504,7 +18836,8 @@
    },
    "기여개념": [
     "concept-analytic-geometry-advanced",
-    "concept-analysis-rigor-advanced"
+    "concept-analysis-rigor-advanced",
+    "concept-non-euclidean-geometry"
    ],
    "관련일화": [],
    "관련인물": [
@@ -20657,6 +20990,7 @@
     "concept-graph-theory",
     "concept-logarithm",
     "concept-logarithm-advanced",
+    "concept-non-euclidean-geometry",
     "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
@@ -20704,6 +21038,7 @@
     "concept-integration",
     "concept-integration-advanced",
     "concept-matrix",
+    "concept-non-euclidean-geometry",
     "concept-normal-distribution",
     "concept-probability-advanced",
     "concept-sequence-induction",
@@ -20722,6 +21057,7 @@
     "person-dirichlet",
     "person-fourier",
     "person-frege",
+    "person-galois",
     "person-gauss",
     "person-heine",
     "person-hilbert",
@@ -20960,6 +21296,7 @@
     "person-descartes",
     "person-diophantus",
     "person-fibonacci",
+    "person-galois",
     "person-hilbert",
     "person-hong-jeong-ha",
     "person-jakob-bernoulli",
@@ -20986,6 +21323,7 @@
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
     "concept-conic-sections",
+    "concept-non-euclidean-geometry",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
     "concept-vector",
@@ -21349,6 +21687,7 @@
   "교과": {
    "중등수학": [
     "concept-algebra-notation",
+    "concept-non-euclidean-geometry",
     "person-archimedes",
     "person-bhaskara-ii",
     "person-brahmagupta",
@@ -21373,6 +21712,7 @@
     "person-brahmagupta",
     "person-cardano",
     "person-diophantus",
+    "person-galois",
     "person-hong-jeong-ha",
     "person-khayyam",
     "person-nam-byeong-gil",
@@ -21407,6 +21747,7 @@
    ],
    "공통수학2": [
     "concept-analytic-geometry",
+    "concept-non-euclidean-geometry",
     "concept-sets-propositions",
     "person-cantor",
     "person-descartes",
@@ -21420,6 +21761,7 @@
    "기하": [
     "concept-analytic-geometry-advanced",
     "concept-conic-sections",
+    "concept-non-euclidean-geometry",
     "concept-vector",
     "person-al-kashi",
     "person-apollonius",
@@ -21459,6 +21801,7 @@
     "concept-trigonometry-advanced",
     "person-aryabhata",
     "person-fibonacci",
+    "person-galois",
     "person-hipparchus",
     "person-hong-jeong-ha",
     "person-legendre",
@@ -21554,6 +21897,7 @@
     "concept-logarithm",
     "concept-logarithm-advanced",
     "concept-matrix",
+    "concept-non-euclidean-geometry",
     "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
@@ -21615,6 +21959,7 @@
     "person-fourier",
     "person-frege",
     "person-galileo",
+    "person-galois",
     "person-gauss",
     "person-godel",
     "person-gregory",
@@ -21705,6 +22050,7 @@
     "concept-logarithm",
     "concept-logarithm-advanced",
     "concept-matrix",
+    "concept-non-euclidean-geometry",
     "concept-normal-distribution",
     "concept-probability",
     "concept-probability-advanced",
@@ -21758,6 +22104,7 @@
     "person-fourier",
     "person-frege",
     "person-galileo",
+    "person-galois",
     "person-gauss",
     "person-godel",
     "person-gregory",
@@ -22182,6 +22529,7 @@
     "concept-analytic-geometry-advanced",
     "concept-complex-number-advanced",
     "concept-function",
+    "concept-non-euclidean-geometry",
     "episode-cantor-letter-1877",
     "episode-dedekind-nov24",
     "episode-prague-1834",
@@ -22189,6 +22537,7 @@
     "person-dirichlet",
     "person-fourier",
     "person-frege",
+    "person-galois",
     "person-gauss",
     "person-heine",
     "person-jacobi",
@@ -22627,7 +22976,8 @@
     "person-fermat"
    ],
    "방정식": [
-    "concept-analytic-geometry"
+    "concept-analytic-geometry",
+    "person-galois"
    ],
    "비유클리드": [
     "concept-analytic-geometry-advanced"
@@ -22951,6 +23301,38 @@
    ],
    "일차변환": [
     "concept-matrix"
+   ],
+   "비유클리드 기하": [
+    "concept-non-euclidean-geometry"
+   ],
+   "평행선 공준": [
+    "concept-non-euclidean-geometry",
+    "person-khayyam"
+   ],
+   "사케리": [
+    "concept-non-euclidean-geometry"
+   ],
+   "람베르트": [
+    "concept-non-euclidean-geometry"
+   ],
+   "보여이": [
+    "concept-non-euclidean-geometry",
+    "person-gauss"
+   ],
+   "로바쳅스키": [
+    "concept-non-euclidean-geometry"
+   ],
+   "평행각": [
+    "concept-non-euclidean-geometry"
+   ],
+   "벨트라미": [
+    "concept-non-euclidean-geometry"
+   ],
+   "원판 모형": [
+    "concept-non-euclidean-geometry"
+   ],
+   "삼각형의 내각": [
+    "concept-non-euclidean-geometry"
    ],
    "통계": [
     "concept-normal-distribution"
@@ -23712,6 +24094,34 @@
    "갈릴레오의 역설": [
     "person-galileo"
    ],
+   "갈루아": [
+    "person-galois"
+   ],
+   "갈루아 이론": [
+    "person-galois"
+   ],
+   "군": [
+    "person-galois"
+   ],
+   "오차방정식": [
+    "person-galois"
+   ],
+   "거듭제곱근": [
+    "person-galois"
+   ],
+   "치환": [
+    "person-galois"
+   ],
+   "슈발리에": [
+    "person-galois"
+   ],
+   "푸아송": [
+    "person-galois"
+   ],
+   "리우빌": [
+    "person-galois",
+    "person-kummer"
+   ],
    "산술연구": [
     "person-gauss"
    ],
@@ -23721,9 +24131,6 @@
    "비유클리드기하": [
     "person-gauss",
     "person-klein"
-   ],
-   "보여이": [
-    "person-gauss"
    ],
    "괴팅겐": [
     "person-gauss",
@@ -23872,9 +24279,6 @@
    "오마르 하이얌": [
     "person-khayyam"
    ],
-   "평행선 공준": [
-    "person-khayyam"
-   ],
    "사케리 사각형": [
     "person-khayyam"
    ],
@@ -23947,9 +24351,6 @@
     "person-kummer"
    ],
    "라메": [
-    "person-kummer"
-   ],
-   "리우빌": [
     "person-kummer"
    ],
    "해석역학": [
@@ -24463,7 +24864,8 @@
     "episode-bernoulli-tomb"
    ],
    "person-euclid": [
-    "century-bc3"
+    "century-bc3",
+    "concept-non-euclidean-geometry"
    ],
    "person-descartes": [
     "concept-algebra-notation",
@@ -24522,6 +24924,7 @@
     "person-abel",
     "person-bolzano",
     "person-dirichlet",
+    "person-galois",
     "person-lagrange",
     "person-laplace"
    ],
@@ -24534,6 +24937,7 @@
     "episode-dedekind-nov24",
     "person-cantor",
     "person-dirichlet",
+    "person-galois",
     "person-gauss",
     "person-riemann"
    ],
@@ -24579,6 +24983,7 @@
    "person-klein": [
     "concept-analysis-rigor-advanced",
     "concept-analytic-geometry-advanced",
+    "concept-non-euclidean-geometry",
     "person-hilbert",
     "person-poincare",
     "person-weierstrass"
@@ -24591,6 +24996,7 @@
     "concept-complex-number",
     "concept-complex-number-advanced",
     "concept-matrix",
+    "concept-non-euclidean-geometry",
     "concept-normal-distribution",
     "concept-probability-advanced",
     "person-abel",
@@ -24886,6 +25292,28 @@
    "케일리": [
     "concept-matrix"
    ],
+   "person-khayyam": [
+    "concept-non-euclidean-geometry"
+   ],
+   "person-legendre": [
+    "concept-non-euclidean-geometry",
+    "concept-probability-advanced"
+   ],
+   "람베르트": [
+    "concept-non-euclidean-geometry"
+   ],
+   "로바쳅스키": [
+    "concept-non-euclidean-geometry"
+   ],
+   "벨트라미": [
+    "concept-non-euclidean-geometry"
+   ],
+   "보여이": [
+    "concept-non-euclidean-geometry"
+   ],
+   "사케리": [
+    "concept-non-euclidean-geometry"
+   ],
    "고셋": [
     "concept-normal-distribution"
    ],
@@ -24919,9 +25347,6 @@
    "파스칼·페르마": [
     "concept-probability"
    ],
-   "person-legendre": [
-    "concept-probability-advanced"
-   ],
    "프라이스": [
     "concept-probability-advanced"
    ],
@@ -24951,6 +25376,7 @@
    "person-abel": [
     "concept-series-advanced",
     "person-cauchy",
+    "person-galois",
     "person-gauss",
     "person-weierstrass"
    ],
@@ -25009,6 +25435,11 @@
     "person-frege",
     "person-hilbert",
     "person-poincare"
+   ],
+   "person-galois": [
+    "person-abel",
+    "person-cauchy",
+    "person-dedekind"
    ]
   },
   "역링크": {
@@ -26658,6 +27089,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "concept-sequence-induction",
      "제목": "수열과 수학적 귀납법",
      "유형": "개념",
@@ -27150,6 +27587,12 @@
     {
      "슬러그": "person-de-moivre",
      "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
      "유형": "인물",
      "경로": "본문"
     },
@@ -29670,6 +30113,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-halley",
      "제목": "에드먼드 핼리",
      "유형": "인물",
@@ -29808,6 +30257,12 @@
     {
      "슬러그": "concept-matrix",
      "제목": "행렬",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
      "유형": "개념",
      "경로": "기여인물"
     },
@@ -30252,6 +30707,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
      "슬러그": "person-dedekind",
      "제목": "리하르트 데데킨트",
      "유형": "인물",
@@ -30546,6 +31007,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "person-hilbert",
      "제목": "다비트 힐베르트",
      "유형": "인물",
@@ -30744,6 +31211,12 @@
     {
      "슬러그": "person-dirichlet",
      "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
      "유형": "인물",
      "경로": "관련인물"
     },
@@ -31016,6 +31489,12 @@
     {
      "슬러그": "person-dirichlet",
      "제목": "페터 구스타프 르죈 디리클레",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
      "유형": "인물",
      "경로": "관련인물"
     },
@@ -32316,6 +32795,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
      "슬러그": "person-bhaskara-ii",
      "제목": "바스카라 2세",
      "유형": "인물",
@@ -33368,6 +33853,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-jacobi",
      "제목": "카를 구스타프 야코프 야코비",
      "유형": "인물",
@@ -33672,6 +34163,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-gauss",
      "제목": "카를 프리드리히 가우스",
      "유형": "인물",
@@ -33691,6 +34188,12 @@
     }
    ],
    "person-legendre": [
+    {
+     "슬러그": "concept-non-euclidean-geometry",
+     "제목": "비유클리드 기하",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
     {
      "슬러그": "concept-probability-advanced",
      "제목": "확률론 확장편",
@@ -33806,6 +34309,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-galois",
+     "제목": "에바리스트 갈루아",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-gauss",
      "제목": "카를 프리드리히 가우스",
      "유형": "인물",
@@ -33886,6 +34395,26 @@
      "제목": "진구소",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "person-galois": [
+    {
+     "슬러그": "person-abel",
+     "제목": "닐스 헨리크 아벨",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-cauchy",
+     "제목": "오귀스탱루이 코시",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "episode-bernoulli-tomb": [
@@ -33972,6 +34501,38 @@
      "제목": "카를 바이어슈트라스",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "concept-non-euclidean-geometry": [
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-gauss",
+     "제목": "카를 프리드리히 가우스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-klein",
+     "제목": "펠릭스 클라인",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-legendre",
+     "제목": "아드리앵마리 르장드르",
+     "유형": "인물",
+     "경로": "기여개념"
     }
    ],
    "episode-huygens-anagram": [
@@ -34136,7 +34697,6 @@
   "concept-analytic-geometry-advanced": "concept-analytic-geometry-advanced",
   "개념_해석기하 확장편": "concept-analytic-geometry-advanced",
   "리만 기하학": "concept-analytic-geometry-advanced",
-  "비유클리드 기하": "concept-analytic-geometry-advanced",
   "사영기하": "concept-analytic-geometry-advanced",
   "에를랑겐 프로그램": "concept-analytic-geometry-advanced",
   "좌표와 불변량": "concept-analytic-geometry-advanced",
@@ -34303,6 +34863,19 @@
   "행렬의 곱셈": "concept-matrix",
   "행렬의 역사": "concept-matrix",
   "행렬이해편": "concept-matrix",
+  "Non-Euclidean geometry": "concept-non-euclidean-geometry",
+  "concept-non-euclidean-geometry": "concept-non-euclidean-geometry",
+  "개념_비유클리드기하": "concept-non-euclidean-geometry",
+  "로바쳅스키 기하": "concept-non-euclidean-geometry",
+  "비유클리드 기하": "concept-non-euclidean-geometry",
+  "비유클리드 기하 이해편": "concept-non-euclidean-geometry",
+  "비유클리드 기하이해편": "concept-non-euclidean-geometry",
+  "비유클리드 기하학": "concept-non-euclidean-geometry",
+  "비유클리드기하": "concept-non-euclidean-geometry",
+  "쌍곡 기하": "concept-non-euclidean-geometry",
+  "쌍곡기하": "concept-non-euclidean-geometry",
+  "평행각": "concept-non-euclidean-geometry",
+  "평행선 공준": "concept-non-euclidean-geometry",
   "concept-normal-distribution": "concept-normal-distribution",
   "개념_정규분포와_통계": "concept-normal-distribution",
   "스튜던트 t분포": "concept-normal-distribution",
@@ -34773,6 +35346,17 @@
   "갈릴레이": "person-galileo",
   "갈릴레이 갈릴레오": "person-galileo",
   "인물_갈릴레오 갈릴레이": "person-galileo",
+  "Evariste Galois": "person-galois",
+  "Galois": "person-galois",
+  "person-galois": "person-galois",
+  "Évariste Galois": "person-galois",
+  "갈루아": "person-galois",
+  "갈루아 군": "person-galois",
+  "갈루아 이론": "person-galois",
+  "방정식의 군": "person-galois",
+  "에바리스트 갈루아": "person-galois",
+  "에바리스트갈루아": "person-galois",
+  "인물_갈루아": "person-galois",
   "Carl Friedrich Gauss": "person-gauss",
   "Gauss": "person-gauss",
   "person-gauss": "person-gauss",

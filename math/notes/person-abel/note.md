@@ -18,7 +18,7 @@
   출생지: 노르웨이
 
 기여개념: [concept-series-advanced]
-관련인물: [person-cauchy, person-gauss, person-weierstrass]
+관련인물: [person-cauchy, person-gauss, person-weierstrass, person-galois]
 
 이미지:
   - 파일: assets/portraits/abel-gorbitz-1826.webp
