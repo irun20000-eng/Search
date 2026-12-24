@@ -252,7 +252,7 @@
    ],
    "이미지": [
     {
-     "파일": "assets/figures/conic-sections-three-cuts.svg",
+     "파일": "assets/figures/conic-sections-one-cone.svg",
      "설명": "같은 원뿔을 세 가지 각도로 자른 그림. 패널마다 꼭짓점에서 뻗은 옅은 기준선이 모선이고 파선이 자르는 면이다. 파선이 모선보다 완만하면 원뿔 안에서 닫히는 타원, 나란하면 열린 포물선, 가파르면 위아래 두 뿔을 모두 갈라 쌍곡선이 된다",
      "출처": "직접 제작",
      "라이선스": "CC0"
@@ -366,13 +366,19 @@
      "제목": "MacTutor, Archimedes of Syracuse — 알렉산드리아에서 유클리드의 후계자들에게 배웠을 가능성이 높다는 것과, 알렉산드리아의 수학자들을 개인적으로 알고 결과를 편지로 보냈다는 것",
      "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
      "유형": "2차"
+    },
+    {
+     "번호": 19,
+     "제목": "T. L. Heath, Apollonius of Perga: Treatise on Conic Sections (1896) — 옛 원뿔 셋과 모선에 수직인 평면, 원뿔 하나와 평면의 기울기, 넓이 붙이기에서 온 세 이름, 각도로 이름을 푼 에우토키오스에 대한 반박",
+     "URL": "https://archive.org/details/treatiseonconics00apolrich",
+     "유형": "1차"
     }
    ],
    "path": "notes/century-bc3/note.md",
    "세기전체": [
     -3
    ],
-   "자수": 8938,
+   "자수": 9342,
    "시각화": 7
   },
   {
@@ -802,7 +808,7 @@
     "기하"
    ],
    "난이도": "표준",
-   "요약": "포물선 · 타원 · 쌍곡선이라는 이름을 붙인 「위대한 기하학자」. 그런데 그의 생애는 책 머리말 몇 줄로만 남았고, 파푸스가 목록에 올린 그의 책 일곱 가운데 그리스어 원문으로 남은 것은 『원뿔곡선론』 앞 네 권뿐이다. 나머지는 아랍어로 남거나 사라졌고, 사라진 책은 2천 년 뒤 비에트 · 페르마 · 핼리 같은 사람들이 남의 보고만 보고 다시 써 보았다.",
+   "요약": "포물선 · 타원 · 쌍곡선이라는 이름을 붙인 것으로 알려진 「위대한 기하학자」. 그런데 그의 생애는 책 머리말 몇 줄로만 남았고, 파푸스가 목록에 올린 그의 책 일곱 가운데 그리스어 원문으로 남은 것은 『원뿔곡선론』 앞 네 권뿐이다. 나머지는 아랍어로 남거나 사라졌고, 사라진 책은 2천 년 뒤 비에트 · 페르마 · 핼리 같은 사람들이 남의 보고만 보고 다시 써 보았다.",
    "태그": [
     "수학사",
     "아폴로니오스",
@@ -885,6 +891,18 @@
      "제목": "네이버 지식백과(천문학백과, 한국천문학회), 원뿔곡선궤도 — 원뿔곡선의 수학적 성질이 그리스 시대에 널리 연구되었고 특히 아폴로니우스가 남긴 「원뿔 곡선」에 집대성되어 있다는 것",
      "URL": "https://terms.naver.com/%EC%9A%B0%EC%A3%BC-%EC%B2%9C%EB%AC%B8-%ED%95%AD%EA%B3%B5/%EC%9B%90%EB%BF%94%EA%B3%A1%EC%84%A0%EA%B6%A4%EB%8F%84-0hRr9oi72XYs8vVjOQEcz0",
      "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "T. L. Heath, Apollonius of Perga: Treatise on Conic Sections (1896) — 옛 원뿔 셋과 모선에 수직인 평면, 원뿔 하나와 평면의 기울기, 넓이 붙이기에서 온 세 이름, 각도로 이름을 푼 에우토키오스에 대한 반박",
+     "URL": "https://archive.org/details/treatiseonconics00apolrich",
+     "유형": "1차"
+    },
+    {
+     "번호": 10,
+     "제목": "MacTutor, Menaechmus — 이름을 아폴로니오스가 지었다는 통설과, parabola · hyperbola 가 그보다 오래되었다는 투머의 주장",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Menaechmus/",
+     "유형": "2차"
     }
    ],
    "path": "notes/person-apollonius/note.md",
@@ -892,7 +910,7 @@
     -3,
     -2
    ],
-   "자수": 6286,
+   "자수": 6503,
    "시각화": 5
   },
   {
@@ -1776,7 +1794,7 @@
     17,
     18
    ],
-   "자수": 8633,
+   "자수": 8645,
    "시각화": 7
   },
   {
@@ -3320,7 +3338,7 @@
    "세기전체": [
     3
    ],
-   "자수": 11611,
+   "자수": 11615,
    "시각화": 5
   },
   {
@@ -3998,7 +4016,7 @@
    "세기전체": [
     7
    ],
-   "자수": 6322,
+   "자수": 6334,
    "시각화": 6
   },
   {
@@ -4431,6 +4449,121 @@
    "시각화": 4
   },
   {
+   "유형": "인물",
+   "제목": "바스카라 2세",
+   "슬러그": "person-bhaskara-ii",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "바스카라",
+    "바스카라차리아",
+    "릴라바티",
+    "비자가니타",
+    "순환법",
+    "차크라발라",
+    "Bhaskara II",
+    "Bhaskaracharya",
+    "Lilavati"
+   ],
+   "볼트파일명": "인물_바스카라2세",
+   "세기": [
+    12
+   ],
+   "분야": [
+    "대수학",
+    "수론",
+    "기하학",
+    "천문학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1"
+   ],
+   "난이도": "표준",
+   "요약": "1150년에 산술책과 대수책을 쓴 인도의 천문학자. 한 이차방정식에서는 두 답을 다 받고 다른 방정식에서는 하나를 버린다. 답이 여럿일 때, 답이 너무 클 때, 답이 끝없을 때 그가 어떻게 했는지 영역 원문에서 읽는다.",
+   "태그": [
+    "수학사",
+    "바스카라",
+    "릴라바티",
+    "비자가니타",
+    "인도 수학",
+    "이차방정식",
+    "영",
+    "피타고라스 정리",
+    "펠 방정식",
+    "순환법",
+    "12세기"
+   ],
+   "생몰": {
+    "출생": 1114,
+    "사망": 1185,
+    "출생지": "비자다비다. 오늘날 어디인지는 학자마다 다르다"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/bhaskara-four-triangles.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "한 변이 25인 큰 정사각형 안에 두 변이 15와 20인 직각삼각형 넷이 바람개비처럼 놓여 있다. 삼각형의 빗변은 모두 큰 정사각형의 변이고, 가운데에 한 변이 5인 작은 정사각형이 남는다. 오른쪽 설명에는 삼각형 넷은 2 × 15 × 20 = 600, 가운데는 (20 − 15)² = 25, 모두 625 = 25²이라고 적혀 있다."
+    },
+    {
+     "파일": "assets/figures/bhaskara-circle-method-67.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "네 칸이 원을 따라 시계 방향으로 놓여 있다. 위쪽 시작 칸은 x = 1, y = 8, 어긋난 수 −3이다. 화살표를 따라 m = 7로 오른쪽 칸 x = 5, y = 41, 어긋난 수 6, m = 5로 아래 칸 x = 11, y = 90, 어긋난 수 −7, m = 9로 왼쪽 칸 x = 27, y = 221, 어긋난 수 −2에 이른다. 오른쪽 설명에는 칸마다 67x² + k = y²이 맞고, −2에 이르면 자기 자신과 합성해 x = 5967, y = 48842를 얻는다고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Bhaskara II — 우자인 천문대, 알려진 여섯 저작, 릴라바티 이야기와 근거가 없다는 평, 원숭이 문제의 두 답, 사인의 덧셈 공식, 1207년의 학교",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "H. T. Colebrooke 옮김, Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bháscara (1817) — 『릴라바티』 13·16·45~46·54·161~162절, 『비자가니타』 14~15절의 0, 83~87절의 순환법과 67·61의 보기, 139~140절의 원숭이 문제, 146~147절의 빗변 증명, 크리슈나와 수리야다사의 주석, 완성 연도",
+     "URL": "https://archive.org/details/algebrawitharith00brahuoft",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, Pell's equation — 순환법의 절차, 증명이 없었으리라고 보는 까닭, 14세기 나라야나의 보기, 1657년 페르마의 도전과 브롱커의 풀이",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pell/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Wikipedia, Bhāskara II — 비자다비다의 위치를 둘러싼 이견, 손자가 세웠다고 하는 사원의 비문, 사인의 차에 관한 규칙과 도함수 개념은 없었다는 단서",
+     "URL": "https://en.wikipedia.org/wiki/Bh%C4%81skara_II",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Chakravala method — 순환법을 자야데바에게 돌리는 견해, 이름의 뜻, 늘 끝난다는 것을 라그랑주가 1768년에 증명했다는 것",
+     "URL": "https://en.wikipedia.org/wiki/Chakravala_method",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, A history of Zero — 0으로 나눈 양을 신에 견준 문장과 그에 대한 평",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "위키백과, 바스카라 2세 — 출생지를 바두르로 추정하고 『릴라바티』를 277절, 『비자가니타』를 213절로 적는 국내 서술",
+     "URL": "https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8A%A4%EC%B9%B4%EB%9D%BC_2%EC%84%B8",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-bhaskara-ii/note.md",
+   "세기전체": [
+    12
+   ],
+   "자수": 6726,
+   "시각화": 7
+  },
+  {
    "유형": "세기",
    "제목": "13세기",
    "슬러그": "century-13c",
@@ -4637,7 +4770,7 @@
    "세기전체": [
     13
    ],
-   "자수": 7943,
+   "자수": 7947,
    "시각화": 7
   },
   {
@@ -4858,6 +4991,131 @@
    ],
    "자수": 9726,
    "시각화": 5
+  },
+  {
+   "유형": "인물",
+   "제목": "진구소",
+   "슬러그": "person-qin-jiushao",
+   "날짜": "2026-12-24",
+   "별칭": [
+    "친주사오",
+    "秦九韶",
+    "수서구장",
+    "數書九章",
+    "대연술",
+    "대연구일술",
+    "Qin Jiushao",
+    "Ch'in Chiu-shao"
+   ],
+   "볼트파일명": "인물_진구소",
+   "세기": [
+    13
+   ],
+   "분야": [
+    "대수학",
+    "수론",
+    "기하학",
+    "천문학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1"
+   ],
+   "난이도": "표준",
+   "요약": "어머니의 상중에 문제 81개를 묶은 남송의 관리. 나머지만으로 수를 되찾는 일반적인 절차를 적었고, 높은 차수의 방정식을 자리마다 풀었다. 벽돌 문제와 밭 문제를 원문의 숫자로 다시 셈한다.",
+   "태그": [
+    "수학사",
+    "진구소",
+    "수서구장",
+    "대연술",
+    "중국 나머지 정리",
+    "고차방정식",
+    "조립제법",
+    "호너의 방법",
+    "남송",
+    "13세기"
+   ],
+   "생몰": {
+    "출생": 1202,
+    "사망": 1261,
+    "출생지": "쓰촨. 태어난 해는 1208로 보는 자료도 많다"
+   },
+   "이미지": [
+    {
+     "파일": "assets/figures/qin-brick-foundation.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "너비 1230푼인 바닥을 네 가지 벽돌로 재는 막대 네 줄이다. 130푼 벽돌은 9장이 들어가고 60푼이 남고, 110푼 벽돌은 11장이 들어가고 20푼이 남고, 120푼 벽돌은 10장이 들어가고 30푼이 남고, 100푼 벽돌은 12장이 들어가고 30푼이 남는다. 남는 자리는 푸른색이다."
+    },
+    {
+     "파일": "assets/figures/qin-pointed-field.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "너비 30인 가로선을 함께 밑변으로 삼는 이등변삼각형 둘이 위아래로 붙어 있다. 위쪽은 빗변이 39이고 높이가 36, 넓이가 540이다. 아래쪽은 빗변이 25이고 높이가 20, 넓이가 300이다. 오른쪽 설명에는 넓이의 합 840이 밭의 넓이이고, 넓이의 차 240도 같은 방정식의 근이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Qin Jiushao — 생애와 나쁜 평판, 상중의 저술, 아홉 장의 구성, 서로소가 아닌 경우까지 다룬 나머지 문제, 10차방정식의 성 문제, 0의 기호, 리브레히트와 사턴의 평",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "진구소, 『수학구장』 사고전서본(위키문헌) — 1247년의 서문, 권1상 대연술과 시괘발미, 권1하 적척심원(벽돌), 권3상 첨전구적·삼사구적, 권4상 요도원성, 사고전서 편찬자의 주석",
+     "URL": "https://zh.wikisource.org/wiki/%E6%95%B8%E5%AD%B8%E4%B9%9D%E7%AB%A0_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "위키백과(중국어), 秦九韶 — 1208년 푸저우(안웨) 출생, 1202년설, 우첸 쪽 사람으로 밀려난 일, 류커좡과 저우미의 기록, 그것이 왜곡이라는 현대 연구자와 비판에 동의하는 첸바오충",
+     "URL": "https://zh.wikipedia.org/wiki/%E7%A7%A6%E4%B9%9D%E9%9F%B6",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Wikipedia, Mathematical Treatise in Nine Sections — 1247년 필사본, 1421년 『영락대전』, 1787년 『사고전서』, 1842년 목판본, 1852년 와일리의 소개, 호너보다 570년 앞섰다는 서술",
+     "URL": "https://en.wikipedia.org/wiki/Mathematical_Treatise_in_Nine_Sections",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor, Sun Zi — 『손자산경』의 나머지 문제와 답 23, 70·21·15를 곱하는 규칙",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Sun_Zi/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, William George Horner — 1819년 논문에는 방법이 없고 1830년 글에 있다는 풀러의 지적, 홀드레드의 1820년 책, 루피니의 앞선 발견, 드모르간이 붙인 이름",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Horner/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "Wikipedia, Horner's method — 호너보다 앞선 사람들의 목록(루피니, 뉴턴, 주세걸, 진구소, 샤라프 알딘 알투시, 가헌), 진구소의 방법이 가헌에 바탕을 둔다는 것",
+     "URL": "https://en.wikipedia.org/wiki/Horner%27s_method",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "네이버 지식백과(수학백과, 대한수학회), 수서구장 — 진구소 1208~1261, 1244년 어머니의 죽음과 3년, 9장 81문제, 중국에서 나온 책으로는 영을 뜻하는 기호 O 가 처음 나온다는 것",
+     "URL": "https://terms.naver.com/%EC%88%98%ED%95%99/%EC%88%98%EC%84%9C%EA%B5%AC%EC%9E%A5-6phHivJWJKvSMaVs4K5Vgz",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Wikipedia, Chinese remainder theorem — 『손자산경』은 문제 하나를 줄 뿐이라는 것, 아리아바타의 알고리즘, 진구소의 완전한 풀이, 1801년 가우스",
+     "URL": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-qin-jiushao/note.md",
+   "세기전체": [
+    13
+   ],
+   "자수": 7795,
+   "시각화": 9
   },
   {
    "유형": "세기",
@@ -9552,13 +9810,19 @@
      "제목": "Wikipedia, René Descartes — 저작과 표기 관행",
      "URL": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
      "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "T. L. Heath, Apollonius of Perga: Treatise on Conic Sections (1896) — 옛 원뿔 셋과 모선에 수직인 평면, 원뿔 하나와 평면의 기울기, 넓이 붙이기에서 온 세 이름, 각도로 이름을 푼 에우토키오스에 대한 반박",
+     "URL": "https://archive.org/details/treatiseonconics00apolrich",
+     "유형": "1차"
     }
    ],
    "path": "notes/concept-analytic-geometry/note.md",
    "세기전체": [
     17
    ],
-   "자수": 7909,
+   "자수": 8032,
    "시각화": 7
   },
   {
@@ -19722,13 +19986,15 @@
     "person-khayyam"
    ],
    "12": [
+    "person-bhaskara-ii",
     "person-khayyam"
    ],
    "13": [
     "century-13c",
     "concept-trigonometry",
     "person-al-tusi",
-    "person-fibonacci"
+    "person-fibonacci",
+    "person-qin-jiushao"
    ],
    "14": [
     "century-14c",
@@ -19999,6 +20265,7 @@
     "person-al-tusi",
     "person-apollonius",
     "person-aryabhata",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-burgi",
     "person-copernicus",
@@ -20016,6 +20283,7 @@
     "person-pappus",
     "person-pitiscus",
     "person-ptolemy",
+    "person-qin-jiushao",
     "person-recorde",
     "person-regiomontanus",
     "person-theon",
@@ -20125,6 +20393,7 @@
     "episode-namdaemun-1947",
     "person-abel",
     "person-al-khwarizmi",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-cardano",
     "person-cauchy",
@@ -20138,6 +20407,7 @@
     "person-kronecker",
     "person-kummer",
     "person-napier",
+    "person-qin-jiushao",
     "person-recorde",
     "person-tartaglia",
     "person-viete",
@@ -20162,6 +20432,7 @@
     "person-apollonius",
     "person-archimedes",
     "person-barrow",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-cavalieri",
     "person-descartes",
@@ -20178,6 +20449,7 @@
     "person-menelaus",
     "person-pappus",
     "person-pascal",
+    "person-qin-jiushao",
     "person-recorde",
     "person-riemann",
     "person-saint-vincent",
@@ -20188,9 +20460,11 @@
     "century-16c",
     "century-9c",
     "century-bc3",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-euclid",
     "person-fibonacci",
+    "person-qin-jiushao",
     "person-riemann"
    ],
    "확률론": [
@@ -20509,9 +20783,11 @@
    "중등수학": [
     "concept-algebra-notation",
     "person-archimedes",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-eratosthenes",
-    "person-euclid"
+    "person-euclid",
+    "person-qin-jiushao"
    ],
    "공통수학1": [
     "concept-algebra-notation",
@@ -20523,11 +20799,13 @@
     "concept-matrix",
     "person-abel",
     "person-al-khwarizmi",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-cardano",
     "person-diophantus",
     "person-khayyam",
     "person-napier",
+    "person-qin-jiushao",
     "person-recorde",
     "person-tartaglia",
     "person-viete"
@@ -20734,6 +21012,7 @@
     "person-barrow",
     "person-bayes",
     "person-berkeley",
+    "person-bhaskara-ii",
     "person-bolzano",
     "person-brahmagupta",
     "person-briggs",
@@ -20791,6 +21070,7 @@
     "person-pitiscus",
     "person-poincare",
     "person-ptolemy",
+    "person-qin-jiushao",
     "person-recorde",
     "person-regiomontanus",
     "person-riemann",
@@ -20875,6 +21155,7 @@
     "person-barrow",
     "person-bayes",
     "person-berkeley",
+    "person-bhaskara-ii",
     "person-brahmagupta",
     "person-briggs",
     "person-burgi",
@@ -20926,6 +21207,7 @@
     "person-pitiscus",
     "person-poincare",
     "person-ptolemy",
+    "person-qin-jiushao",
     "person-recorde",
     "person-regiomontanus",
     "person-riemann",
@@ -20942,7 +21224,8 @@
    "13세기": [
     "century-13c",
     "person-al-tusi",
-    "person-fibonacci"
+    "person-fibonacci",
+    "person-qin-jiushao"
    ],
    "피사의 레오나르도": [
     "century-13c",
@@ -20970,7 +21253,8 @@
     "century-13c"
    ],
    "진구소": [
-    "century-13c"
+    "century-13c",
+    "person-qin-jiushao"
    ],
    "이야": [
     "century-13c"
@@ -22419,6 +22703,7 @@
    ],
    "이차방정식": [
     "person-al-khwarizmi",
+    "person-bhaskara-ii",
     "person-brahmagupta"
    ],
    "지혜의 집": [
@@ -22486,6 +22771,7 @@
    ],
    "인도 수학": [
     "person-aryabhata",
+    "person-bhaskara-ii",
     "person-brahmagupta"
    ],
    "천문학": [
@@ -22527,6 +22813,33 @@
    "타르물": [
     "person-berkeley"
    ],
+   "바스카라": [
+    "person-bhaskara-ii",
+    "person-brahmagupta"
+   ],
+   "릴라바티": [
+    "person-bhaskara-ii"
+   ],
+   "비자가니타": [
+    "person-bhaskara-ii"
+   ],
+   "영": [
+    "person-bhaskara-ii",
+    "person-brahmagupta"
+   ],
+   "피타고라스 정리": [
+    "person-bhaskara-ii"
+   ],
+   "펠 방정식": [
+    "person-bhaskara-ii",
+    "person-brahmagupta"
+   ],
+   "순환법": [
+    "person-bhaskara-ii"
+   ],
+   "12세기": [
+    "person-bhaskara-ii"
+   ],
    "브라마굽타": [
     "person-brahmagupta"
    ],
@@ -22536,16 +22849,7 @@
    "음수": [
     "person-brahmagupta"
    ],
-   "영": [
-    "person-brahmagupta"
-   ],
    "내접사각형": [
-    "person-brahmagupta"
-   ],
-   "펠 방정식": [
-    "person-brahmagupta"
-   ],
-   "바스카라": [
     "person-brahmagupta"
    ],
    "7세기": [
@@ -23238,6 +23542,27 @@
    ],
    "지리학": [
     "person-ptolemy"
+   ],
+   "수서구장": [
+    "person-qin-jiushao"
+   ],
+   "대연술": [
+    "person-qin-jiushao"
+   ],
+   "중국 나머지 정리": [
+    "person-qin-jiushao"
+   ],
+   "고차방정식": [
+    "person-qin-jiushao"
+   ],
+   "조립제법": [
+    "person-qin-jiushao"
+   ],
+   "호너의 방법": [
+    "person-qin-jiushao"
+   ],
+   "남송": [
+    "person-qin-jiushao"
    ],
    "영어": [
     "person-recorde"
@@ -24500,6 +24825,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-brahmagupta",
      "제목": "브라마굽타",
      "유형": "인물",
@@ -24552,6 +24883,20 @@
      "제목": "레기오몬타누스",
      "유형": "인물",
      "경로": "기여개념"
+    }
+   ],
+   "person-qin-jiushao": [
+    {
+     "슬러그": "century-13c",
+     "제목": "13세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-liu-hui",
+     "제목": "유휘",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "century-16c": [
@@ -24675,6 +25020,12 @@
      "슬러그": "century-bc2",
      "제목": "기원전 2세기",
      "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
+     "유형": "인물",
      "경로": "본문"
     },
     {
@@ -24862,6 +25213,12 @@
      "제목": "삼각법 (확장편)",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-gregory": [
@@ -25672,6 +26029,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-recorde",
      "제목": "로버트 레코드",
      "유형": "인물",
@@ -25724,6 +26087,12 @@
     {
      "슬러그": "person-ptolemy",
      "제목": "클라우디오스 프톨레마이오스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
      "유형": "인물",
      "경로": "본문"
     },
@@ -26726,6 +27095,12 @@
     {
      "슬러그": "person-barrow",
      "제목": "아이작 배로",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
      "유형": "인물",
      "경로": "본문"
     },
@@ -28426,6 +28801,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-cauchy",
      "제목": "오귀스탱루이 코시",
      "유형": "인물",
@@ -28660,6 +29041,12 @@
     {
      "슬러그": "person-poincare",
      "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
      "유형": "인물",
      "경로": "본문"
     },
@@ -30576,6 +30963,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-zu-chongzhi",
      "제목": "조충지",
      "유형": "인물",
@@ -30610,6 +31003,12 @@
     {
      "슬러그": "person-fibonacci",
      "제목": "피사의 레오나르도",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
      "유형": "인물",
      "경로": "본문"
     },
@@ -30996,8 +31395,20 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-khayyam",
      "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
      "유형": "인물",
      "경로": "본문"
     }
@@ -31013,6 +31424,12 @@
      "슬러그": "concept-conic-sections",
      "제목": "이차곡선",
      "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-bhaskara-ii",
+     "제목": "바스카라 2세",
+     "유형": "인물",
      "경로": "본문"
     },
     {
@@ -31114,6 +31531,56 @@
      "제목": "장형",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "concept-conic-sections": [
+    {
+     "슬러그": "century-bc3",
+     "제목": "기원전 3세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-analytic-geometry",
+     "제목": "해석기하",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-vector",
+     "제목": "벡터의 역사",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-apollonius",
+     "제목": "페르가의 아폴로니오스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-kepler",
+     "제목": "요하네스 케플러",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-khayyam",
+     "제목": "오마르 하이얌",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pappus",
+     "제목": "알렉산드리아의 파푸스",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-wallis",
+     "제목": "존 월리스",
+     "유형": "인물",
+     "경로": "기여개념"
     }
    ],
    "concept-algebra-notation-advanced": [
@@ -31360,50 +31827,6 @@
      "제목": "카를 바이어슈트라스",
      "유형": "인물",
      "경로": "본문"
-    }
-   ],
-   "concept-conic-sections": [
-    {
-     "슬러그": "concept-analytic-geometry",
-     "제목": "해석기하",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-vector",
-     "제목": "벡터의 역사",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-apollonius",
-     "제목": "페르가의 아폴로니오스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-kepler",
-     "제목": "요하네스 케플러",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-khayyam",
-     "제목": "오마르 하이얌",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-pappus",
-     "제목": "알렉산드리아의 파푸스",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-wallis",
-     "제목": "존 월리스",
-     "유형": "인물",
-     "경로": "기여개념"
     }
    ],
    "episode-descartes-fly": [
@@ -32434,6 +32857,12 @@
      "제목": "게라사의 니코마코스",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-oresme": [
@@ -32542,6 +32971,26 @@
      "제목": "클라우디오스 프톨레마이오스",
      "유형": "인물",
      "경로": "기여개념"
+    }
+   ],
+   "person-bhaskara-ii": [
+    {
+     "슬러그": "concept-trigonometry",
+     "제목": "삼각법",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-brahmagupta",
+     "제목": "브라마굽타",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-qin-jiushao",
+     "제목": "진구소",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "episode-bernoulli-tomb": [
@@ -33215,6 +33664,18 @@
   "인물_조지 버클리": "person-berkeley",
   "조지 버클리": "person-berkeley",
   "조지버클리": "person-berkeley",
+  "Bhaskara II": "person-bhaskara-ii",
+  "Bhaskaracharya": "person-bhaskara-ii",
+  "Lilavati": "person-bhaskara-ii",
+  "person-bhaskara-ii": "person-bhaskara-ii",
+  "릴라바티": "person-bhaskara-ii",
+  "바스카라": "person-bhaskara-ii",
+  "바스카라 2세": "person-bhaskara-ii",
+  "바스카라차리아": "person-bhaskara-ii",
+  "비자가니타": "person-bhaskara-ii",
+  "순환법": "person-bhaskara-ii",
+  "인물_바스카라2세": "person-bhaskara-ii",
+  "차크라발라": "person-bhaskara-ii",
   "Bernard Bolzano": "person-bolzano",
   "person-bolzano": "person-bolzano",
   "베른하르트 볼차노": "person-bolzano",
@@ -33698,6 +34159,17 @@
   "클라우디우스 프톨레마이오스": "person-ptolemy",
   "톨레미": "person-ptolemy",
   "프톨레마이오스": "person-ptolemy",
+  "Ch'in Chiu-shao": "person-qin-jiushao",
+  "Qin Jiushao": "person-qin-jiushao",
+  "person-qin-jiushao": "person-qin-jiushao",
+  "數書九章": "person-qin-jiushao",
+  "秦九韶": "person-qin-jiushao",
+  "대연구일술": "person-qin-jiushao",
+  "대연술": "person-qin-jiushao",
+  "수서구장": "person-qin-jiushao",
+  "인물_진구소": "person-qin-jiushao",
+  "진구소": "person-qin-jiushao",
+  "친주사오": "person-qin-jiushao",
   "Record": "person-recorde",
   "Recorde": "person-recorde",
   "Robert Recorde": "person-recorde",
