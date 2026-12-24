@@ -16,7 +16,7 @@
   사망: 1856
   출생지: 니즈니노브고로드
 기여개념: [concept-non-euclidean-geometry]
-관련인물: [person-bolyai, person-gauss, person-legendre, person-euclid]
+관련인물: [person-bolyai, person-gauss, person-legendre, person-euclid, person-beltrami]
 이미지:
   - 파일: assets/figures/lobachevsky-three-points.svg
     출처: 직접 제작

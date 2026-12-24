@@ -16,7 +16,7 @@
   사망: 1733
   출생지: 제노바 공화국 산레모
 기여개념: [concept-non-euclidean-geometry]
-관련인물: [person-euclid, person-khayyam, person-lambert, person-legendre]
+관련인물: [person-euclid, person-khayyam, person-lambert, person-legendre, person-beltrami]
 이미지:
   - 파일: assets/figures/saccheri-three-quadrilaterals.svg
     출처: 직접 제작

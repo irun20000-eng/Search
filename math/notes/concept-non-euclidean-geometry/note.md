@@ -35,7 +35,7 @@
     출처: 8
 선행개념: []
 후속개념: [concept-analytic-geometry-advanced]
-기여인물: [person-euclid, person-khayyam, person-gauss, person-legendre, person-klein, person-saccheri, person-lambert, person-lobachevsky, person-bolyai]
+기여인물: [person-euclid, person-khayyam, person-gauss, person-legendre, person-klein, person-saccheri, person-lambert, person-lobachevsky, person-bolyai, person-beltrami]
 이미지:
   - 파일: assets/figures/noneuclid-cutting-lines.svg
     출처: 직접 제작

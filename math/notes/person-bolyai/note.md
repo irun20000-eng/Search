@@ -16,7 +16,7 @@
   사망: 1860
   출생지: 콜로주바르(오늘의 클루지나포카)
 기여개념: [concept-non-euclidean-geometry]
-관련인물: [person-lobachevsky, person-gauss, person-euclid]
+관련인물: [person-lobachevsky, person-gauss, person-euclid, person-beltrami]
 이미지:
   - 파일: assets/figures/bolyai-equal-areas.svg
     출처: 직접 제작
