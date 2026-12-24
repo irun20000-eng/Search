@@ -16,7 +16,7 @@
   사망: 1857
   출생지: 프랑스 파리
 
-기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced]
+기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced, concept-matrix]
 관련인물: [person-bolzano, person-lagrange, person-laplace, person-dirichlet, person-abel]
 
 관련일화: [episode-prague-1834]

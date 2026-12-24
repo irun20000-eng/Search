@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" role="img" aria-label="두 줄 두 칸으로 네 그림이 있다. 왼쪽 칸은 오일러의 방식, 오른쪽 칸은 벤의 방식이다. 윗줄은 모든 A는 B이다로, 오일러 쪽은 작은 원 A가 큰 원 B 안에 들어 있고, 벤 쪽은 겹친 두 원에서 A에만 속하는 초승달 모양이 칠해져 있다. 아랫줄은 어떤 A도 B가 아니다로, 오일러 쪽은 두 원이 떨어져 있고, 벤 쪽은 겹친 두 원에서 가운데 겹친 부분이 칠해져 있다. 맨 아래에 벤의 그림에서 칠한 곳은 비어 있다는 뜻이라고 적혀 있다.">
+  <rect width="640" height="470" fill="#FFFDF7"/>
+  <text x="28" y="32" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">같은 말을 그리는 두 방법</text>
+  <text x="235" y="68" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle" font-weight="600">오일러: 아는 관계를 원의 자리로</text>
+  <text x="500" y="68" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle" font-weight="600">벤: 모든 자리를 먼저 그리고 지우기</text>
+  <text x="28" y="160" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="start">모든 A는</text>
+  <text x="28" y="180" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="start">B이다</text>
+  <text x="28" y="335" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="start">어떤 A도</text>
+  <text x="28" y="355" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="start">B가 아니다</text>
+  <circle cx="235" cy="165" r="66" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <circle cx="222" cy="176" r="32" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="222" y="181" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">A</text>
+  <text x="268" y="138" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">B</text>
+  <circle cx="190" cy="340" r="42" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <circle cx="285" cy="340" r="42" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="190" y="345" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">A</text>
+  <text x="285" y="345" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">B</text>
+  <path d="M500 113.82A62 62 0 1 0 500 216.18A62 62 0 0 1 500 113.82Z" fill="#E9D3B8"/>
+  <circle cx="465" cy="165" r="62" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <circle cx="535" cy="165" r="62" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="439" y="170" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">A</text>
+  <text x="561" y="170" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">B</text>
+  <path d="M500 288.82A62 62 0 0 1 500 391.18A62 62 0 0 1 500 288.82Z" fill="#E9D3B8"/>
+  <circle cx="465" cy="340" r="62" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <circle cx="535" cy="340" r="62" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="439" y="345" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">A</text>
+  <text x="561" y="345" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-style="italic">B</text>
+  <path d="M28 252H612" stroke="#D9CDB8" stroke-width="1"/>
+  <text x="28" y="440" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="start">벤의 그림에서 칠한 곳은 「비어 있다」는 뜻이다. 흰 곳에 원소가 있는지는 아직 말하지 않는다.</text>
+</svg>

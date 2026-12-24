@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="위아래 두 줄에 좌표평면이 세 개씩 있고, 글자 F가 화살표를 따라 움직인다. 윗줄은 AB로, 먼저 B로 가로축에 대해 뒤집고 다음에 A로 시계 반대 방향 90° 돌린다. 처음 오른쪽 위에 있던 F가 오른쪽 아래로 갔다가 다시 오른쪽 위로 오는데, 처음 모양과 달리 누워 있다. 아랫줄은 BA로, 먼저 A로 돌리고 다음에 B로 뒤집는다. F가 왼쪽 위로 갔다가 왼쪽 아래로 간다. 두 줄은 같은 F에서 출발하지만 끝 자리가 다르다.">
+  <rect width="640" height="480" fill="#FFFDF7"/>
+  <text x="28" y="32" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">순서를 바꾸면 다른 자리에 선다</text>
+  <text x="28" y="53" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="start">A: 시계 반대 방향으로 90° 돌리기 · B: 가로축에 대해 뒤집기</text>
+  <rect x="47" y="77" width="150" height="150" fill="none" stroke="#D9CDB8" stroke-width="1"/>
+  <path d="M47 152H197M122 77V227" stroke="#A89A84" stroke-width="1"/>
+  <polygon points="137,137 137,92 167,92 167,101 146,101 146,110 161,110 161,119 146,119 146,137" fill="#C98F5E"/>
+  <rect x="245" y="77" width="150" height="150" fill="none" stroke="#D9CDB8" stroke-width="1"/>
+  <path d="M245 152H395M320 77V227" stroke="#A89A84" stroke-width="1"/>
+  <polygon points="335,167 335,212 365,212 365,203 344,203 344,194 359,194 359,185 344,185 344,167" fill="#C98F5E"/>
+  <rect x="443" y="77" width="150" height="150" fill="none" stroke="#D9CDB8" stroke-width="1"/>
+  <path d="M443 152H593M518 77V227" stroke="#A89A84" stroke-width="1"/>
+  <polygon points="533,137 578,137 578,107 569,107 569,128 560,128 560,113 551,113 551,128 533,128" fill="#9C5A2C"/>
+  <path d="M206 152H234M227 147L235 152L227 157" fill="none" stroke="#221E18" stroke-width="1.5"/>
+  <text x="221" y="140" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600" font-style="italic">B</text>
+  <path d="M404 152H432M425 147L433 152L425 157" fill="none" stroke="#221E18" stroke-width="1.5"/>
+  <text x="419" y="140" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600" font-style="italic">A</text>
+  <text x="122" y="247" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="middle">처음</text>
+  <text x="320" y="247" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="middle">먼저 뒤집기</text>
+  <text x="518" y="247" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle" font-weight="600">AB의 결과</text>
+  <rect x="47" y="275" width="150" height="150" fill="none" stroke="#D9CDB8" stroke-width="1"/>
+  <path d="M47 350H197M122 275V425" stroke="#A89A84" stroke-width="1"/>
+  <polygon points="137,335 137,290 167,290 167,299 146,299 146,308 161,308 161,317 146,317 146,335" fill="#C98F5E"/>
+  <rect x="245" y="275" width="150" height="150" fill="none" stroke="#D9CDB8" stroke-width="1"/>
+  <path d="M245 350H395M320 275V425" stroke="#A89A84" stroke-width="1"/>
+  <polygon points="305,335 260,335 260,305 269,305 269,326 278,326 278,311 287,311 287,326 305,326" fill="#C98F5E"/>
+  <rect x="443" y="275" width="150" height="150" fill="none" stroke="#D9CDB8" stroke-width="1"/>
+  <path d="M443 350H593M518 275V425" stroke="#A89A84" stroke-width="1"/>
+  <polygon points="503,365 458,365 458,395 467,395 467,374 476,374 476,389 485,389 485,374 503,374" fill="#9C5A2C"/>
+  <path d="M206 350H234M227 345L235 350L227 355" fill="none" stroke="#221E18" stroke-width="1.5"/>
+  <text x="221" y="338" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600" font-style="italic">A</text>
+  <path d="M404 350H432M425 345L433 350L425 355" fill="none" stroke="#221E18" stroke-width="1.5"/>
+  <text x="419" y="338" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle" font-weight="600" font-style="italic">B</text>
+  <text x="122" y="445" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="middle">처음</text>
+  <text x="320" y="445" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="12.5" fill="#6B6152" text-anchor="middle">먼저 돌리기</text>
+  <text x="518" y="445" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle" font-weight="600">BA의 결과</text>
+</svg>

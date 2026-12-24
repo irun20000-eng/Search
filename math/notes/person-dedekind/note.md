@@ -16,7 +16,7 @@
   사망: 1916
   출생지: 독일 브라운슈바이크
 
-기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced, concept-sequence-induction]
+기여개념: [concept-analysis-rigor, concept-analysis-rigor-advanced, concept-sequence-induction, concept-sets-propositions]
 
 관련일화: [episode-cantor-letter-1877, episode-dedekind-nov24]
 이미지:
