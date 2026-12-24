@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="원판 안에 가운데가 같은 정삼각형 셋이 겹쳐 있다. 변은 안쪽으로 휜 곡선이다. 가장 작은 삼각형은 한 각이 45도, 가운데는 30도, 가장 큰 것은 10도이고, 클수록 모서리가 뾰족하다. 오른쪽에 세 각의 합과 180도에서 모자란 각이 적혀 있다. 작은 것부터 135도와 45도, 90도와 90도, 30도와 150도다.">
+  <rect width="680" height="400" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">클수록 뾰족하다</text>
+  <circle cx="185.0" cy="205.0" r="150.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.2"/>
+  <path d="M185.00 76.24 A263.85 263.85 0 0 0 296.51 269.38 A263.85 263.85 0 0 0 73.49 269.38 A263.85 263.85 0 0 0 185.00 76.24 Z" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2"/>
+  <path d="M185.00 114.25 A303.66 303.66 0 0 0 263.59 250.38 A303.66 303.66 0 0 0 106.41 250.38 A303.66 303.66 0 0 0 185.00 114.25 Z" fill="#D7E3E7" stroke="#3F6B7D" stroke-width="2"/>
+  <path d="M185.00 144.16 A403.68 403.68 0 0 0 237.69 235.42 A403.68 403.68 0 0 0 132.31 235.42 A403.68 403.68 0 0 0 185.00 144.16 Z" fill="#FFFDF7" stroke="#221E18" stroke-width="2"/>
+  <text x="400.0" y="96.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#6B6152" text-anchor="start">한 각</text>
+  <text x="480.0" y="96.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#6B6152" text-anchor="start">각의 합</text>
+  <text x="580.0" y="96.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#6B6152" text-anchor="start">모자란 각</text>
+  <line x1="400.0" y1="108.0" x2="650.0" y2="108.0" stroke="#6B6152" stroke-width="1"/>
+  <text x="400.0" y="142.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">45도</text>
+  <text x="480.0" y="142.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start">135도</text>
+  <text x="580.0" y="142.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start">45도</text>
+  <text x="400.0" y="186.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#3F6B7D" text-anchor="start" font-weight="600">30도</text>
+  <text x="480.0" y="186.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#3F6B7D" text-anchor="start">90도</text>
+  <text x="580.0" y="186.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#3F6B7D" text-anchor="start">90도</text>
+  <text x="400.0" y="230.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">10도</text>
+  <text x="480.0" y="230.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start">30도</text>
+  <text x="580.0" y="230.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start">150도</text>
+  <text x="400.0" y="290.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">넓이는 모자란 각에 비례한다.</text>
+  <text x="400.0" y="316.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">모자란 각은 180도를 넘지 못한다.</text>
+</svg>

@@ -1,10 +1,10 @@
 {
  "generated": "2026-12-24",
- "scanned": 539,
- "resolved": 3375,
- "pending": 569,
+ "scanned": 541,
+ "resolved": 3400,
+ "pending": 565,
  "counts": {
-  "new": 262,
+  "new": 261,
   "companion": 5,
   "gap": 1
  },
@@ -593,27 +593,6 @@
   },
   {
    "name": "가우스 곡률",
-   "count": 4,
-   "kind": "new",
-   "target": null,
-   "base": null,
-   "refs": [
-    {
-     "t": "구면기하학의 코사인법칙과 곡률 — 이해편(대원거리·곡률의 의미·가우스 곡률)",
-     "u": "research/#r=spherical-geometry-curvature",
-     "s": "research",
-     "n": 2
-    },
-    {
-     "t": "구면기하학의 코사인법칙과 곡률 — 확장편(기본형식·테오레마 에그레기움·가우스-보네)",
-     "u": "research/#r=spherical-geometry-curvature-advanced",
-     "s": "research",
-     "n": 2
-    }
-   ]
-  },
-  {
-   "name": "비유클리드 기하학",
    "count": 4,
    "kind": "new",
    "target": null,

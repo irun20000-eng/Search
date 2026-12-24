@@ -17,7 +17,7 @@
   사망: 1925
   출생지: 프로이센 뒤셀도르프
 
-기여개념: [concept-analytic-geometry-advanced, concept-analysis-rigor-advanced]
+기여개념: [concept-analytic-geometry-advanced, concept-analysis-rigor-advanced, concept-non-euclidean-geometry]
 관련인물: [person-poincare, person-hilbert, person-weierstrass]
 관련일화: []
 
