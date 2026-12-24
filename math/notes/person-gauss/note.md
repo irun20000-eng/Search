@@ -18,7 +18,7 @@
   출생지: 브라운슈바이크볼펜뷔텔 공국 브라운슈바이크
 
 기여개념: [concept-complex-number-advanced, concept-probability-advanced, concept-analytic-geometry-advanced, concept-complex-number, concept-normal-distribution, concept-matrix, concept-non-euclidean-geometry]
-관련인물: [person-dedekind, person-dirichlet, person-laplace, person-abel, person-heine, person-riemann, person-germain, person-lambert]
+관련인물: [person-dedekind, person-dirichlet, person-laplace, person-abel, person-heine, person-riemann, person-germain, person-lambert, person-lobachevsky, person-bolyai]
 관련일화: []
 
 이미지:
