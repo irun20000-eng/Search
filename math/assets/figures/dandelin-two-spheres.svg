@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" role="img" aria-label="원뿔을 축을 지나는 평면으로 자른 옆모습이다. 위의 꼭짓점에서 두 모선이 아래로 벌어지고, 그 사이에 작은 원과 큰 원이 두 모선에 닿아 있다. 비스듬한 갈색 선이 두 원 사이를 지나며 자르는 평면을 나타낸다. 작은 원이 갈색 선에 닿는 점에 F₁, 큰 원이 닿는 점에 F₂라고 적혀 있다. 왼쪽 모선 위에는 작은 원이 닿는 Q₁, 갈색 선과 만나는 P, 큰 원이 닿는 Q₂가 차례로 있다. 오른쪽 설명에는 PF₁ = PQ₁, PF₂ = PQ₂, 그래서 PF₁ + PF₂ = Q₁Q₂로 늘 같다고 적혀 있다.">
+  <rect width="680" height="480" fill="#FFFDF7"/>
+  <text x="28.0" y="32.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">원뿔에 끼운 구 두 개 (축을 지나는 옆모습)</text>
+  <path d="M245.00 60.00L21.13 447.75" fill="none" stroke="#221E18" stroke-width="1.8"/>
+  <path d="M245.00 60.00L468.87 447.75" fill="none" stroke="#221E18" stroke-width="1.8"/>
+  <circle cx="245" cy="132.60" r="36.30" fill="#F0E0CA" fill-opacity="0.55" stroke="#3F6B7D" stroke-width="1.8"/>
+  <circle cx="245" cy="310.80" r="125.40" fill="#F0E0CA" fill-opacity="0.55" stroke="#3F6B7D" stroke-width="1.8"/>
+  <path d="M163.76 134.98L363.68 227.57" fill="none" stroke="#9C5A2C" stroke-width="2.4"/>
+  <circle cx="229.74" cy="165.54" r="4" fill="#221E18"/>
+  <text x="235.7" y="156.5" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start" font-weight="600">F₁</text>
+  <circle cx="297.70" cy="197.01" r="4" fill="#221E18"/>
+  <text x="295.7" y="187.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle" font-weight="600">F₂</text>
+  <circle cx="193.70" cy="148.85" r="4" fill="#221E18"/>
+  <text x="181.7" y="160.8" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="end" font-weight="600">P</text>
+  <circle cx="213.56" cy="114.45" r="4" fill="#221E18"/>
+  <text x="203.6" y="116.5" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="end" font-weight="600">Q₁</text>
+  <circle cx="136.40" cy="248.10" r="4" fill="#221E18"/>
+  <text x="126.4" y="252.1" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="end" font-weight="600">Q₂</text>
+  <text x="369.7" y="231.6" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#9C5A2C" text-anchor="start">자르는 평면</text>
+  <text x="462.0" y="96.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">F₁, F₂: 구가 평면에 닿는 점</text>
+  <text x="462.0" y="123.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#221E18" text-anchor="start">Q₁, Q₂: 구가 모선에 닿는 점</text>
+  <text x="462.0" y="150.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#3F6B7D" text-anchor="start" font-weight="600">PF₁ = PQ₁</text>
+  <text x="462.0" y="177.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#3F6B7D" text-anchor="start" font-weight="600">PF₂ = PQ₂</text>
+  <text x="462.0" y="204.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#9C5A2C" text-anchor="start" font-weight="600">PF₁ + PF₂ = Q₁Q₂</text>
+  <text x="462.0" y="231.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="14" fill="#6B6152" text-anchor="start">P가 어디 있든 늘 같다</text>
+</svg>
