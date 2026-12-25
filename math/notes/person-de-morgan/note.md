@@ -16,7 +16,7 @@
   사망: 1871
   출생지: 마두라(인도)
 기여개념: [concept-sets-propositions, concept-sequence-induction]
-관련인물: [person-boole, person-hamilton]
+관련인물: [person-boole, person-hamilton, person-sylvester]
 이미지:
   - 파일: assets/figures/demorgan-boat-overlap.svg
     출처: 직접 제작

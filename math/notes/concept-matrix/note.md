@@ -35,7 +35,7 @@
     출처: 7
 선행개념: []
 후속개념: []
-기여인물: [person-leibniz, person-gauss, person-cauchy]
+기여인물: [person-leibniz, person-gauss, person-cauchy, person-cayley, person-sylvester]
 이미지:
   - 파일: assets/figures/matrix-order-matters.svg
     출처: 직접 제작

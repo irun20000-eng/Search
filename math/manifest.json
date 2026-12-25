@@ -1532,7 +1532,9 @@
    "기여인물": [
     "person-leibniz",
     "person-gauss",
-    "person-cauchy"
+    "person-cauchy",
+    "person-cayley",
+    "person-sylvester"
    ],
    "이미지": [
     {
@@ -18495,7 +18497,8 @@
     "concept-sets-propositions"
    ],
    "관련인물": [
-    "person-de-morgan"
+    "person-de-morgan",
+    "person-cayley"
    ],
    "이미지": [
     {
@@ -18804,6 +18807,142 @@
   },
   {
    "유형": "인물",
+   "제목": "아서 케일리",
+   "슬러그": "person-cayley",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "케일리",
+    "아서 케일리",
+    "Arthur Cayley",
+    "Cayley",
+    "케일리의 공식",
+    "케일리 표"
+   ],
+   "볼트파일명": "인물_케일리",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "대수학",
+    "조합론"
+   ],
+   "교과": [
+    "공통수학1",
+    "확률과 통계"
+   ],
+   "난이도": "표준",
+   "요약": "점 네 개를 고리 없이 모두 잇는 방법은 몇 가지일까? 16가지다. 열네 해 동안 변호사로 일하며 수백 편의 논문을 쓴 케일리는 이런 나무를 세는 식을 남겼다. 1889년 논문의 셈을 따라가고, 분자의 가짓수를 세다가 틀린 두 칸, 원소 넷인 두 세계의 표, 네 색 문제를 다시 꺼낸 물음까지 읽는다.",
+   "태그": [
+    "수학사",
+    "케일리",
+    "케일리의 공식",
+    "나무",
+    "경우의 수",
+    "그래프",
+    "행렬",
+    "군",
+    "이성질체",
+    "네 색 문제",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1821,
+    "사망": 1895,
+    "출생지": "리치먼드(영국)"
+   },
+   "기여개념": [
+    "concept-matrix"
+   ],
+   "관련인물": [
+    "person-sylvester",
+    "person-boole",
+    "person-hamilton"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/cayley-sixteen-trees.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "점 네 개를 고리 없이 모두 잇는 그림 열여섯 개를 네 줄로 늘어놓았다. 푸른색 열두 개는 네 점이 한 줄로 이어진 것이고, 갈색 네 개는 한 점에서 셋으로 뻗은 것이다."
+    },
+    {
+     "파일": "assets/figures/cayley-carbon-trees.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "탄소를 점으로, 이음을 선으로 그린 뼈대다. 첫 줄은 탄소 넷으로 두 가지, 둘째 줄은 탄소 다섯으로 세 가지, 셋째 줄은 탄소 여섯으로 다섯 가지다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "아서 케일리, 「나무에 관한 정리」(1889), 논문집 13권 26~28쪽 — 점 넷의 16, 점 다섯의 125, 점 여섯의 1296, 보르하르트의 1860년 논문",
+     "URL": "https://archive.org/details/collmathpapers13caylrich",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "앤드루 포사이스, 케일리 전기(왕립학회 부고), 논문집 8권 머리 — 변호사 시절, 소설 읽기, 여성 교육, 볼티모어의 화학 강의",
+     "URL": "https://archive.org/details/collmathpapers08caylrich",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, Arthur Cayley — 생애, 법률과 수학에 관한 말, 불과 주고받은 편지, 1854년의 군, 1863년의 교수 자리",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Cayley/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "J. W. 문, Counting Labelled Trees(1970) — 같은 공식의 앞선 결과, 보르하르트(1860)와 실베스터(1857)",
+     "URL": "https://www.math.ucla.edu/~pak/hidden/papers/Moon-counting_labelled_trees.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Graph Theory in America 1장(프린스턴, 2022) — 1857년의 「나무」라는 말, 키르히호프와 슈타우트, 이성질체 논문, 볼티모어 방문",
+     "URL": "https://pup-assets.s3.amazonaws.com/public/onix/images/9780691194028/9780691194028.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "E. M. 레인스 · N. J. A. 슬론, On Cayley’s Enumeration of Alkanes, 1999 — 1875년의 표와 틀린 두 칸, 1880년 헤르만의 바로잡음",
+     "URL": "https://cs.uwaterloo.ca/journals/JIS/cayley.html",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "니컬러스 히검, Cayley, Sylvester, and Early Matrix Theory, 2008 — 묻힌 1858년 회고록, 1882년 볼티모어의 대화, 함께 쓴 논문이 없다는 것",
+     "URL": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/higham2.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "‘Nobody could possibly misunderstand what a group is’(2017) 2.2절 — 1854년 군의 정의가 넉넉하지 않다는 것, 원소가 넷과 여섯인 군",
+     "URL": "https://link.springer.com/article/10.1007/s00407-017-0193-8",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "MacTutor, The four colour theorem — 1878년 6월 13일의 물음, 켐프의 증명과 1890년 히우드의 반박",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "하인츠 클라우스 슈트리크, Arthur Cayley, MacTutor — 논문 967편, 전집 열세 권",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Strick/Cayley.pdf",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-cayley/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 7384,
+   "시각화": 7
+  },
+  {
+   "유형": "인물",
    "제목": "오거스터스 드모르간",
    "슬러그": "person-de-morgan",
    "날짜": "2026-12-25",
@@ -18853,7 +18992,8 @@
    ],
    "관련인물": [
     "person-boole",
-    "person-hamilton"
+    "person-hamilton",
+    "person-sylvester"
    ],
    "이미지": [
     {
@@ -19514,7 +19654,8 @@
     "concept-vector"
    ],
    "관련인물": [
-    "person-de-morgan"
+    "person-de-morgan",
+    "person-cayley"
    ],
    "이미지": [
     {
@@ -21295,6 +21436,139 @@
   },
   {
    "유형": "인물",
+   "제목": "제임스 조지프 실베스터",
+   "슬러그": "person-sylvester",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "실베스터",
+    "제임스 조지프 실베스터",
+    "James Joseph Sylvester",
+    "Sylvester",
+    "동전 문제",
+    "우표 문제"
+   ],
+   "볼트파일명": "인물_실베스터",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "대수학",
+    "정수론"
+   ],
+   "교과": [
+    "공통수학1",
+    "공통수학2"
+   ],
+   "난이도": "표준",
+   "요약": "5펜스와 17펜스 우표만으로 만들 수 없는 가장 큰 금액은 63펜스다. 실베스터가 냈다고 전하는 이 문제의 1884년 원문을 찾아보면 우표도 5와 17도 없다. 원문의 셈을 따라가며 까닭을 풀고, 오래 풀리지 않은 점과 직선의 물음, 이름 짓기, 신앙 때문에 막힌 학위, 두 번 건넌 대서양까지 읽는다.",
+   "태그": [
+    "수학사",
+    "실베스터",
+    "동전 문제",
+    "서로소",
+    "행렬",
+    "판별식",
+    "실베스터-갈라이 정리",
+    "존스 홉킨스",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1814,
+    "사망": 1897,
+    "출생지": "런던"
+   },
+   "기여개념": [
+    "concept-matrix"
+   ],
+   "관련인물": [
+    "person-cayley",
+    "person-de-morgan"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/sylvester-four-and-seven.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "0부터 27까지의 수를 일곱 칸씩 네 줄로 늘어놓았다. 4와 7을 더해 만들 수 없는 1, 2, 3, 5, 6, 9, 10, 13, 17의 아홉 칸을 갈색으로 칠했다. 가장 큰 것은 17이고 18부터는 모두 만들 수 있다."
+    },
+    {
+     "파일": "assets/figures/sylvester-ordinary-lines.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "삼각형의 꼭짓점 셋, 변의 중점 셋, 무게중심 하나로 점이 일곱 개다. 세 변과 세 중선은 점을 셋씩 지난다. 중점끼리 이은 갈색 점선 셋은 점을 둘만 지난다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "『에듀케이셔널 타임스』 수학 문제집 41권(1884) 21쪽, 7382번 — 실베스터의 문제 원문, 4와 7의 보기, 커런 샤프의 풀이",
+     "URL": "https://archive.org/details/mathematicalque05unkngoog",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "헨리 프레더릭 베이커 엮음, 『실베스터 수학 논문집』 4권(1912)의 전기 — 버지니아, 포트와인의 밤, 새먼의 편지, 로절린드 시, 1882년의 행렬",
+     "URL": "https://archive.org/details/SylvesterCollected4",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, James Joseph Sylvester — 이름, 학위, 버지니아의 다른 이야기, 판별식, 우표 문제",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Sylvester/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Cut the Knot, Sylvester’s Problem — 1884년 문제로 전하는 5센트와 17센트 우표",
+     "URL": "https://www.cut-the-knot.org/blue/Sylvester.shtml",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Coin problem — 두 동전의 공식, 1882년 논문, 프로베니우스의 이름",
+     "URL": "https://en.wikipedia.org/wiki/Coin_problem",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MathWorld, Sylvester’s Line Problem — 1893년의 물음, 우돌의 모자란 풀이, 에르되시와 그륀발트",
+     "URL": "https://mathworld.wolfram.com/SylvestersLineProblem.html",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "니컬러스 히검, Cayley, Sylvester, and Early Matrix Theory, 2008 — 실베스터가 지은 말들, 1882년의 재발견, 볼티모어의 강의",
+     "URL": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/higham2.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Christine Ladd-Franklin — 1878년 존스 홉킨스 입학, 이름 없는 장학금, 1926년의 박사 학위",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Ladd-Franklin/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "앤드루 포사이스, 케일리 전기, 『케일리 논문집』 8권 — 드모르간 메달의 첫 수상자",
+     "URL": "https://archive.org/details/collmathpapers08caylrich",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Cut the Knot, Sylvester’s Problem(점과 직선) — 1943년 에르되시의 물음, 갈라이의 이름이 붙은 사연",
+     "URL": "https://www.cut-the-knot.org/proofs/Sylvester.shtml",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-sylvester/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 7767,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "카를 바이어슈트라스",
    "슬러그": "person-weierstrass",
    "날짜": "2026-08-26",
@@ -22811,6 +23085,7 @@
     "person-boole",
     "person-cantor",
     "person-cauchy",
+    "person-cayley",
     "person-de-morgan",
     "person-dedekind",
     "person-dirichlet",
@@ -22836,6 +23111,7 @@
     "person-noether",
     "person-poincare",
     "person-riemann",
+    "person-sylvester",
     "person-weierstrass"
    ],
    "20": [
@@ -23063,6 +23339,7 @@
     "person-brahmagupta",
     "person-cardano",
     "person-cauchy",
+    "person-cayley",
     "person-de-morgan",
     "person-dedekind",
     "person-descartes",
@@ -23081,6 +23358,7 @@
     "person-noether",
     "person-qin-jiushao",
     "person-recorde",
+    "person-sylvester",
     "person-tartaglia",
     "person-viete",
     "person-wallis",
@@ -23207,7 +23485,8 @@
     "person-kummer",
     "person-lagrange",
     "person-legendre",
-    "person-nicomachus"
+    "person-nicomachus",
+    "person-sylvester"
    ],
    "집합론": [
     "century-19c",
@@ -23355,6 +23634,9 @@
    ],
    "의학": [
     "person-cardano"
+   ],
+   "조합론": [
+    "person-cayley"
    ],
    "수학사": [
     "person-copernicus",
@@ -23517,6 +23799,7 @@
     "person-boole",
     "person-brahmagupta",
     "person-cardano",
+    "person-cayley",
     "person-diophantus",
     "person-fisher",
     "person-galois",
@@ -23529,6 +23812,7 @@
     "person-noether",
     "person-qin-jiushao",
     "person-recorde",
+    "person-sylvester",
     "person-tartaglia",
     "person-viete",
     "person-zhu-shijie"
@@ -23576,6 +23860,7 @@
     "person-noether",
     "person-oresme",
     "person-saccheri",
+    "person-sylvester",
     "person-turing",
     "person-zhao-shuang"
    ],
@@ -23647,6 +23932,7 @@
     "concept-normal-distribution",
     "concept-probability",
     "person-bayes",
+    "person-cayley",
     "person-choi-seok-jeong",
     "person-de-moivre",
     "person-de-morgan",
@@ -23782,6 +24068,7 @@
     "person-cardano",
     "person-cauchy",
     "person-cavalieri",
+    "person-cayley",
     "person-choi-seok-jeong",
     "person-copernicus",
     "person-dalembert",
@@ -23850,6 +24137,7 @@
     "person-saccheri",
     "person-saint-vincent",
     "person-stevin",
+    "person-sylvester",
     "person-tartaglia",
     "person-theon",
     "person-turing",
@@ -23941,6 +24229,7 @@
     "person-burgi",
     "person-cardano",
     "person-cavalieri",
+    "person-cayley",
     "person-choi-seok-jeong",
     "person-copernicus",
     "person-dalembert",
@@ -24006,6 +24295,7 @@
     "person-saccheri",
     "person-saint-vincent",
     "person-stevin",
+    "person-sylvester",
     "person-tartaglia",
     "person-theon",
     "person-turing",
@@ -24403,6 +24693,7 @@
     "person-beltrami",
     "person-bolyai",
     "person-boole",
+    "person-cayley",
     "person-de-morgan",
     "person-dirichlet",
     "person-fourier",
@@ -24423,7 +24714,8 @@
     "person-lobachevsky",
     "person-nam-byeong-gil",
     "person-poincare",
-    "person-riemann"
+    "person-riemann",
+    "person-sylvester"
    ],
    "엄밀화": [
     "century-19c",
@@ -25163,7 +25455,9 @@
     "concept-logarithm-advanced"
    ],
    "행렬": [
-    "concept-matrix"
+    "concept-matrix",
+    "person-cayley",
+    "person-sylvester"
    ],
    "행렬의 곱셈": [
     "concept-matrix"
@@ -25175,10 +25469,12 @@
     "concept-matrix"
    ],
    "실베스터": [
-    "concept-matrix"
+    "concept-matrix",
+    "person-sylvester"
    ],
    "케일리": [
-    "concept-matrix"
+    "concept-matrix",
+    "person-cayley"
    ],
    "연립일차방정식": [
     "concept-matrix"
@@ -25848,6 +26144,29 @@
    "구엘딘": [
     "person-cavalieri"
    ],
+   "케일리의 공식": [
+    "person-cayley"
+   ],
+   "나무": [
+    "person-cayley"
+   ],
+   "경우의 수": [
+    "person-cayley"
+   ],
+   "그래프": [
+    "person-cayley"
+   ],
+   "군": [
+    "person-cayley",
+    "person-galois"
+   ],
+   "이성질체": [
+    "person-cayley"
+   ],
+   "네 색 문제": [
+    "person-cayley",
+    "person-de-morgan"
+   ],
    "최석정": [
     "person-choi-seok-jeong"
    ],
@@ -25920,9 +26239,6 @@
     "person-de-morgan"
    ],
    "집합의 원소의 개수": [
-    "person-de-morgan"
-   ],
-   "네 색 문제": [
     "person-de-morgan"
    ],
    "역설의 예산": [
@@ -26096,9 +26412,6 @@
     "person-galois"
    ],
    "갈루아 이론": [
-    "person-galois"
-   ],
-   "군": [
     "person-galois"
    ],
    "오차방정식": [
@@ -26807,6 +27120,21 @@
    "마우리츠": [
     "person-stevin"
    ],
+   "동전 문제": [
+    "person-sylvester"
+   ],
+   "서로소": [
+    "person-sylvester"
+   ],
+   "판별식": [
+    "person-sylvester"
+   ],
+   "실베스터-갈라이 정리": [
+    "person-sylvester"
+   ],
+   "존스 홉킨스": [
+    "person-sylvester"
+   ],
    "탄도학": [
     "person-tartaglia"
    ],
@@ -27448,13 +27776,18 @@
    "메르카토르": [
     "concept-logarithm-advanced"
    ],
+   "person-cayley": [
+    "concept-matrix",
+    "person-boole",
+    "person-hamilton",
+    "person-sylvester"
+   ],
+   "person-sylvester": [
+    "concept-matrix",
+    "person-cayley",
+    "person-de-morgan"
+   ],
    "『구장산술』의 저자들": [
-    "concept-matrix"
-   ],
-   "실베스터": [
-    "concept-matrix"
-   ],
-   "케일리": [
     "concept-matrix"
    ],
    "person-beltrami": [
@@ -27554,7 +27887,8 @@
     "concept-sequence-induction",
     "concept-sets-propositions",
     "person-boole",
-    "person-hamilton"
+    "person-hamilton",
+    "person-sylvester"
    ],
    "레비 벤 게르손": [
     "concept-sequence-induction"
@@ -27581,6 +27915,7 @@
    ],
    "person-boole": [
     "concept-sets-propositions",
+    "person-cayley",
     "person-de-morgan"
    ],
    "벤": [
@@ -27617,6 +27952,7 @@
    ],
    "person-hamilton": [
     "concept-vector",
+    "person-cayley",
     "person-de-morgan"
    ],
    "person-stevin": [
@@ -32175,6 +32511,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-cayley",
+     "제목": "아서 케일리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-de-morgan",
      "제목": "오거스터스 드모르간",
      "유형": "인물",
@@ -35431,6 +35773,12 @@
      "경로": "기여개념"
     },
     {
+     "슬러그": "person-cayley",
+     "제목": "아서 케일리",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-gauss",
      "제목": "카를 프리드리히 가우스",
      "유형": "인물",
@@ -35439,6 +35787,12 @@
     {
      "슬러그": "person-leibniz",
      "제목": "고트프리트 라이프니츠",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-sylvester",
+     "제목": "제임스 조지프 실베스터",
      "유형": "인물",
      "경로": "기여개념"
     }
@@ -36657,6 +37011,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-sylvester",
+     "제목": "제임스 조지프 실베스터",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-zhu-shijie",
      "제목": "주세걸",
      "유형": "인물",
@@ -36681,6 +37041,52 @@
      "제목": "바르톨로메우스 피티스쿠스",
      "유형": "인물",
      "경로": "본문"
+    }
+   ],
+   "person-cayley": [
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-boole",
+     "제목": "조지 불",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-sylvester",
+     "제목": "제임스 조지프 실베스터",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-sylvester": [
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-cayley",
+     "제목": "아서 케일리",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-jacobi": [
@@ -37037,8 +37443,20 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-cayley",
+     "제목": "아서 케일리",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-hamilton",
      "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-sylvester",
+     "제목": "제임스 조지프 실베스터",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -37165,6 +37583,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "person-cayley",
+     "제목": "아서 케일리",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-de-morgan",
      "제목": "오거스터스 드모르간",
      "유형": "인물",
@@ -37235,6 +37659,12 @@
      "제목": "벡터의 역사",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-cayley",
+     "제목": "아서 케일리",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-de-morgan",
@@ -38190,6 +38620,14 @@
   "보나벤투라카발리에리": "person-cavalieri",
   "인물_보나벤투라 카발리에리": "person-cavalieri",
   "카발리에리": "person-cavalieri",
+  "Arthur Cayley": "person-cayley",
+  "Cayley": "person-cayley",
+  "person-cayley": "person-cayley",
+  "아서 케일리": "person-cayley",
+  "인물_케일리": "person-cayley",
+  "케일리": "person-cayley",
+  "케일리 표": "person-cayley",
+  "케일리의 공식": "person-cayley",
   "Choi Seok-jeong": "person-choi-seok-jeong",
   "person-choi-seok-jeong": "person-choi-seok-jeong",
   "九數略": "person-choi-seok-jeong",
@@ -38811,6 +39249,14 @@
   "시몬 스테비누스": "person-stevin",
   "시몬 스테빈": "person-stevin",
   "인물_시몬 스테빈": "person-stevin",
+  "James Joseph Sylvester": "person-sylvester",
+  "Sylvester": "person-sylvester",
+  "person-sylvester": "person-sylvester",
+  "동전 문제": "person-sylvester",
+  "실베스터": "person-sylvester",
+  "우표 문제": "person-sylvester",
+  "인물_실베스터": "person-sylvester",
+  "제임스 조지프 실베스터": "person-sylvester",
   "Niccolò Tartaglia": "person-tartaglia",
   "Tartaglia": "person-tartaglia",
   "person-tartaglia": "person-tartaglia",
