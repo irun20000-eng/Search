@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="탄소를 점으로, 이음을 선으로 그린 뼈대다. 첫 줄은 탄소 넷으로 두 가지, 둘째 줄은 탄소 다섯으로 세 가지, 셋째 줄은 탄소 여섯으로 다섯 가지다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+  <text x="28.0" y="86.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">탄소 4</text>
+  <text x="28.0" y="112.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start">2가지</text>
+  <line x1="146.0" y1="84.0" x2="166.0" y2="84.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="166.0" y1="84.0" x2="186.0" y2="84.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="186.0" y1="84.0" x2="206.0" y2="84.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="146.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="166.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="186.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="206.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="281.0" y1="84.0" x2="301.0" y2="84.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="301.0" y1="84.0" x2="321.0" y2="84.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="301.0" y1="84.0" x2="301.0" y2="64.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="281.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="301.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="321.0" cy="84.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="301.0" cy="64.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="28.0" y1="150.0" x2="652.0" y2="150.0" stroke="#F0E0CA" stroke-width="1.4"/>
+  <text x="28.0" y="216.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">탄소 5</text>
+  <text x="28.0" y="242.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start">3가지</text>
+  <line x1="136.0" y1="214.0" x2="156.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="156.0" y1="214.0" x2="176.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="176.0" y1="214.0" x2="196.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="196.0" y1="214.0" x2="216.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="136.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="156.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="176.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="196.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="216.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="271.0" y1="214.0" x2="291.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="291.0" y1="214.0" x2="311.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="311.0" y1="214.0" x2="331.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="291.0" y1="214.0" x2="291.0" y2="194.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="271.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="291.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="311.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="331.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="291.0" cy="194.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="396.0" y1="214.0" x2="416.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="416.0" y1="214.0" x2="436.0" y2="214.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="416.0" y1="214.0" x2="416.0" y2="194.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="416.0" y1="214.0" x2="416.0" y2="234.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="396.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="416.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="436.0" cy="214.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="416.0" cy="194.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="416.0" cy="234.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="28.0" y1="280.0" x2="652.0" y2="280.0" stroke="#F0E0CA" stroke-width="1.4"/>
+  <text x="28.0" y="346.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start" font-weight="600">탄소 6</text>
+  <text x="28.0" y="372.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start">5가지</text>
+  <line x1="126.0" y1="344.0" x2="146.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="146.0" y1="344.0" x2="166.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="166.0" y1="344.0" x2="186.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="186.0" y1="344.0" x2="206.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="206.0" y1="344.0" x2="226.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="126.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="146.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="166.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="186.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="206.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="226.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="261.0" y1="344.0" x2="281.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="281.0" y1="344.0" x2="301.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="301.0" y1="344.0" x2="321.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="321.0" y1="344.0" x2="341.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="281.0" y1="344.0" x2="281.0" y2="324.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="261.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="281.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="301.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="321.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="341.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="281.0" cy="324.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="376.0" y1="344.0" x2="396.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="396.0" y1="344.0" x2="416.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="416.0" y1="344.0" x2="436.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="436.0" y1="344.0" x2="456.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="416.0" y1="344.0" x2="416.0" y2="324.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="376.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="396.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="416.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="436.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="456.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="416.0" cy="324.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="491.0" y1="344.0" x2="511.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="511.0" y1="344.0" x2="531.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="531.0" y1="344.0" x2="551.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="511.0" y1="344.0" x2="511.0" y2="324.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="511.0" y1="344.0" x2="511.0" y2="364.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="491.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="511.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="531.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="551.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="511.0" cy="324.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="511.0" cy="364.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <line x1="586.0" y1="344.0" x2="606.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="606.0" y1="344.0" x2="626.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="626.0" y1="344.0" x2="646.0" y2="344.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="606.0" y1="344.0" x2="606.0" y2="324.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="626.0" y1="344.0" x2="626.0" y2="324.0" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="586.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="606.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="626.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="646.0" cy="344.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="606.0" cy="324.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+  <circle cx="626.0" cy="324.0" r="6.0" fill="#3F6B7D" stroke="#221E18" stroke-width="1.2"/>
+</svg>

@@ -16,7 +16,7 @@
   사망: 1864
   출생지: 링컨
 기여개념: [concept-sets-propositions]
-관련인물: [person-de-morgan]
+관련인물: [person-de-morgan, person-cayley]
 이미지:
   - 파일: assets/figures/boole-square-equals-itself.svg
     출처: 직접 제작

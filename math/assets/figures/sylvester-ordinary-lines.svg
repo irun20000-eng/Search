@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="삼각형의 꼭짓점 셋, 변의 중점 셋, 무게중심 하나로 점이 일곱 개다. 세 변과 세 중선은 점을 셋씩 지난다. 중점끼리 이은 갈색 점선 셋은 점을 둘만 지난다.">
+  <rect width="680" height="420" fill="#FFFDF7"/>
+  <line x1="60.0" y1="350.0" x2="400.0" y2="350.0" stroke="#221E18" stroke-width="2.2"/>
+  <line x1="400.0" y1="350.0" x2="230.0" y2="56.0" stroke="#221E18" stroke-width="2.2"/>
+  <line x1="230.0" y1="56.0" x2="60.0" y2="350.0" stroke="#221E18" stroke-width="2.2"/>
+  <line x1="60.0" y1="350.0" x2="315.0" y2="203.0" stroke="#3F6B7D" stroke-width="2"/>
+  <line x1="400.0" y1="350.0" x2="145.0" y2="203.0" stroke="#3F6B7D" stroke-width="2"/>
+  <line x1="230.0" y1="56.0" x2="230.0" y2="350.0" stroke="#3F6B7D" stroke-width="2"/>
+  <line x1="230.0" y1="350.0" x2="315.0" y2="203.0" stroke="#9C5A2C" stroke-width="2.8" stroke-dasharray="7 5"/>
+  <line x1="315.0" y1="203.0" x2="145.0" y2="203.0" stroke="#9C5A2C" stroke-width="2.8" stroke-dasharray="7 5"/>
+  <line x1="145.0" y1="203.0" x2="230.0" y2="350.0" stroke="#9C5A2C" stroke-width="2.8" stroke-dasharray="7 5"/>
+  <circle cx="60.0" cy="350.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="400.0" cy="350.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="230.0" cy="56.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="230.0" cy="350.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="315.0" cy="203.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="145.0" cy="203.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="230.0" cy="252.0" r="7.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <text x="450.0" y="130.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start" font-weight="600">점 일곱 개</text>
+  <text x="450.0" y="176.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">변 셋: 점 세 개씩</text>
+  <text x="450.0" y="208.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#3F6B7D" text-anchor="start">중선 셋: 점 세 개씩</text>
+  <text x="450.0" y="240.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#9C5A2C" text-anchor="start" font-weight="600">점선 셋: 두 점만</text>
+</svg>
