@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "notes": [
   {
    "유형": "개념",
@@ -663,7 +663,9 @@
    "기여인물": [
     "person-euler",
     "person-cantor",
-    "person-dedekind"
+    "person-dedekind",
+    "person-de-morgan",
+    "person-boole"
    ],
    "이미지": [
     {
@@ -5491,7 +5493,8 @@
    ],
    "기여인물": [
     "person-pascal",
-    "person-dedekind"
+    "person-dedekind",
+    "person-de-morgan"
    ],
    "이미지": [
     {
@@ -18445,6 +18448,140 @@
   },
   {
    "유형": "인물",
+   "제목": "조지 불",
+   "슬러그": "person-boole",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "불",
+    "조지 불",
+    "George Boole",
+    "Boole",
+    "불 대수",
+    "사고의 법칙"
+   ],
+   "볼트파일명": "인물_불",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "논리학",
+    "대수학"
+   ],
+   "교과": [
+    "공통수학2",
+    "공통수학1"
+   ],
+   "난이도": "표준",
+   "요약": "흰 것 가운데 흰 것을 고르면 그냥 흰 것이다. 이 말을 식으로 적으면 제곱해도 그대로인 문자가 된다. 구두장이의 아들로 대학을 다니지 않은 조지 불은 이 식 하나에서 0과 1의 대수를 세우고 모순율까지 셈으로 끌어냈다. 더하기를 둘러싼 다툼, 스위치 회로, 비를 맞고 숨진 이야기를 두고 갈리는 자료까지 책과 편지를 따라 읽는다.",
+   "태그": [
+    "수학사",
+    "불",
+    "불 대수",
+    "논리학",
+    "사고의 법칙",
+    "집합",
+    "0과 1",
+    "스위치 회로",
+    "제번스",
+    "섀넌",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1815,
+    "사망": 1864,
+    "출생지": "링컨"
+   },
+   "기여개념": [
+    "concept-sets-propositions"
+   ],
+   "관련인물": [
+    "person-de-morgan"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/boole-square-equals-itself.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "포물선 y=x²과 직선 y=x를 함께 그렸다. 둘은 x가 0인 점과 1인 점, 두 곳에서만 만난다. 0과 1 사이에서는 포물선이 직선보다 아래에 있고 1보다 크거나 0보다 작으면 위에 있다."
+    },
+    {
+     "파일": "assets/figures/boole-switches.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "왼쪽은 스위치 x와 y를 한 줄로 이은 회로로 둘 다 닫혀야 전류가 흐른다. 오른쪽은 나란히 이은 회로로 하나만 닫혀도 흐른다. 아래 표에는 x와 y가 0과 1인 네 경우에 한 줄은 0, 0, 0, 1이고 나란히는 0, 1, 1, 1이라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "조지 불, 『사고의 법칙』(1854, 구텐베르크 15114) — II장 9항과 15항, III장의 모순율과 각주, V장의 더하기, VI장의 정결한 짐승",
+     "URL": "https://www.gutenberg.org/ebooks/15114",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "조지 불, 『논리의 수학적 분석』(1847, 구텐베르크 36884) — 머리말의 계기, 지수 법칙",
+     "URL": "https://www.gutenberg.org/ebooks/36884",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "Stanford Encyclopedia of Philosophy, George Boole — 누이의 전기, 제번스와 주고받은 1863년 편지, 불 대수라는 이름, 딸들",
+     "URL": "https://plato.stanford.edu/entries/boole/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor, George Boole — 생애, 1851년 톰슨에게 보낸 편지, 드모르간의 평, 맥팔레인이 적은 죽음",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "코크 대학, Professor George Boole — 왕립학회의 첫 수학 금메달, 코크 시절, 가족",
+     "URL": "https://www.ucc.ie/en/heritage/history/people/ucc-staff/professor-george-boole",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "로더릭 가우, 『아일랜드 인명사전』 불 항목 — 구두장이 아버지, 독학, 젖은 시트 이야기",
+     "URL": "https://www.dib.ie/biography/boole-george-a0780",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "재닛 바넷, Applications of Boolean Algebra: Claude Shannon and Circuit Design, 2009 — 1938년 논문, 1987년 섀넌 인터뷰, 드모르간의 평",
+     "URL": "https://www.cs.nmsu.edu/historical-projects/Projects/shannon_01_26_09.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "메리 에버리스트 불에 관한 논문(옥스퍼드 대학 저장소, 2023) — 각주 22의 죽음 이야기 반박, 결혼 생활",
+     "URL": "https://ora.ox.ac.uk/objects/uuid:eeac8e91-1546-401d-ac7e-921ed92d4854/files/s08612q345",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "George Boole 200, Death — 11월 24일의 비, 3마일, 묘비",
+     "URL": "http://georgeboole.com/boole/life/ucc/death",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "오거스터스 드모르간, 『역설의 예산』 1권(구텐베르크 23100) — 코크의 존 월시와 불이 쓴 전기",
+     "URL": "https://www.gutenberg.org/ebooks/23100",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/person-boole/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 7292,
+   "시각화": 5
+  },
+  {
+   "유형": "인물",
    "제목": "게오르크 칸토어",
    "슬러그": "person-cantor",
    "날짜": "2026-08-25",
@@ -18664,6 +18801,136 @@
    ],
    "자수": 8363,
    "시각화": 3
+  },
+  {
+   "유형": "인물",
+   "제목": "오거스터스 드모르간",
+   "슬러그": "person-de-morgan",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "드모르간",
+    "드 모르간",
+    "오거스터스 드모르간",
+    "Augustus De Morgan",
+    "De Morgan",
+    "드모르간의 법칙을 적은 사람"
+   ],
+   "볼트파일명": "인물_드모르간",
+   "세기": [
+    19
+   ],
+   "분야": [
+    "논리학",
+    "대수학"
+   ],
+   "교과": [
+    "공통수학2",
+    "대수",
+    "확률과 통계"
+   ],
+   "난이도": "표준",
+   "요약": "100명이 탄 배가 가라앉았다. 갑판 아래에 55명이 있었고 70명이 숨졌다면, 갑판 아래에서 숨진 사람은 적어도 몇 명인가? 이런 물음에 답하는 규칙을 논리학에 들여놓은 사람이 드모르간이다. 자리를 바꾸는 법칙, 나이 수수께끼, 네 색 편지, 원칙 때문에 두 번 그만둔 교수 자리까지 책과 편지를 따라 읽는다.",
+   "태그": [
+    "수학사",
+    "드모르간",
+    "드모르간의 법칙",
+    "논리학",
+    "삼단논법",
+    "집합의 원소의 개수",
+    "네 색 문제",
+    "수학적 귀납법",
+    "역설의 예산",
+    "19세기"
+   ],
+   "생몰": {
+    "출생": 1806,
+    "사망": 1871,
+    "출생지": "마두라(인도)"
+   },
+   "기여개념": [
+    "concept-sets-propositions",
+    "concept-sequence-induction"
+   ],
+   "관련인물": [
+    "person-boole",
+    "person-hamilton"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/demorgan-boat-overlap.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "100칸짜리 막대에서 갑판 아래의 55명은 왼쪽 끝부터, 숨진 70명은 오른쪽 끝부터 칠했다. 두 막대는 31번째 칸부터 55번째 칸까지 25칸이 겹친다. 되도록 겹치지 않게 놓아도 25명은 겹친다."
+    },
+    {
+     "파일": "assets/figures/demorgan-four-colours.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "왼쪽 지도에는 세 나라에 둘러싸인 가운데 나라가 있고 네 나라가 서로 모두 맞닿아 네 색이 든다. 오른쪽 지도에는 가운데 나라를 다섯 나라가 둥글게 둘러싸고 있다. 서로 모두 맞닿은 네 나라는 없지만 역시 네 색이 든다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "오거스터스 드모르간, 『형식논리학』(1847) — 116쪽의 자리바꿈, 141~146쪽의 수로 정한 삼단논법, 「대부분」 추론",
+     "URL": "https://archive.org/details/formallogicorthe00demouoft",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "오거스터스 드모르간, 『역설의 예산』 2권(구텐베르크 26408) — 나이가 X, 해가 X의 제곱이라는 대목, 큰 벼룩과 작은 벼룩",
+     "URL": "https://www.gutenberg.org/ebooks/26408",
+     "유형": "1차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, Augustus De Morgan — 생애, 신앙 시험, 두 번의 사직, 두 해밀턴 편지, 런던수학회 연설, 1838년 글",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/De_Morgan/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "소피아 드모르간, 『오거스터스 드모르간 회고록』(1882)에서, MacTutor Extras 4부 — 두 번째 사직, 흉상을 거절한 편지, 마지막 날들",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Extras/De_Morgan_Sophia_4/",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "에이드리언 라이스, 드모르간 박사학위 논문(미들섹스 대학) — 100명이 탄 배의 보기, 명예박사와 왕립학회를 마다한 일",
+     "URL": "https://repository.mdx.ac.uk/id/eprint/9120/1/Ric-Augustus_de_morgan.phd.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "『오거스터스 드모르간, 폴리매스』(오픈북 퍼블리셔스, 2024) 1장 — 큰 정리가 없다는 평가, 법칙이 1858년 논문에 나온다는 서술, 1860년의 관계 논리",
+     "URL": "https://books.openbookpublishers.com/10.11647/obp.0408/ch1.xhtml",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "같은 책 2장 — 논리에서 양을 세는 일, 치즈를 먹는 사람과 쥐",
+     "URL": "https://books.openbookpublishers.com/10.11647/obp.0408/ch2.xhtml",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "로빈 윌슨, Four Colors Suffice 1장 — 1852년 10월 23일 편지, 구스리 형제, 해밀턴의 답장, 1854년과 1860년의 『애서니엄』",
+     "URL": "http://assets.press.princeton.edu/chapters/s10116.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "W. Hodges, The influence of Augustus De Morgan(2015 강연 자료) — 1838년 글에 귀납법 원리의 진술이 없다는 견해",
+     "URL": "http://wilfridhodges.co.uk/history22.pdf",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-de-morgan/note.md",
+   "세기전체": [
+    19
+   ],
+   "자수": 8303,
+   "시각화": 5
   },
   {
    "유형": "인물",
@@ -19245,6 +19512,9 @@
    },
    "기여개념": [
     "concept-vector"
+   ],
+   "관련인물": [
+    "person-de-morgan"
    ],
    "이미지": [
     {
@@ -22538,8 +22808,10 @@
     "person-beltrami",
     "person-bolyai",
     "person-bolzano",
+    "person-boole",
     "person-cantor",
     "person-cauchy",
+    "person-de-morgan",
     "person-dedekind",
     "person-dirichlet",
     "person-fourier",
@@ -22787,9 +23059,11 @@
     "person-abel",
     "person-al-khwarizmi",
     "person-bhaskara-ii",
+    "person-boole",
     "person-brahmagupta",
     "person-cardano",
     "person-cauchy",
+    "person-de-morgan",
     "person-dedekind",
     "person-descartes",
     "person-diophantus",
@@ -22973,6 +23247,8 @@
     "concept-sets-propositions",
     "episode-koenigsberg-1930",
     "person-bolzano",
+    "person-boole",
+    "person-de-morgan",
     "person-godel",
     "person-leibniz",
     "person-saccheri"
@@ -23238,6 +23514,7 @@
     "person-abel",
     "person-al-khwarizmi",
     "person-bhaskara-ii",
+    "person-boole",
     "person-brahmagupta",
     "person-cardano",
     "person-diophantus",
@@ -23286,7 +23563,9 @@
     "concept-sets-propositions",
     "person-beltrami",
     "person-bolyai",
+    "person-boole",
     "person-cantor",
+    "person-de-morgan",
     "person-descartes",
     "person-euclid",
     "person-galileo",
@@ -23351,6 +23630,7 @@
     "person-aryabhata",
     "person-beltrami",
     "person-bolyai",
+    "person-de-morgan",
     "person-fibonacci",
     "person-galois",
     "person-germain",
@@ -23369,6 +23649,7 @@
     "person-bayes",
     "person-choi-seok-jeong",
     "person-de-moivre",
+    "person-de-morgan",
     "person-fisher",
     "person-gauss",
     "person-halley",
@@ -23493,6 +23774,7 @@
     "person-bhaskara-ii",
     "person-bolyai",
     "person-bolzano",
+    "person-boole",
     "person-brahmagupta",
     "person-briggs",
     "person-burgi",
@@ -23504,6 +23786,7 @@
     "person-copernicus",
     "person-dalembert",
     "person-de-moivre",
+    "person-de-morgan",
     "person-dedekind",
     "person-descartes",
     "person-diophantus",
@@ -23652,6 +23935,7 @@
     "person-berkeley",
     "person-bhaskara-ii",
     "person-bolyai",
+    "person-boole",
     "person-brahmagupta",
     "person-briggs",
     "person-burgi",
@@ -23661,6 +23945,7 @@
     "person-copernicus",
     "person-dalembert",
     "person-de-moivre",
+    "person-de-morgan",
     "person-descartes",
     "person-diophantus",
     "person-dirichlet",
@@ -24117,6 +24402,8 @@
     "person-abel",
     "person-beltrami",
     "person-bolyai",
+    "person-boole",
+    "person-de-morgan",
     "person-dirichlet",
     "person-fourier",
     "person-frege",
@@ -25017,7 +25304,8 @@
     "concept-sequence-induction"
    ],
    "수학적 귀납법": [
-    "concept-sequence-induction"
+    "concept-sequence-induction",
+    "person-de-morgan"
    ],
    "등차수열": [
     "concept-sequence-induction"
@@ -25032,7 +25320,8 @@
     "concept-sequence-induction"
    ],
    "드모르간": [
-    "concept-sequence-induction"
+    "concept-sequence-induction",
+    "person-de-morgan"
    ],
    "페아노": [
     "concept-sequence-induction"
@@ -25061,7 +25350,8 @@
     "person-dirichlet"
    ],
    "집합": [
-    "concept-sets-propositions"
+    "concept-sets-propositions",
+    "person-boole"
    ],
    "명제": [
     "concept-sets-propositions"
@@ -25070,7 +25360,8 @@
     "concept-sets-propositions"
    ],
    "드모르간의 법칙": [
-    "concept-sets-propositions"
+    "concept-sets-propositions",
+    "person-de-morgan"
    ],
    "벤 다이어그램": [
     "concept-sets-propositions"
@@ -25079,7 +25370,8 @@
     "concept-sets-propositions"
    ],
    "불": [
-    "concept-sets-propositions"
+    "concept-sets-propositions",
+    "person-boole"
    ],
    "러셀의 역설": [
     "concept-sets-propositions"
@@ -25460,6 +25752,28 @@
    "부록": [
     "person-bolyai"
    ],
+   "불 대수": [
+    "person-boole"
+   ],
+   "논리학": [
+    "person-boole",
+    "person-de-morgan"
+   ],
+   "사고의 법칙": [
+    "person-boole"
+   ],
+   "0과 1": [
+    "person-boole"
+   ],
+   "스위치 회로": [
+    "person-boole"
+   ],
+   "제번스": [
+    "person-boole"
+   ],
+   "섀넌": [
+    "person-boole"
+   ],
    "브라마굽타": [
     "person-brahmagupta"
    ],
@@ -25601,6 +25915,18 @@
    ],
    "스털링공식": [
     "person-de-moivre"
+   ],
+   "삼단논법": [
+    "person-de-morgan"
+   ],
+   "집합의 원소의 개수": [
+    "person-de-morgan"
+   ],
+   "네 색 문제": [
+    "person-de-morgan"
+   ],
+   "역설의 예산": [
+    "person-de-morgan"
    ],
    "방법서설": [
     "person-descartes"
@@ -27224,9 +27550,11 @@
    "person-halley": [
     "concept-probability-advanced"
    ],
-   "드모르간": [
+   "person-de-morgan": [
     "concept-sequence-induction",
-    "concept-sets-propositions"
+    "concept-sets-propositions",
+    "person-boole",
+    "person-hamilton"
    ],
    "레비 벤 게르손": [
     "concept-sequence-induction"
@@ -27251,10 +27579,11 @@
     "person-gauss",
     "person-weierstrass"
    ],
-   "벤": [
-    "concept-sets-propositions"
+   "person-boole": [
+    "concept-sets-propositions",
+    "person-de-morgan"
    ],
-   "조지 불": [
+   "벤": [
     "concept-sets-propositions"
    ],
    "체르멜로": [
@@ -27287,7 +27616,8 @@
     "concept-trigonometry-advanced"
    ],
    "person-hamilton": [
-    "concept-vector"
+    "concept-vector",
+    "person-de-morgan"
    ],
    "person-stevin": [
     "concept-vector"
@@ -31845,6 +32175,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-euler",
      "제목": "레온하르트 오일러",
      "유형": "인물",
@@ -34009,8 +34345,20 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-boole",
+     "제목": "조지 불",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-cantor",
      "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
      "유형": "인물",
      "경로": "기여개념"
     },
@@ -36273,6 +36621,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
      "슬러그": "person-dedekind",
      "제목": "리하르트 데데킨트",
      "유형": "인물",
@@ -36663,6 +37017,32 @@
      "경로": "관련인물"
     }
    ],
+   "person-de-morgan": [
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-boole",
+     "제목": "조지 불",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hamilton",
+     "제목": "윌리엄 로언 해밀턴",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
    "person-aryabhata": [
     {
      "슬러그": "concept-sequence-induction",
@@ -36777,6 +37157,20 @@
      "경로": "관련인물"
     }
    ],
+   "person-boole": [
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
    "concept-trigonometry-advanced": [
     {
      "슬러그": "concept-trigonometry",
@@ -36841,6 +37235,12 @@
      "제목": "벡터의 역사",
      "유형": "개념",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-galois": [
@@ -36965,21 +37365,13 @@
      "경로": "관련일화"
     }
    ],
-   "episode-cantor-letter-1877": [
-    {
-     "슬러그": "person-cantor",
-     "제목": "게오르크 칸토어",
-     "유형": "인물",
-     "경로": "관련일화"
-    },
-    {
-     "슬러그": "person-dedekind",
-     "제목": "리하르트 데데킨트",
-     "유형": "인물",
-     "경로": "관련일화"
-    }
-   ],
    "person-turing": [
+    {
+     "슬러그": "person-boole",
+     "제목": "조지 불",
+     "유형": "인물",
+     "경로": "본문"
+    },
     {
      "슬러그": "person-cantor",
      "제목": "게오르크 칸토어",
@@ -36997,6 +37389,20 @@
      "제목": "다비트 힐베르트",
      "유형": "인물",
      "경로": "관련인물"
+    }
+   ],
+   "episode-cantor-letter-1877": [
+    {
+     "슬러그": "person-cantor",
+     "제목": "게오르크 칸토어",
+     "유형": "인물",
+     "경로": "관련일화"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련일화"
     }
    ],
    "person-kummer": [
@@ -37719,6 +38125,14 @@
   "볼차노 정리": "person-bolzano",
   "볼차노-바이어슈트라스": "person-bolzano",
   "인물_베른하르트 볼차노": "person-bolzano",
+  "Boole": "person-boole",
+  "George Boole": "person-boole",
+  "person-boole": "person-boole",
+  "불": "person-boole",
+  "불 대수": "person-boole",
+  "사고의 법칙": "person-boole",
+  "인물_불": "person-boole",
+  "조지 불": "person-boole",
   "Brahmagupta": "person-brahmagupta",
   "Brahmegupta": "person-brahmagupta",
   "person-brahmagupta": "person-brahmagupta",
@@ -37814,6 +38228,14 @@
   "아브라함 드무아브르": "person-de-moivre",
   "우연의 교리": "person-de-moivre",
   "인물_아브라암 드무아브르": "person-de-moivre",
+  "Augustus De Morgan": "person-de-morgan",
+  "De Morgan": "person-de-morgan",
+  "person-de-morgan": "person-de-morgan",
+  "드 모르간": "person-de-morgan",
+  "드모르간": "person-de-morgan",
+  "드모르간의 법칙을 적은 사람": "person-de-morgan",
+  "오거스터스 드모르간": "person-de-morgan",
+  "인물_드모르간": "person-de-morgan",
   "Richard Dedekind": "person-dedekind",
   "person-dedekind": "person-dedekind",
   "데데킨트": "person-dedekind",

@@ -1,10 +1,10 @@
 {
  "generated": "2026-12-25",
- "scanned": 553,
- "resolved": 3498,
- "pending": 565,
+ "scanned": 555,
+ "resolved": 3515,
+ "pending": 564,
  "counts": {
-  "new": 261,
+  "new": 260,
   "companion": 5,
   "gap": 1
  },
@@ -4649,21 +4649,6 @@
      "t": "심슨의 역설(Simpson's Paradox) — 이해편(입문·딥)",
      "u": "concept/#n=simpsons-paradox",
      "s": "concept",
-     "n": 1
-    }
-   ]
-  },
-  {
-   "name": "오거스터스 드모르간",
-   "count": 1,
-   "kind": "new",
-   "target": null,
-   "base": null,
-   "refs": [
-    {
-     "t": "수열과 수학적 귀납법",
-     "u": "math/#n=concept-sequence-induction",
-     "s": "math",
      "n": 1
     }
    ]
