@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="같은 원의 안과 밖에 정다각형을 그린 그림 셋. 변이 4개, 8개, 16개로 늘면서 안팎 넓이의 틈이 2, 0.485, 0.121로 줄어든다.">
+  <rect width="680" height="330" fill="#FFFDF7"/>
+<polygon points="196.0,208.0 40.0,208.0 40.0,52.0 196.0,52.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="173.2,185.2 62.8,185.2 62.8,74.8 173.2,74.8" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="118" cy="130" r="78" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="118.0" y="250.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle" font-weight="600">변 4개</text>
+  <text x="118.0" y="278.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">2 ~ 4</text>
+  <text x="118.0" y="304.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="middle" font-weight="600">틈 2</text>
+<polygon points="418.0,162.3 372.3,208.0 307.7,208.0 262.0,162.3 262.0,97.7 307.7,52.0 372.3,52.0 418.0,97.7" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="412.1,159.8 369.8,202.1 310.2,202.1 267.9,159.8 267.9,100.2 310.2,57.9 369.8,57.9 412.1,100.2" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="340" cy="130" r="78" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="340.0" y="250.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle" font-weight="600">변 8개</text>
+  <text x="340.0" y="278.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">2.828 ~ 3.314</text>
+  <text x="340.0" y="304.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="middle" font-weight="600">틈 0.485</text>
+<polygon points="640.0,145.5 628.1,174.2 606.2,196.1 577.5,208.0 546.5,208.0 517.8,196.1 495.9,174.2 484.0,145.5 484.0,114.5 495.9,85.8 517.8,63.9 546.5,52.0 577.5,52.0 606.2,63.9 628.1,85.8 640.0,114.5" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="638.5,145.2 626.9,173.3 605.3,194.9 577.2,206.5 546.8,206.5 518.7,194.9 497.1,173.3 485.5,145.2 485.5,114.8 497.1,86.7 518.7,65.1 546.8,53.5 577.2,53.5 605.3,65.1 626.9,86.7 638.5,114.8" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="562" cy="130" r="78" fill="none" stroke="#221E18" stroke-width="1.6"/>
+  <text x="562.0" y="250.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle" font-weight="600">변 16개</text>
+  <text x="562.0" y="278.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">3.061 ~ 3.183</text>
+  <text x="562.0" y="304.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="middle" font-weight="600">틈 0.121</text>
+</svg>

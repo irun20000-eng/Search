@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="점 O에서 직각으로 뻗은 두 반지름 OA와 OB가 있다. A와 B를 잇는 큰 원의 호와, AB를 지름으로 하는 반원 사이에 초승달 모양의 달꼴이 끼어 있다. 달꼴과 삼각형 OAB의 넓이가 같다.">
+  <rect width="680" height="420" fill="#FFFDF7"/>
+<path d="M 70 120 A 162.63 162.63 0 0 1 300 350 A 230 230 0 0 0 70 120 Z" fill="#E3B98F" stroke="#9C5A2C" stroke-width="2.6"/>
+<polygon points="70.0,350.0 70.0,120.0 300.0,350.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="70.0" y="334.0" width="16.0" height="16.0" fill="none" stroke="#221E18" stroke-width="1.5"/>
+  <text x="52.0" y="368.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle">O</text>
+  <text x="50.0" y="124.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle">A</text>
+  <text x="316.0" y="370.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle">B</text>
+  <text x="142.0" y="288.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#3F6B7D" text-anchor="middle" font-weight="600">삼각형</text>
+  <text x="267.0" y="157.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle" font-weight="600">달꼴</text>
+  <text x="185.0" y="376.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle">r</text>
+  <text x="54.0" y="235.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle">r</text>
+  <text x="400.0" y="150.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start">반원의 넓이</text>
+  <text x="400.0" y="176.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start">= 사분원의 넓이</text>
+  <text x="400.0" y="222.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start">둘에서 겹친 활꼴을</text>
+  <text x="400.0" y="248.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start">똑같이 빼면</text>
+  <text x="400.0" y="294.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#9C5A2C" text-anchor="start" font-weight="600">달꼴 = 삼각형</text>
+</svg>
