@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-label="피라미드의 옆모습이다. 높이는 130, 밑변의 절반은 100이다. 해가 45도에 있어 꼭대기의 그림자는 한가운데에서 130 떨어진 곳에 진다. 100은 피라미드 안에 숨고 30만 밖으로 보인다.">
+  <rect width="680" height="380" fill="#FFFDF7"/>
+<polygon points="60.0,300.0 230.0,79.0 400.0,300.0" fill="#F3DFC8" stroke="#9C5A2C" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="40.0" y1="300.0" x2="640.0" y2="300.0" stroke="#221E18" stroke-width="2"/>
+  <line x1="230.0" y1="79.0" x2="230.0" y2="300.0" stroke="#221E18" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="200.0" y1="49.0" x2="451.0" y2="300.0" stroke="#9C5A2C" stroke-width="2" stroke-dasharray="3 5"/>
+  <line x1="230.0" y1="301.0" x2="400.0" y2="301.0" stroke="#6B6152" stroke-width="6"/>
+  <line x1="400.0" y1="301.0" x2="451.0" y2="301.0" stroke="#3F6B7D" stroke-width="7"/>
+  <text x="220.0" y="230.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="end" font-weight="600">130</text>
+  <text x="315.0" y="330.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">숨은 100</text>
+  <text x="429.5" y="330.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#3F6B7D" text-anchor="middle" font-weight="600">보이는 30</text>
+  <text x="382.0" y="214.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="start">해의 높이 45°</text>
+  <text x="440.0" y="110.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start">한가운데에서 재면</text>
+  <text x="440.0" y="138.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#9C5A2C" text-anchor="start" font-weight="600">100 + 30 = 130</text>
+</svg>

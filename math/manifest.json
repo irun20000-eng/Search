@@ -3,6 +3,314 @@
  "notes": [
   {
    "유형": "개념",
+   "제목": "바빌로니아와 이집트의 셈",
+   "슬러그": "concept-ancient-computation",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "바빌로니아 수학",
+    "이집트 수학",
+    "점토판의 수학",
+    "린드 파피루스",
+    "플림프턴 322",
+    "60진법",
+    "단위분수"
+   ],
+   "볼트파일명": "개념_바빌로니아와_이집트의_셈",
+   "트랙": "이해편",
+   "세기": [
+    -19,
+    -18,
+    -16
+   ],
+   "분야": [
+    "산술",
+    "기하학",
+    "대수학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1"
+   ],
+   "난이도": "표준",
+   "요약": "손바닥만 한 점토판에 정사각형 하나와 숫자 셋이 있다. 풀어 읽으면 2의 제곱근이 소수 여섯째 자리 언저리까지 맞는다. 점토판과 파피루스에 남은 문제를 직접 풀며, 이름 없는 서기들이 무엇을 할 수 있었고 무엇을 적지 않았는지 가려 본다.",
+   "태그": [
+    "수학사",
+    "바빌로니아",
+    "이집트",
+    "60진법",
+    "제곱근",
+    "플림프턴 322",
+    "린드 파피루스",
+    "모스크바 파피루스",
+    "단위분수",
+    "피타고라스 정리",
+    "기원전 18세기"
+   ],
+   "발전단계": [
+    {
+     "세기": -19,
+     "인물": "이집트의 이름 모를 서기",
+     "변화": "아흐모세가 베낀 원본이 이 무렵의 것이다. 기원전 1850년 무렵으로 보는 글이 있다. 원본은 남지 않았다.",
+     "출처": 13
+    },
+    {
+     "세기": -18,
+     "인물": "바빌로니아의 서기와 학생",
+     "변화": "옛 바빌로니아 시대의 점토판에 2의 제곱근, 피타고라스 세 수, 넓이와 대각선으로 두 변을 찾는 문제가 남았다.",
+     "출처": 2
+    },
+    {
+     "세기": -16,
+     "인물": "아흐모세",
+     "변화": "기원전 1550년 무렵에 린드 파피루스를 베껴 적었다. 원본은 아메넴헤트 3세 때의 것이라고 머리에 밝혔다.",
+     "출처": 10
+    }
+   ],
+   "선행개념": [],
+   "후속개념": [
+    "concept-sequence-induction"
+   ],
+   "기여인물": [
+    "person-ahmes"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/ancient-square-diagonal.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "정사각형에 두 대각선을 그었다. 왼쪽 위 변에 30, 가로 대각선 위에 1, 24, 51, 10, 그 아래에 42, 25, 35가 적혀 있다. 점토판의 숫자를 오늘의 숫자로 옮긴 그림이다."
+    },
+    {
+     "파일": "assets/figures/ancient-area-and-diagonal.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "대각선 1.25를 한 변으로 하는 큰 정사각형 안에 두 변이 1과 0.75인 직각삼각형 네 개가 돌아가며 놓였다. 가운데 남은 작은 정사각형의 한 변은 두 변의 차 0.25다."
+    },
+    {
+     "파일": "assets/figures/ancient-round-field.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "왼쪽에는 지름이 9인 원이 한 변 9의 모눈 정사각형 안에 있다. 오른쪽에는 지름에서 한 칸을 뺀 8로 만든 정사각형이 있고 넓이 64라고 적혀 있다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, An overview of Babylonian mathematics — 60진법, 제곱표와 역수표, 7로 나눌 때의 어림, 이차방정식",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Pythagoras’s theorem in Babylonian mathematics — 점토판 넷(YBC 7289, 플림프턴 322, 수사, 텔 디바이)의 풀이와 해석",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Wikipedia, YBC 7289 — 세 숫자의 값, 학생의 손바닥 점토판, 상수표 YBC 7243, 30을 절반으로 읽는 해석, 프톨레마이오스의 같은 값",
+     "URL": "https://en.wikipedia.org/wiki/YBC_7289",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "Wikipedia, Plimpton 322 — 크기와 유래, 만든 때, 열다섯 줄의 표, 넷째 줄의 세 수, 틀린 곳 여섯",
+     "URL": "https://en.wikipedia.org/wiki/Plimpton_322",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "엘리너 롭슨, Neither Sherlock Holmes nor Babylon: A Reassessment of Plimpton 322, 2001(초록) — 삼각법 표일 수 없다는 주장, 역수 쌍으로 읽기",
+     "URL": "https://www.sciencedirect.com/science/article/pii/S0315086001923171",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "대니얼 맨스필드 · 노먼 와일드버거, Plimpton 322 is Babylonian exact sexagesimal trigonometry, 2017(초록) — 각 없는 삼각법이라는 주장",
+     "URL": "https://www.sciencedirect.com/science/article/pii/S0315086017300691",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "대니얼 맨스필드, Plimpton 322: A Study of Rectangles, 2021 — 보통 뜻의 삼각법 표는 아니라는 말, 땅 재기와 직사각형",
+     "URL": "https://link.springer.com/article/10.1007/s10699-021-09806-0",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "데이비드 파울러 · 엘리너 롭슨, Square Root Approximations in Old Babylonian Mathematics: YBC 7289 in Context, 1998(초록) — 학생이 상수표에서 옮긴 연습이라는 판단",
+     "URL": "https://www.sciencedirect.com/science/article/pii/S0315086098922091",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "MacTutor, Egyptian papyri — 두 배로 곱하기, 단위분수 표, 어림수로 풀기, 50번의 둥근 밭, 모스크바 파피루스 14번",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Wikipedia, Rhind Mathematical Papyrus — 머리말의 번역, 힉소스 왕 아페피의 33년, 아메넴헤트 3세 때의 원본, 1858년에 샀다는 말",
+     "URL": "https://en.wikipedia.org/wiki/Rhind_Mathematical_Papyrus",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "Notices of the AMS 2025년 4월호의 린드 파피루스 글(발췌) — 기원전 1537년 무렵, 200년쯤 앞선 원본, 산 해가 1863년 초라는 새 연구",
+     "URL": "https://www.ams.org/journals/notices/202504/noti3139/noti3139.html",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "대영박물관, Ancient Egyptian maths problems revealed — 여든 개가 넘는 문제, 파피루스의 제목, 48번, 56번, 79번",
+     "URL": "https://www.britishmuseum.org/blog/learn-maths-egyptian-secrets-rhind-mathematical-papyrus",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "MacTutor, An overview of Egyptian mathematics — 여든일곱 문제와 스물다섯 문제, 26번, 1650년 무렵이라는 해",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_mathematics/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/concept-ancient-computation/note.md",
+   "세기전체": [
+    -19,
+    -18,
+    -16
+   ],
+   "자수": 7957,
+   "시각화": 7
+  },
+  {
+   "유형": "인물",
+   "제목": "탈레스",
+   "슬러그": "person-thales",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "탈레스",
+    "밀레토스의 탈레스",
+    "Thales",
+    "Thales of Miletus",
+    "탈레스의 정리"
+   ],
+   "볼트파일명": "인물_탈레스",
+   "세기": [
+    -7,
+    -6
+   ],
+   "분야": [
+    "기하학",
+    "천문학",
+    "철학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2"
+   ],
+   "난이도": "표준",
+   "요약": "탈레스는 그림자로 피라미드의 높이를 쟀다고 한다. 그런데 막대와 달리 피라미드의 그림자는 절반이 몸 안에 숨어 있다. 이야기를 직접 셈해 보고, 다섯 정리와 일식 예언이 누구의 입을 거쳐 전해졌는지 거슬러 올라가, 남은 근거가 어디까지인지 가려 본다.",
+   "태그": [
+    "수학사",
+    "탈레스",
+    "탈레스의 정리",
+    "반원의 원주각",
+    "닮음",
+    "피라미드",
+    "일식",
+    "이오니아",
+    "증명",
+    "기원전 6세기"
+   ],
+   "생몰": {
+    "출생": -624,
+    "사망": -547,
+    "출생지": "밀레토스"
+   },
+   "기여개념": [],
+   "관련인물": [
+    "person-euclid"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/thales-pyramid-shadow.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "피라미드의 옆모습이다. 높이는 130, 밑변의 절반은 100이다. 해가 45도에 있어 꼭대기의 그림자는 한가운데에서 130 떨어진 곳에 진다. 100은 피라미드 안에 숨고 30만 밖으로 보인다."
+    },
+    {
+     "파일": "assets/figures/thales-semicircle.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "반원의 지름 양 끝과 원 위의 한 점을 이은 삼각형이다. 중심에서 그 점까지 반지름을 그어 이등변삼각형 두 개로 나누었다. 왼쪽의 두 밑각은 a, 오른쪽의 두 밑각은 b이고 위쪽 각은 a와 b를 더한 것이다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Thales of Miletus — 다섯 정리와 그 근거, 일식 예언에 대한 노이게바우어와 롱리그의 의심, 피라미드의 세 이야기, 히에로니모스와 플루타르코스",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "Internet Encyclopedia of Philosophy, Thales of Miletus — 프로클로스가 옮긴 정리들, 일식, 할리스 강, 이집트 여행",
+     "URL": "https://iep.utm.edu/thales/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "디오게네스 라에르티오스, 『유명한 철학자들의 생애』 1권(힉스 영역) — 히에로니모스의 그림자 이야기, 직각삼각형과 소, 도랑과 노파, 두 편의 글",
+     "URL": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "헤로도토스, 『역사』 1권(롤린슨 영역) — 낮이 밤으로 바뀐 전투와 탈레스의 예언",
+     "URL": "https://classics.mit.edu/Herodotus/history.1.i.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "아리스토텔레스, 『정치학』 1권(조윗 영역) — 올리브 짜는 기계와 독점",
+     "URL": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 6,
+     "제목": "Wikipedia, Eclipse of Thales — 기원전 585년 5월 28일, 다른 날짜들, 이야기에 대한 의심",
+     "URL": "https://en.wikipedia.org/wiki/Eclipse_of_Thales",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "Wikipedia, Thales of Miletus — 증명을 했는지에 대한 의심, 딕스의 견해, 생몰년",
+     "URL": "https://en.wikipedia.org/wiki/Thales_of_Miletus",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "Wikipedia, Thales’s theorem — 반원의 원주각, 『원론』 3권 31번, 소문으로 돌려진 발견, 단테의 구절",
+     "URL": "https://en.wikipedia.org/wiki/Thales%27s_theorem",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "플라톤, 『테아이테토스』(조윗 영역) — 우물에 빠진 탈레스와 트라키아 하녀",
+     "URL": "https://www.gutenberg.org/cache/epub/1726/pg1726.txt",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/person-thales/note.md",
+   "세기전체": [
+    -7,
+    -6
+   ],
+   "자수": 6907,
+   "시각화": 5
+  },
+  {
+   "유형": "개념",
    "제목": "이차곡선",
    "슬러그": "concept-conic-sections",
    "날짜": "2026-12-24",
@@ -1205,7 +1513,8 @@
    "관련인물": [
     "person-saccheri",
     "person-lobachevsky",
-    "person-bolyai"
+    "person-bolyai",
+    "person-thales"
    ],
    "이미지": [
     {
@@ -5489,7 +5798,9 @@
      "출처": 12
     }
    ],
-   "선행개념": [],
+   "선행개념": [
+    "concept-ancient-computation"
+   ],
    "후속개념": [
     "concept-series"
    ],
@@ -22821,6 +23132,21 @@
  ],
  "index": {
   "세기": {
+   "-19": [
+    "concept-ancient-computation"
+   ],
+   "-18": [
+    "concept-ancient-computation"
+   ],
+   "-16": [
+    "concept-ancient-computation"
+   ],
+   "-7": [
+    "person-thales"
+   ],
+   "-6": [
+    "person-thales"
+   ],
    "-4": [
     "concept-conic-sections"
    ],
@@ -23150,6 +23476,7 @@
     "century-3c",
     "century-9c",
     "century-bc2",
+    "concept-ancient-computation",
     "person-al-kashi",
     "person-al-khwarizmi",
     "person-choi-seok-jeong",
@@ -23224,6 +23551,7 @@
     "person-qin-jiushao",
     "person-recorde",
     "person-regiomontanus",
+    "person-thales",
     "person-theon",
     "person-viete",
     "person-zhang-heng",
@@ -23324,6 +23652,7 @@
     "concept-algebra-notation-advanced",
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
+    "concept-ancient-computation",
     "concept-complex-number",
     "concept-complex-number-advanced",
     "concept-logarithm",
@@ -23374,6 +23703,7 @@
     "concept-algebra-notation-advanced",
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
+    "concept-ancient-computation",
     "concept-conic-sections",
     "concept-non-euclidean-geometry",
     "concept-trigonometry",
@@ -23413,6 +23743,7 @@
     "person-saccheri",
     "person-saint-vincent",
     "person-tartaglia",
+    "person-thales",
     "person-theon"
    ],
    "수론": [
@@ -23626,7 +23957,8 @@
     "person-bolzano",
     "person-choi-seok-jeong",
     "person-descartes",
-    "person-leibniz"
+    "person-leibniz",
+    "person-thales"
    ],
    "로그": [
     "person-briggs",
@@ -23769,6 +24101,7 @@
   "교과": {
    "중등수학": [
     "concept-algebra-notation",
+    "concept-ancient-computation",
     "concept-non-euclidean-geometry",
     "person-archimedes",
     "person-beltrami",
@@ -23783,11 +24116,13 @@
     "person-lobachevsky",
     "person-nam-byeong-gil",
     "person-qin-jiushao",
-    "person-saccheri"
+    "person-saccheri",
+    "person-thales"
    ],
    "공통수학1": [
     "concept-algebra-notation",
     "concept-algebra-notation-advanced",
+    "concept-ancient-computation",
     "concept-complex-number",
     "concept-complex-number-advanced",
     "concept-function",
@@ -23861,6 +24196,7 @@
     "person-oresme",
     "person-saccheri",
     "person-sylvester",
+    "person-thales",
     "person-turing",
     "person-zhao-shuang"
    ],
@@ -24003,6 +24339,7 @@
     "concept-analysis-rigor-advanced",
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
+    "concept-ancient-computation",
     "concept-calculus-of-variations",
     "concept-complex-number",
     "concept-complex-number-advanced",
@@ -24139,6 +24476,7 @@
     "person-stevin",
     "person-sylvester",
     "person-tartaglia",
+    "person-thales",
     "person-theon",
     "person-turing",
     "person-viete",
@@ -24171,6 +24509,7 @@
     "concept-analysis-rigor-advanced",
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
+    "concept-ancient-computation",
     "concept-calculus-of-variations",
     "concept-complex-number",
     "concept-complex-number-advanced",
@@ -24297,6 +24636,7 @@
     "person-stevin",
     "person-sylvester",
     "person-tartaglia",
+    "person-thales",
     "person-theon",
     "person-turing",
     "person-viete",
@@ -25158,6 +25498,39 @@
     "concept-analytic-geometry-advanced",
     "person-pappus"
    ],
+   "바빌로니아": [
+    "concept-ancient-computation",
+    "person-hipparchus"
+   ],
+   "이집트": [
+    "concept-ancient-computation"
+   ],
+   "60진법": [
+    "concept-ancient-computation"
+   ],
+   "제곱근": [
+    "concept-ancient-computation"
+   ],
+   "플림프턴 322": [
+    "concept-ancient-computation"
+   ],
+   "린드 파피루스": [
+    "concept-ancient-computation",
+    "concept-sequence-induction"
+   ],
+   "모스크바 파피루스": [
+    "concept-ancient-computation"
+   ],
+   "단위분수": [
+    "concept-ancient-computation"
+   ],
+   "피타고라스 정리": [
+    "concept-ancient-computation",
+    "person-bhaskara-ii"
+   ],
+   "기원전 18세기": [
+    "concept-ancient-computation"
+   ],
    "변분법": [
     "concept-calculus-of-variations",
     "person-johann-bernoulli",
@@ -25609,9 +25982,6 @@
    "등비수열": [
     "concept-sequence-induction"
    ],
-   "린드 파피루스": [
-    "concept-sequence-induction"
-   ],
    "마우롤리코": [
     "concept-sequence-induction"
    ],
@@ -26025,9 +26395,6 @@
    "영": [
     "person-bhaskara-ii",
     "person-brahmagupta"
-   ],
-   "피타고라스 정리": [
-    "person-bhaskara-ii"
    ],
    "펠 방정식": [
     "person-bhaskara-ii",
@@ -26560,9 +26927,6 @@
     "person-hipparchus",
     "person-ptolemy"
    ],
-   "바빌로니아": [
-    "person-hipparchus"
-   ],
    "기원전2세기": [
     "person-hipparchus"
    ],
@@ -26967,7 +27331,8 @@
     "person-pappus"
    ],
    "일식": [
-    "person-pappus"
+    "person-pappus",
+    "person-thales"
    ],
    "테온": [
     "person-pappus",
@@ -27137,6 +27502,30 @@
    ],
    "탄도학": [
     "person-tartaglia"
+   ],
+   "탈레스": [
+    "person-thales"
+   ],
+   "탈레스의 정리": [
+    "person-thales"
+   ],
+   "반원의 원주각": [
+    "person-thales"
+   ],
+   "닮음": [
+    "person-thales"
+   ],
+   "피라미드": [
+    "person-thales"
+   ],
+   "이오니아": [
+    "person-thales"
+   ],
+   "증명": [
+    "person-thales"
+   ],
+   "기원전 6세기": [
+    "person-thales"
    ],
    "알렉산드리아의 테온": [
     "person-theon"
@@ -27322,7 +27711,8 @@
     "concept-non-euclidean-geometry",
     "person-bolyai",
     "person-lobachevsky",
-    "person-saccheri"
+    "person-saccheri",
+    "person-thales"
    ],
    "person-descartes": [
     "concept-algebra-notation",
@@ -27512,6 +27902,18 @@
    ],
    "퐁슬레": [
     "concept-analytic-geometry-advanced"
+   ],
+   "person-ahmes": [
+    "concept-ancient-computation"
+   ],
+   "바빌로니아의 서기와 학생": [
+    "concept-ancient-computation"
+   ],
+   "아흐모세": [
+    "concept-ancient-computation"
+   ],
+   "이집트의 이름 모를 서기": [
+    "concept-ancient-computation"
    ],
    "person-euler": [
     "concept-calculus-of-variations",
@@ -27983,6 +28385,9 @@
     "person-cantor",
     "person-godel",
     "person-hilbert"
+   ],
+   "person-thales": [
+    "person-euclid"
    ],
    "person-germain": [
     "person-fermat",
@@ -28487,6 +28892,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-ancient-computation",
+     "제목": "바빌로니아와 이집트의 셈",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-trigonometry-advanced",
      "제목": "삼각법 (확장편)",
      "유형": "개념",
@@ -28563,6 +28974,12 @@
      "제목": "레기오몬타누스",
      "유형": "인물",
      "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-thales",
+     "제목": "탈레스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-qin-jiushao": [
@@ -29785,6 +30202,12 @@
      "제목": "니콜로 타르탈리아",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-thales",
+     "제목": "탈레스",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-theon",
@@ -35083,6 +35506,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "concept-ancient-computation",
+     "제목": "바빌로니아와 이집트의 셈",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-bhaskara-ii",
      "제목": "바스카라 2세",
      "유형": "인물",
@@ -35615,6 +36044,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-thales",
+     "제목": "탈레스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-theon",
      "제목": "알렉산드리아의 테온",
      "유형": "인물",
@@ -35757,6 +36192,12 @@
     {
      "슬러그": "concept-analytic-geometry-advanced",
      "제목": "해석기하 (확장편)",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-ancient-computation",
+     "제목": "바빌로니아와 이집트의 셈",
      "유형": "개념",
      "경로": "본문"
     },
@@ -36119,6 +36560,112 @@
     {
      "슬러그": "person-laplace",
      "제목": "피에르시몽 라플라스",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "concept-sequence-induction": [
+    {
+     "슬러그": "concept-ancient-computation",
+     "제목": "바빌로니아와 이집트의 셈",
+     "유형": "개념",
+     "경로": "후속개념"
+    },
+    {
+     "슬러그": "concept-logarithm",
+     "제목": "로그",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-matrix",
+     "제목": "행렬",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "concept-sets-propositions",
+     "제목": "집합과 명제",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "episode-bernoulli-tomb",
+     "제목": "베르누이의 묘비",
+     "유형": "일화",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-de-moivre",
+     "제목": "아브라암 드무아브르",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-de-morgan",
+     "제목": "오거스터스 드모르간",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-napier",
+     "제목": "존 네이피어",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pascal",
+     "제목": "블레즈 파스칼",
+     "유형": "인물",
+     "경로": "기여개념"
+    },
+    {
+     "슬러그": "person-poincare",
+     "제목": "앙리 푸앵카레",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-saint-vincent",
+     "제목": "그레고리우스 드 생뱅상",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-sylvester",
+     "제목": "제임스 조지프 실베스터",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-zhu-shijie",
+     "제목": "주세걸",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "person-thales": [
+    {
+     "슬러그": "concept-ancient-computation",
+     "제목": "바빌로니아와 이집트의 셈",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -36937,92 +37484,6 @@
      "경로": "본문"
     }
    ],
-   "concept-sequence-induction": [
-    {
-     "슬러그": "concept-logarithm",
-     "제목": "로그",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-matrix",
-     "제목": "행렬",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "concept-series",
-     "제목": "무한급수",
-     "유형": "개념",
-     "경로": "선행개념"
-    },
-    {
-     "슬러그": "concept-sets-propositions",
-     "제목": "집합과 명제",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "episode-bernoulli-tomb",
-     "제목": "베르누이의 묘비",
-     "유형": "일화",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-de-moivre",
-     "제목": "아브라암 드무아브르",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-de-morgan",
-     "제목": "오거스터스 드모르간",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-dedekind",
-     "제목": "리하르트 데데킨트",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-napier",
-     "제목": "존 네이피어",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-pascal",
-     "제목": "블레즈 파스칼",
-     "유형": "인물",
-     "경로": "기여개념"
-    },
-    {
-     "슬러그": "person-poincare",
-     "제목": "앙리 푸앵카레",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-saint-vincent",
-     "제목": "그레고리우스 드 생뱅상",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-sylvester",
-     "제목": "제임스 조지프 실베스터",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-zhu-shijie",
-     "제목": "주세걸",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "person-burgi": [
     {
      "슬러그": "concept-logarithm",
@@ -37421,6 +37882,20 @@
      "제목": "토마스 베이즈",
      "유형": "인물",
      "경로": "관련인물"
+    }
+   ],
+   "concept-ancient-computation": [
+    {
+     "슬러그": "concept-sequence-induction",
+     "제목": "수열과 수학적 귀납법",
+     "유형": "개념",
+     "경로": "선행개념"
+    },
+    {
+     "슬러그": "person-thales",
+     "제목": "탈레스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-de-morgan": [
@@ -38086,6 +38561,18 @@
   "해석기하 (확장편) 확장편": "concept-analytic-geometry-advanced",
   "해석기하 (확장편)확장편": "concept-analytic-geometry-advanced",
   "해석기하 확장편": "concept-analytic-geometry-advanced",
+  "60진법": "concept-ancient-computation",
+  "concept-ancient-computation": "concept-ancient-computation",
+  "개념_바빌로니아와_이집트의_셈": "concept-ancient-computation",
+  "단위분수": "concept-ancient-computation",
+  "린드 파피루스": "concept-ancient-computation",
+  "바빌로니아 수학": "concept-ancient-computation",
+  "바빌로니아와 이집트의 셈": "concept-ancient-computation",
+  "바빌로니아와 이집트의 셈 이해편": "concept-ancient-computation",
+  "바빌로니아와 이집트의 셈이해편": "concept-ancient-computation",
+  "이집트 수학": "concept-ancient-computation",
+  "점토판의 수학": "concept-ancient-computation",
+  "플림프턴 322": "concept-ancient-computation",
   "concept-calculus-of-variations": "concept-calculus-of-variations",
   "개념_변분법": "concept-calculus-of-variations",
   "등주문제": "concept-calculus-of-variations",
@@ -39265,6 +39752,13 @@
   "니콜로타르탈리아": "person-tartaglia",
   "인물_니콜로 타르탈리아": "person-tartaglia",
   "타르탈리아": "person-tartaglia",
+  "Thales": "person-thales",
+  "Thales of Miletus": "person-thales",
+  "person-thales": "person-thales",
+  "밀레토스의 탈레스": "person-thales",
+  "인물_탈레스": "person-thales",
+  "탈레스": "person-thales",
+  "탈레스의 정리": "person-thales",
   "Theon": "person-theon",
   "Theon of Alexandria": "person-theon",
   "person-theon": "person-theon",

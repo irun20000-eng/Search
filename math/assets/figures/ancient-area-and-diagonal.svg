@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="대각선 1.25를 한 변으로 하는 큰 정사각형 안에 두 변이 1과 0.75인 직각삼각형 네 개가 돌아가며 놓였다. 가운데 남은 작은 정사각형의 한 변은 두 변의 차 0.25다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+<polygon points="70.0,60.0 320.0,60.0 230.0,180.0" fill="#FBF3E4" stroke="#221E18" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="320.0,60.0 320.0,310.0 200.0,220.0" fill="#DCE7E8" stroke="#221E18" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="320.0,310.0 70.0,310.0 160.0,190.0" fill="#FBF3E4" stroke="#221E18" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="70.0,310.0 70.0,60.0 190.0,150.0" fill="#DCE7E8" stroke="#221E18" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="230.0,180.0 200.0,220.0 160.0,190.0 190.0,150.0" fill="#9C5A2C" stroke="#221E18" stroke-width="2" stroke-linejoin="round"/>
+  <text x="195.0" y="46.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">1.25</text>
+  <text x="370.0" y="120.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start" font-weight="600">큰 정사각형의 넓이 1.5625</text>
+  <text x="370.0" y="164.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#3F6B7D" text-anchor="start">삼각형 네 개의 넓이 1.5</text>
+  <text x="370.0" y="208.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">갈색 정사각형의 넓이 0.0625</text>
+  <text x="370.0" y="238.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start">한 변은 0.25</text>
+  <text x="195.0" y="350.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">삼각형의 두 변은 1과 0.75</text>
+</svg>

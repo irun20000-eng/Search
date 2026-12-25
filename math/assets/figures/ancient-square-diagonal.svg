@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" role="img" aria-label="정사각형에 두 대각선을 그었다. 왼쪽 위 변에 30, 가로 대각선 위에 1, 24, 51, 10, 그 아래에 42, 25, 35가 적혀 있다. 점토판의 숫자를 오늘의 숫자로 옮긴 그림이다.">
+  <rect width="680" height="430" fill="#FFFDF7"/>
+  <line x1="170.0" y1="212.0" x2="340.0" y2="42.0" stroke="#221E18" stroke-width="3"/>
+  <line x1="340.0" y1="42.0" x2="510.0" y2="212.0" stroke="#221E18" stroke-width="3"/>
+  <line x1="510.0" y1="212.0" x2="340.0" y2="382.0" stroke="#221E18" stroke-width="3"/>
+  <line x1="340.0" y1="382.0" x2="170.0" y2="212.0" stroke="#221E18" stroke-width="3"/>
+  <line x1="170.0" y1="212.0" x2="510.0" y2="212.0" stroke="#9C5A2C" stroke-width="2.6"/>
+  <line x1="340.0" y1="42.0" x2="340.0" y2="382.0" stroke="#221E18" stroke-width="2"/>
+  <text x="238.0" y="118.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="22" fill="#221E18" text-anchor="end" font-weight="600">30</text>
+  <rect x="268.0" y="174.0" width="144.0" height="30.0" fill="#FFFDF7" stroke="#FFFDF7" stroke-width="0"/>
+  <text x="340.0" y="197.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#9C5A2C" text-anchor="middle" font-weight="600">1, 24, 51, 10</text>
+  <rect x="276.0" y="222.0" width="128.0" height="30.0" fill="#FFFDF7" stroke="#FFFDF7" stroke-width="0"/>
+  <text x="340.0" y="244.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">42, 25, 35</text>
+  <text x="340.0" y="416.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#221E18" text-anchor="middle">점토판의 수를 오늘의 숫자로 옮긴 것</text>
+</svg>
