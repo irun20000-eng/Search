@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" role="img" aria-label="반원의 지름 양 끝과 원 위의 한 점을 이은 삼각형이다. 중심에서 그 점까지 반지름을 그어 이등변삼각형 두 개로 나누었다. 왼쪽의 두 밑각은 a, 오른쪽의 두 밑각은 b이고 위쪽 각은 a와 b를 더한 것이다.">
+  <rect width="680" height="390" fill="#FFFDF7"/>
+<path d="M 120 310 A 220 220 0 0 1 560 310" fill="none" stroke="#221E18" stroke-width="2.4"/>
+<polygon points="120.0,310.0 340.0,310.0 443.3,115.8" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon points="340.0,310.0 560.0,310.0 443.3,115.8" fill="#F3DFC8" stroke="#9C5A2C" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="120.0" y1="310.0" x2="560.0" y2="310.0" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="340.0" y1="310.0" x2="443.3" y2="115.8" stroke="#221E18" stroke-width="2.4"/>
+  <circle cx="340.0" cy="310.0" r="5.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="443.3" cy="115.8" r="6.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <text x="175.9" y="300.5" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#3F6B7D" text-anchor="middle" font-weight="600">a</text>
+  <text x="408.9" y="158.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#3F6B7D" text-anchor="middle" font-weight="600">a</text>
+  <text x="520.0" y="293.3" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#9C5A2C" text-anchor="middle" font-weight="600">b</text>
+  <text x="444.4" y="163.7" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#9C5A2C" text-anchor="middle" font-weight="600">b</text>
+  <text x="340.0" y="350.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">중심에서 세 점까지는 모두 반지름</text>
+</svg>

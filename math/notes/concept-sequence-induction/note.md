@@ -33,7 +33,7 @@
     인물: 데데킨트
     변화: "1888년 자연수의 구조를 세우며 귀납법 증명과 재귀적 정의를 정당화했다. 이듬해 페아노의 공리에 귀납법이 들어갔다."
     출처: 12
-선행개념: []
+선행개념: [concept-ancient-computation]
 후속개념: [concept-series]
 기여인물: [person-pascal, person-dedekind, person-de-morgan]
 이미지:

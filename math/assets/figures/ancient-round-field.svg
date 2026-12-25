@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="왼쪽에는 지름이 9인 원이 한 변 9의 모눈 정사각형 안에 있다. 오른쪽에는 지름에서 한 칸을 뺀 8로 만든 정사각형이 있고 넓이 64라고 적혀 있다.">
+  <rect width="680" height="400" fill="#FFFDF7"/>
+  <line x1="50.0" y1="60.0" x2="50.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="78.0" y1="60.0" x2="78.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="106.0" y1="60.0" x2="106.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="134.0" y1="60.0" x2="134.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="162.0" y1="60.0" x2="162.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="190.0" y1="60.0" x2="190.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="218.0" y1="60.0" x2="218.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="246.0" y1="60.0" x2="246.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="274.0" y1="60.0" x2="274.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="302.0" y1="60.0" x2="302.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="60.0" x2="302.0" y2="60.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="88.0" x2="302.0" y2="88.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="116.0" x2="302.0" y2="116.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="144.0" x2="302.0" y2="144.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="172.0" x2="302.0" y2="172.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="200.0" x2="302.0" y2="200.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="228.0" x2="302.0" y2="228.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="256.0" x2="302.0" y2="256.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="284.0" x2="302.0" y2="284.0" stroke="#6B6152" stroke-width="1"/>
+  <line x1="50.0" y1="312.0" x2="302.0" y2="312.0" stroke="#6B6152" stroke-width="1"/>
+<circle cx="176.0" cy="186.0" r="126.0" fill="#3F6B7D" fill-opacity="0.22" stroke="#3F6B7D" stroke-width="3"/>
+  <text x="176.0" y="44.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#3F6B7D" text-anchor="middle" font-weight="600">지름 9</text>
+  <rect x="390.0" y="88.0" width="224.0" height="224.0" fill="#F3DFC8" stroke="#9C5A2C" stroke-width="3"/>
+  <text x="502.0" y="74.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="middle" font-weight="600">9에서 1을 뺀 8</text>
+  <text x="502.0" y="206.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="22" fill="#221E18" text-anchor="middle" font-weight="600">8 × 8 = 64</text>
+  <text x="340.0" y="356.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">둥근 밭의 넓이를 오른쪽 정사각형의 넓이로 삼았다</text>
+</svg>
