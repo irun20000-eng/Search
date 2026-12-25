@@ -16,6 +16,7 @@
   사망: 1865
   출생지: 아일랜드 더블린
 기여개념: [concept-vector]
+관련인물: [person-de-morgan]
 이미지:
   - 파일: assets/figures/hamilton-three-or-four.svg
     출처: 직접 제작

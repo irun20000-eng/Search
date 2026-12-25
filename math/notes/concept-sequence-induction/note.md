@@ -35,7 +35,7 @@
     출처: 12
 선행개념: []
 후속개념: [concept-series]
-기여인물: [person-pascal, person-dedekind]
+기여인물: [person-pascal, person-dedekind, person-de-morgan]
 이미지:
   - 파일: assets/figures/induction-odd-sum.svg
     출처: 직접 제작

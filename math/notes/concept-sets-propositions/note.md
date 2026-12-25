@@ -43,7 +43,7 @@
     출처: 13
 선행개념: []
 후속개념: [concept-function]
-기여인물: [person-euler, person-cantor, person-dedekind]
+기여인물: [person-euler, person-cantor, person-dedekind, person-de-morgan, person-boole]
 이미지:
   - 파일: assets/figures/euler-venn-two-ways.svg
     출처: 직접 제작
