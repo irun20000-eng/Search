@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="한 변이 a+b인 똑같은 정사각형이 둘 있다. 왼쪽은 직각삼각형 네 개를 귀퉁이에 놓아 가운데에 한 변 c인 정사각형이 남는다. 오른쪽은 같은 삼각형 네 개를 둘씩 붙여 한 변 a와 한 변 b인 정사각형이 남는다.">
+  <rect width="680" height="400" fill="#FFFDF7"/>
+<polygon points="60.0,50.0 150.0,50.0 60.0,200.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="300.0,50.0 300.0,140.0 150.0,50.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="300.0,290.0 210.0,290.0 300.0,140.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60.0,290.0 60.0,200.0 210.0,290.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.0,50.0 300.0,140.0 210.0,290.0 60.0,200.0" fill="#F3DFC8" stroke="#9C5A2C" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="180.0" y="177.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="26" fill="#9C5A2C" text-anchor="middle" font-weight="600">c²</text>
+  <text x="105.0" y="38.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle">a</text>
+  <text x="225.0" y="38.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle">b</text>
+<polygon points="380.0,50.0 470.0,50.0 470.0,140.0 380.0,140.0" fill="#F3DFC8" stroke="#9C5A2C" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="470.0,140.0 620.0,140.0 620.0,290.0 470.0,290.0" fill="#F3DFC8" stroke="#9C5A2C" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="470.0,50.0 620.0,50.0 620.0,140.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="470.0,50.0 620.0,140.0 470.0,140.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="380.0,140.0 470.0,140.0 470.0,290.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="380.0,140.0 470.0,290.0 380.0,290.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2" stroke-linejoin="round"/>
+  <text x="425.0" y="103.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="24" fill="#9C5A2C" text-anchor="middle" font-weight="600">a²</text>
+  <text x="545.0" y="223.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="26" fill="#9C5A2C" text-anchor="middle" font-weight="600">b²</text>
+  <text x="425.0" y="38.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle">a</text>
+  <text x="545.0" y="38.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="18" fill="#221E18" text-anchor="middle">b</text>
+  <text x="340.0" y="350.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle">두 정사각형에서 똑같은 삼각형 네 개를 뺀 나머지</text>
+</svg>

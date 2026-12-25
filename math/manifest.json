@@ -229,7 +229,8 @@
    },
    "기여개념": [],
    "관련인물": [
-    "person-euclid"
+    "person-euclid",
+    "person-pythagoras"
    ],
    "이미지": [
     {
@@ -308,6 +309,126 @@
    ],
    "자수": 6907,
    "시각화": 5
+  },
+  {
+   "유형": "인물",
+   "제목": "피타고라스",
+   "슬러그": "person-pythagoras",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "피타고라스",
+    "사모스의 피타고라스",
+    "Pythagoras",
+    "Pythagoras of Samos",
+    "피타고라스 학파"
+   ],
+   "볼트파일명": "인물_피타고라스",
+   "세기": [
+    -6,
+    -5
+   ],
+   "분야": [
+    "산술",
+    "음악 이론",
+    "철학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "대수"
+   ],
+   "난이도": "표준",
+   "요약": "대장간의 망치 소리에서 음악의 비를 찾았다는 이야기는 누구나 확인할 수 있었고, 해 보면 틀린다. 망치와 줄을 직접 셈해 보고, 정리와 소, 물에 빠진 제자의 이야기가 언제부터 전해졌는지 거슬러 올라가, 수학자 피타고라스의 근거가 어디까지인지 가려 본다.",
+   "태그": [
+    "수학사",
+    "피타고라스",
+    "피타고라스 정리",
+    "피타고라스 학파",
+    "음정",
+    "비",
+    "제곱근",
+    "세제곱근",
+    "삼각수",
+    "무리수",
+    "히파소스",
+    "기원전 6세기"
+   ],
+   "생몰": {
+    "출생": -570,
+    "사망": -490,
+    "출생지": "사모스"
+   },
+   "기여개념": [],
+   "관련인물": [
+    "person-thales",
+    "person-nicomachus",
+    "person-zhao-shuang"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/pythagoras-hammers.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "망치의 무게 12, 9, 8, 6마다 막대가 둘씩 있다. 이야기가 말하는 소리의 높이는 1, 1.33, 1.5, 2배로 커진다. 세제곱근으로 셈한 실제 높이는 1, 1.10, 1.14, 1.26배로 조금만 커진다."
+    },
+    {
+     "파일": "assets/figures/pythagoras-two-squares.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "한 변이 a+b인 똑같은 정사각형이 둘 있다. 왼쪽은 직각삼각형 네 개를 귀퉁이에 놓아 가운데에 한 변 c인 정사각형이 남는다. 오른쪽은 같은 삼각형 네 개를 둘씩 붙여 한 변 a와 한 변 b인 정사각형이 남는다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "Stanford Encyclopedia of Philosophy, Pythagoras — 생애의 근거, 정리와 증명, 음정의 비, 테트락티스, 콩, 주무드와 한의 반론",
+     "URL": "https://plato.stanford.edu/entries/pythagoras/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Pythagoras of Samos — 첫 순수 수학자라는 평, 처음 증명했을지도 모른다는 말, 수의 성격, 프로클로스의 인용",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "디오게네스 라에르티오스, 『유명한 철학자들의 생애』 8권(힉스 영역) — 소를 바친 이야기, 모노코드, 콩, 강아지, 글을 남겼다는 주장",
+     "URL": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "Wikipedia, Pythagorean hammers — 망치 네 개의 무게, 세제곱근의 표, 줄에 단 추와 제곱근, 빈첸초 갈릴레이와 메르센의 반박",
+     "URL": "https://en.wikipedia.org/wiki/Pythagorean_hammers",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Hippasus — 물에 빠진 제자, 정십이면체와 무리수의 두 이야기, 이암블리코스의 엇갈린 전언",
+     "URL": "https://en.wikipedia.org/wiki/Hippasus",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Wikipedia, Pythagorean theorem — 두 정사각형의 재배열, 홀수에서 세 수를 만드는 규칙",
+     "URL": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "Wikipedia, Pythagorean tuning — 완전5도 열두 번과 옥타브 일곱 번의 차이, 피타고라스 콤마",
+     "URL": "https://en.wikipedia.org/wiki/Pythagorean_tuning",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-pythagoras/note.md",
+   "세기전체": [
+    -6,
+    -5
+   ],
+   "자수": 7444,
+   "시각화": 6
   },
   {
    "유형": "개념",
@@ -1144,6 +1265,9 @@
    },
    "기여개념": [
     "concept-conic-sections"
+   ],
+   "관련인물": [
+    "person-hypatia"
    ],
    "이미지": [
     {
@@ -2163,6 +2287,9 @@
    "기여개념": [
     "concept-trigonometry"
    ],
+   "관련인물": [
+    "person-hypatia"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/hipparchus-values-that-grew.svg",
@@ -2381,6 +2508,9 @@
     "사망": 120,
     "출생지": "로마 시리아 게라사"
    },
+   "관련인물": [
+    "person-pythagoras"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/nicomachus-five-rules-from-four.svg",
@@ -3440,6 +3570,9 @@
    "기여개념": [
     "concept-algebra-notation"
    ],
+   "관련인물": [
+    "person-hypatia"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/diophantus-84-exact-source-far.svg",
@@ -3712,7 +3845,9 @@
    },
    "기여개념": [],
    "관련일화": [],
-   "관련인물": [],
+   "관련인물": [
+    "person-pythagoras"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/zhao-shuang-xian-tu.svg",
@@ -3777,6 +3912,141 @@
    ],
    "자수": 13759,
    "시각화": 8
+  },
+  {
+   "유형": "인물",
+   "제목": "히파티아",
+   "슬러그": "person-hypatia",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "히파티아",
+    "알렉산드리아의 히파티아",
+    "Hypatia",
+    "Hypatia of Alexandria"
+   ],
+   "볼트파일명": "인물_히파티아",
+   "세기": [
+    4,
+    5
+   ],
+   "분야": [
+    "천문학",
+    "산술",
+    "기하학",
+    "철학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학1",
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "히파티아의 이름으로 온전히 전하는 수학책은 없다. 남은 것은 아버지가 책 제목에 적어 둔 한 줄과 제자의 편지다. 그 한 줄에 걸린 나눗셈을 60진법으로 직접 해 보고, 편지 속의 물 재는 관과 별 재는 원판을 셈해, 죽음의 이야기에 가려진 그의 일을 찾아본다.",
+   "태그": [
+    "수학사",
+    "히파티아",
+    "알렉산드리아",
+    "테온",
+    "알마게스트",
+    "디오판토스",
+    "60진법",
+    "나눗셈",
+    "입체사영",
+    "아스트롤라베",
+    "비중계",
+    "시네시오스",
+    "4세기",
+    "5세기"
+   ],
+   "생몰": {
+    "출생": 370,
+    "사망": 415,
+    "출생지": "알렉산드리아(난 해는 350년에서 370년 사이로 갈린다)"
+   },
+   "기여개념": [],
+   "관련인물": [
+    "person-theon",
+    "person-diophantus",
+    "person-apollonius",
+    "person-hipparchus"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/hypatia-hydroscope.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "굵기가 고른 관이 세 액체에 떠 있다. 밀도 1.2인 액체에서는 100, 밀도 1인 물에서는 120, 밀도 0.8인 액체에서는 150만큼 잠겼다. 액체가 묽을수록 깊이 잠긴다."
+    },
+    {
+     "파일": "assets/figures/hypatia-astrolabe-projection.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "하늘을 나타내는 원을 옆에서 본 그림이다. 아래쪽 끝 남극 S에서 북위 30도의 별을 바라보는 직선이 적도면과 한가운데에서 0.58 떨어진 곳에서 만난다. 남위 30도의 별은 공 바깥 1.73 떨어진 곳에 찍힌다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "Wikipedia, Hypatia — 『알마게스트』 3권의 편집과 표로 하는 나눗셈, 디오판토스 주석을 둘러싼 견해, 발명의 오해, 죽음, 도서관",
+     "URL": "https://en.wikipedia.org/wiki/Hypatia",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Hypatia of Alexandria — 수학 발전에 큰 기여를 한 첫 여성이라는 평, 독창적 연구의 증거가 없다는 말, 디킨의 평가",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "소크라테스 스콜라스티코스, 『교회사』 7권 15장(제노스 영역) — 강의와 몸가짐, 오레스테스와 키릴로스, 살해",
+     "URL": "https://www.newadvent.org/fathers/26017.htm",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "시네시오스, 편지 15(피츠제럴드 영역) — 물 재는 관을 만들어 달라는 부탁",
+     "URL": "https://www.livius.org/sources/content/synesius/synesius-letter-015/",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "시네시오스, 아스트롤라베에 대하여(피츠제럴드 영역) — 스승의 도움을 받아 고안했다는 말, 히파르코스와 구면을 옮기는 문제",
+     "URL": "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe/synesius-on-an-astrolabe-2/",
+     "유형": "1차"
+    },
+    {
+     "번호": 6,
+     "제목": "시네시오스, 편지 154(피츠제럴드 영역) — 책을 낼지 말지를 스승의 판단에 맡김",
+     "URL": "https://www.livius.org/sources/content/synesius/synesius-letter-154/",
+     "유형": "1차"
+    },
+    {
+     "번호": 7,
+     "제목": "시네시오스, 편지 16(피츠제럴드 영역) — 병상에서 구술한 작별의 말",
+     "URL": "https://www.livius.org/sources/content/synesius/synesius-letter-016/",
+     "유형": "1차"
+    },
+    {
+     "번호": 8,
+     "제목": "Wikipedia, Stereographic projection — 원을 원이나 직선으로 옮기는 성질, 프톨레마이오스의 책, 히파르코스에 대한 전언",
+     "URL": "https://en.wikipedia.org/wiki/Stereographic_projection",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Wikipedia, Hydrometer — 액체가 묽을수록 깊이 잠기는 원리, 히파티아 이전의 기록",
+     "URL": "https://en.wikipedia.org/wiki/Hydrometer",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-hypatia/note.md",
+   "세기전체": [
+    4,
+    5
+   ],
+   "자수": 7144,
+   "시각화": 6
   },
   {
    "유형": "인물",
@@ -3940,6 +4210,9 @@
     "사망": 405,
     "출생지": "알렉산드리아"
    },
+   "관련인물": [
+    "person-hypatia"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/theon-two-theons-one-edition.svg",
@@ -23145,7 +23418,11 @@
     "person-thales"
    ],
    "-6": [
+    "person-pythagoras",
     "person-thales"
+   ],
+   "-5": [
+    "person-pythagoras"
    ],
    "-4": [
     "concept-conic-sections"
@@ -23190,12 +23467,14 @@
    ],
    "4": [
     "concept-conic-sections",
+    "person-hypatia",
     "person-pappus",
     "person-theon"
    ],
    "5": [
     "concept-trigonometry-advanced",
     "person-aryabhata",
+    "person-hypatia",
     "person-zu-chongzhi"
    ],
    "6": [
@@ -23482,7 +23761,9 @@
     "person-choi-seok-jeong",
     "person-fibonacci",
     "person-hong-jeong-ha",
+    "person-hypatia",
     "person-nicomachus",
+    "person-pythagoras",
     "person-recorde",
     "person-zhu-shijie"
    ],
@@ -23541,6 +23822,7 @@
     "person-halley",
     "person-hipparchus",
     "person-huygens",
+    "person-hypatia",
     "person-kepler",
     "person-khayyam",
     "person-menelaus",
@@ -23727,6 +24009,7 @@
     "person-hilbert",
     "person-hong-jeong-ha",
     "person-huygens",
+    "person-hypatia",
     "person-kepler",
     "person-khayyam",
     "person-klein",
@@ -23957,7 +24240,9 @@
     "person-bolzano",
     "person-choi-seok-jeong",
     "person-descartes",
+    "person-hypatia",
     "person-leibniz",
+    "person-pythagoras",
     "person-thales"
    ],
    "로그": [
@@ -24049,7 +24334,8 @@
     "person-menelaus"
    ],
    "음악 이론": [
-    "person-nicomachus"
+    "person-nicomachus",
+    "person-pythagoras"
    ],
    "좌표": [
     "person-oresme"
@@ -24112,9 +24398,11 @@
     "person-eratosthenes",
     "person-euclid",
     "person-hong-jeong-ha",
+    "person-hypatia",
     "person-lambert",
     "person-lobachevsky",
     "person-nam-byeong-gil",
+    "person-pythagoras",
     "person-qin-jiushao",
     "person-saccheri",
     "person-thales"
@@ -24141,6 +24429,7 @@
     "person-germain",
     "person-hamilton",
     "person-hong-jeong-ha",
+    "person-hypatia",
     "person-khayyam",
     "person-nam-byeong-gil",
     "person-napier",
@@ -24194,6 +24483,7 @@
     "person-lobachevsky",
     "person-noether",
     "person-oresme",
+    "person-pythagoras",
     "person-saccheri",
     "person-sylvester",
     "person-thales",
@@ -24214,6 +24504,7 @@
     "person-euler",
     "person-gauss",
     "person-hamilton",
+    "person-hypatia",
     "person-kepler",
     "person-khayyam",
     "person-klein",
@@ -24262,6 +24553,7 @@
     "person-lobachevsky",
     "person-pitiscus",
     "person-ptolemy",
+    "person-pythagoras",
     "person-zhu-shijie"
    ],
    "확률과 통계": [
@@ -24436,6 +24728,7 @@
     "person-hipparchus",
     "person-hong-jeong-ha",
     "person-huygens",
+    "person-hypatia",
     "person-jacobi",
     "person-jakob-bernoulli",
     "person-johann-bernoulli",
@@ -24467,6 +24760,7 @@
     "person-pitiscus",
     "person-poincare",
     "person-ptolemy",
+    "person-pythagoras",
     "person-qin-jiushao",
     "person-recorde",
     "person-regiomontanus",
@@ -24597,6 +24891,7 @@
     "person-hilbert",
     "person-hipparchus",
     "person-hong-jeong-ha",
+    "person-hypatia",
     "person-jacobi",
     "person-johann-bernoulli",
     "person-kepler",
@@ -24627,6 +24922,7 @@
     "person-pitiscus",
     "person-poincare",
     "person-ptolemy",
+    "person-pythagoras",
     "person-qin-jiushao",
     "person-recorde",
     "person-regiomontanus",
@@ -25191,6 +25487,7 @@
    "알마게스트": [
     "century-2c",
     "person-hipparchus",
+    "person-hypatia",
     "person-ptolemy",
     "person-theon"
    ],
@@ -25242,7 +25539,8 @@
    "디오판토스": [
     "century-3c",
     "concept-algebra-notation",
-    "person-diophantus"
+    "person-diophantus",
+    "person-hypatia"
    ],
    "유휘": [
     "century-3c",
@@ -25267,7 +25565,8 @@
    "알렉산드리아": [
     "century-3c",
     "century-bc3",
-    "person-diophantus"
+    "person-diophantus",
+    "person-hypatia"
    ],
    "위나라": [
     "century-3c"
@@ -25311,7 +25610,8 @@
     "person-al-khwarizmi"
    ],
    "아스트롤라베": [
-    "century-9c"
+    "century-9c",
+    "person-hypatia"
    ],
    "기원전 2세기": [
     "century-bc2",
@@ -25506,10 +25806,12 @@
     "concept-ancient-computation"
    ],
    "60진법": [
-    "concept-ancient-computation"
+    "concept-ancient-computation",
+    "person-hypatia"
    ],
    "제곱근": [
-    "concept-ancient-computation"
+    "concept-ancient-computation",
+    "person-pythagoras"
    ],
    "플림프턴 322": [
     "concept-ancient-computation"
@@ -25526,7 +25828,8 @@
    ],
    "피타고라스 정리": [
     "concept-ancient-computation",
-    "person-bhaskara-ii"
+    "person-bhaskara-ii",
+    "person-pythagoras"
    ],
    "기원전 18세기": [
     "concept-ancient-computation"
@@ -26960,6 +27263,36 @@
    "하국주": [
     "person-hong-jeong-ha"
    ],
+   "히파티아": [
+    "person-hypatia",
+    "person-theon"
+   ],
+   "테온": [
+    "person-hypatia",
+    "person-pappus",
+    "person-theon"
+   ],
+   "나눗셈": [
+    "person-hypatia"
+   ],
+   "입체사영": [
+    "person-hypatia"
+   ],
+   "비중계": [
+    "person-hypatia"
+   ],
+   "시네시오스": [
+    "person-hypatia"
+   ],
+   "4세기": [
+    "person-hypatia",
+    "person-pappus",
+    "person-theon"
+   ],
+   "5세기": [
+    "person-hypatia",
+    "person-zu-chongzhi"
+   ],
    "세타함수": [
     "person-jacobi"
    ],
@@ -27102,7 +27435,8 @@
     "person-lagrange"
    ],
    "무리수": [
-    "person-lambert"
+    "person-lambert",
+    "person-pythagoras"
    ],
    "연분수": [
     "person-lambert"
@@ -27334,14 +27668,6 @@
     "person-pappus",
     "person-thales"
    ],
-   "테온": [
-    "person-pappus",
-    "person-theon"
-   ],
-   "4세기": [
-    "person-pappus",
-    "person-theon"
-   ],
    "파스칼의삼각형": [
     "person-pascal"
    ],
@@ -27393,6 +27719,31 @@
    ],
    "지리학": [
     "person-ptolemy"
+   ],
+   "피타고라스": [
+    "person-pythagoras"
+   ],
+   "피타고라스 학파": [
+    "person-pythagoras"
+   ],
+   "음정": [
+    "person-pythagoras"
+   ],
+   "비": [
+    "person-pythagoras"
+   ],
+   "세제곱근": [
+    "person-pythagoras"
+   ],
+   "삼각수": [
+    "person-pythagoras"
+   ],
+   "히파소스": [
+    "person-pythagoras"
+   ],
+   "기원전 6세기": [
+    "person-pythagoras",
+    "person-thales"
    ],
    "수서구장": [
     "person-qin-jiushao"
@@ -27524,13 +27875,7 @@
    "증명": [
     "person-thales"
    ],
-   "기원전 6세기": [
-    "person-thales"
-   ],
    "알렉산드리아의 테온": [
-    "person-theon"
-   ],
-   "히파티아": [
     "person-theon"
    ],
    "바티칸 사본": [
@@ -27687,15 +28032,13 @@
    ],
    "구의 부피": [
     "person-zu-chongzhi"
-   ],
-   "5세기": [
-    "person-zu-chongzhi"
    ]
   },
   "인물": {
    "person-diophantus": [
     "century-3c",
-    "concept-algebra-notation"
+    "concept-algebra-notation",
+    "person-hypatia"
    ],
    "person-al-khwarizmi": [
     "century-9c",
@@ -28009,7 +28352,8 @@
     "concept-complex-number-advanced"
    ],
    "person-apollonius": [
-    "concept-conic-sections"
+    "concept-conic-sections",
+    "person-hypatia"
    ],
    "person-kepler": [
     "concept-conic-sections"
@@ -28337,7 +28681,8 @@
     "concept-trigonometry-advanced"
    ],
    "person-hipparchus": [
-    "concept-trigonometry"
+    "concept-trigonometry",
+    "person-hypatia"
    ],
    "person-pitiscus": [
     "concept-trigonometry"
@@ -28381,13 +28726,20 @@
     "person-cauchy",
     "person-dedekind"
    ],
+   "person-hypatia": [
+    "person-apollonius",
+    "person-diophantus",
+    "person-hipparchus",
+    "person-theon"
+   ],
    "person-turing": [
     "person-cantor",
     "person-godel",
     "person-hilbert"
    ],
    "person-thales": [
-    "person-euclid"
+    "person-euclid",
+    "person-pythagoras"
    ],
    "person-germain": [
     "person-fermat",
@@ -28399,6 +28751,20 @@
    ],
    "person-kummer": [
     "person-germain"
+   ],
+   "person-theon": [
+    "person-hypatia"
+   ],
+   "person-pythagoras": [
+    "person-nicomachus",
+    "person-thales",
+    "person-zhao-shuang"
+   ],
+   "person-nicomachus": [
+    "person-pythagoras"
+   ],
+   "person-zhao-shuang": [
+    "person-pythagoras"
    ]
   },
   "역링크": {
@@ -35396,6 +35762,12 @@
      "제목": "키레네의 에라토스테네스",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "person-pappus": [
@@ -35518,6 +35890,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-zu-chongzhi",
      "제목": "조충지",
      "유형": "인물",
@@ -35600,6 +35978,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-hypatia",
+     "제목": "히파티아",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-menelaus",
      "제목": "알렉산드리아의 메넬라오스",
      "유형": "인물",
@@ -35650,6 +36034,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-hypatia",
+     "제목": "히파티아",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-ptolemy",
      "제목": "클라우디오스 프톨레마이오스",
      "유형": "인물",
@@ -35686,6 +36076,12 @@
      "제목": "피사의 레오나르도",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-hypatia",
+     "제목": "히파티아",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-jacobi",
@@ -35910,6 +36306,12 @@
      "제목": "에드먼드 핼리",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-hypatia",
+     "제목": "히파티아",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-khayyam",
@@ -36666,6 +37068,12 @@
     {
      "슬러그": "person-euclid",
      "제목": "유클리드",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
      "유형": "인물",
      "경로": "관련인물"
     }
@@ -37892,6 +38300,18 @@
      "경로": "선행개념"
     },
     {
+     "슬러그": "person-hypatia",
+     "제목": "히파티아",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-thales",
      "제목": "탈레스",
      "유형": "인물",
@@ -38174,6 +38594,32 @@
      "경로": "본문"
     }
    ],
+   "person-hypatia": [
+    {
+     "슬러그": "person-apollonius",
+     "제목": "페르가의 아폴로니오스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-diophantus",
+     "제목": "디오판토스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hipparchus",
+     "제목": "히파르코스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-theon",
+     "제목": "알렉산드리아의 테온",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
    "episode-bernoulli-tomb": [
     {
      "슬러그": "person-archimedes",
@@ -38420,6 +38866,26 @@
      "제목": "아이작 뉴턴",
      "유형": "인물",
      "경로": "관련일화"
+    }
+   ],
+   "person-pythagoras": [
+    {
+     "슬러그": "person-nicomachus",
+     "제목": "게라사의 니코마코스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-thales",
+     "제목": "탈레스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-zhao-shuang",
+     "제목": "조상",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ]
   }
@@ -39388,6 +39854,12 @@
   "하위헌스": "person-huygens",
   "하위헌스 원리": "person-huygens",
   "호이겐스": "person-huygens",
+  "Hypatia": "person-hypatia",
+  "Hypatia of Alexandria": "person-hypatia",
+  "person-hypatia": "person-hypatia",
+  "알렉산드리아의 히파티아": "person-hypatia",
+  "인물_히파티아": "person-hypatia",
+  "히파티아": "person-hypatia",
   "C. G. J. Jacobi": "person-jacobi",
   "Carl Gustav Jacob Jacobi": "person-jacobi",
   "Jacobi": "person-jacobi",
@@ -39669,6 +40141,13 @@
   "클라우디우스 프톨레마이오스": "person-ptolemy",
   "톨레미": "person-ptolemy",
   "프톨레마이오스": "person-ptolemy",
+  "Pythagoras": "person-pythagoras",
+  "Pythagoras of Samos": "person-pythagoras",
+  "person-pythagoras": "person-pythagoras",
+  "사모스의 피타고라스": "person-pythagoras",
+  "인물_피타고라스": "person-pythagoras",
+  "피타고라스": "person-pythagoras",
+  "피타고라스 학파": "person-pythagoras",
   "Ch'in Chiu-shao": "person-qin-jiushao",
   "Qin Jiushao": "person-qin-jiushao",
   "person-qin-jiushao": "person-qin-jiushao",

@@ -16,7 +16,7 @@
   사망: -547
   출생지: 밀레토스
 기여개념: []
-관련인물: [person-euclid]
+관련인물: [person-euclid, person-pythagoras]
 이미지:
   - 파일: assets/figures/thales-pyramid-shadow.svg
     출처: 직접 제작
