@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-label="하늘을 나타내는 원을 옆에서 본 그림이다. 아래쪽 끝 남극 S에서 북위 30도의 별을 바라보는 직선이 적도면과 한가운데에서 0.58 떨어진 곳에서 만난다. 남위 30도의 별은 공 바깥 1.73 떨어진 곳에 찍힌다.">
+  <rect width="680" height="440" fill="#FFFDF7"/>
+<circle cx="270" cy="210" r="140" fill="#DCE7E8" fill-opacity="0.45" stroke="#221E18" stroke-width="2.4"/>
+  <line x1="80.0" y1="210.0" x2="610.0" y2="210.0" stroke="#221E18" stroke-width="2"/>
+  <line x1="270.0" y1="70.0" x2="270.0" y2="350.0" stroke="#6B6152" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <line x1="270.0" y1="350.0" x2="391.2" y2="140.0" stroke="#9C5A2C" stroke-width="2.4"/>
+  <line x1="270.0" y1="350.0" x2="512.5" y2="210.0" stroke="#3F6B7D" stroke-width="2.4"/>
+  <circle cx="391.2" cy="140.0" r="6.0" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="1"/>
+  <circle cx="350.8" cy="210.0" r="6.0" fill="#FFFDF7" stroke="#9C5A2C" stroke-width="2.4"/>
+  <circle cx="391.2" cy="280.0" r="6.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="1"/>
+  <circle cx="512.5" cy="210.0" r="6.0" fill="#FFFDF7" stroke="#3F6B7D" stroke-width="2.4"/>
+  <circle cx="270.0" cy="350.0" r="6.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <circle cx="270.0" cy="210.0" r="4.0" fill="#221E18" stroke="#221E18" stroke-width="1"/>
+  <text x="270.0" y="380.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">남극 S, 눈의 자리</text>
+  <text x="270.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">북극</text>
+  <text x="405.2" y="134.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">북위 30°의 별</text>
+  <text x="336.8" y="196.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="end" font-weight="600">0.58</text>
+  <text x="514.5" y="194.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#3F6B7D" text-anchor="middle" font-weight="600">1.73</text>
+  <text x="407.2" y="304.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#3F6B7D" text-anchor="start" font-weight="600">남위 30°의 별</text>
+  <text x="84.0" y="198.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start">적도면</text>
+</svg>

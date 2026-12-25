@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="망치의 무게 12, 9, 8, 6마다 막대가 둘씩 있다. 이야기가 말하는 소리의 높이는 1, 1.33, 1.5, 2배로 커진다. 세제곱근으로 셈한 실제 높이는 1, 1.10, 1.14, 1.26배로 조금만 커진다.">
+  <rect width="680" height="420" fill="#FFFDF7"/>
+  <text x="60.0" y="40.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start">무게 12의 소리를 1이라 할 때</text>
+  <rect x="330.0" y="26.0" width="18.0" height="18.0" fill="#6B6152" stroke="#6B6152" stroke-width="0"/>
+  <text x="356.0" y="41.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="start">이야기</text>
+  <rect x="450.0" y="26.0" width="18.0" height="18.0" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0"/>
+  <text x="476.0" y="41.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="start" font-weight="600">실제 셈</text>
+  <line x1="50.0" y1="330.0" x2="640.0" y2="330.0" stroke="#221E18" stroke-width="2"/>
+  <rect x="80.0" y="220.0" width="42.0" height="110.0" fill="#6B6152" stroke="#6B6152" stroke-width="0"/>
+  <rect x="132.0" y="220.0" width="42.0" height="110.0" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0"/>
+  <text x="101.0" y="210.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">1</text>
+  <text x="153.0" y="210.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">1</text>
+  <text x="127.0" y="360.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">12파운드</text>
+  <rect x="225.0" y="183.3" width="42.0" height="146.7" fill="#6B6152" stroke="#6B6152" stroke-width="0"/>
+  <rect x="277.0" y="208.9" width="42.0" height="121.1" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0"/>
+  <text x="246.0" y="173.3" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">1.33</text>
+  <text x="298.0" y="198.9" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">1.10</text>
+  <text x="272.0" y="360.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">9파운드</text>
+  <rect x="370.0" y="165.0" width="42.0" height="165.0" fill="#6B6152" stroke="#6B6152" stroke-width="0"/>
+  <rect x="422.0" y="204.1" width="42.0" height="125.9" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0"/>
+  <text x="391.0" y="155.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">1.5</text>
+  <text x="443.0" y="194.1" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">1.14</text>
+  <text x="417.0" y="360.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">8파운드</text>
+  <rect x="515.0" y="110.0" width="42.0" height="220.0" fill="#6B6152" stroke="#6B6152" stroke-width="0"/>
+  <rect x="567.0" y="191.4" width="42.0" height="138.6" fill="#9C5A2C" stroke="#9C5A2C" stroke-width="0"/>
+  <text x="536.0" y="100.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">2</text>
+  <text x="588.0" y="181.4" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">1.26</text>
+  <text x="562.0" y="360.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">6파운드</text>
+  <text x="340.0" y="398.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="middle">무게가 절반이어도 소리는 1.26배 높아질 뿐이다</text>
+</svg>
