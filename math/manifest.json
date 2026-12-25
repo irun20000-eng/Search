@@ -427,8 +427,228 @@
     -6,
     -5
    ],
-   "자수": 7444,
+   "자수": 7448,
    "시각화": 6
+  },
+  {
+   "유형": "세기",
+   "제목": "기원전 5세기",
+   "슬러그": "century-bc5",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "기원전 5세기",
+    "기원전5세기",
+    "서기전 5세기",
+    "세 난제의 세기"
+   ],
+   "볼트파일명": "세기_기원전5세기",
+   "세기": [
+    -5
+   ],
+   "분야": [
+    "기하학",
+    "수론",
+    "천문학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "대수"
+   ],
+   "난이도": "개관",
+   "요약": "이 세기의 수학책은 한 권도 남지 않았다. 남은 것은 문제다. 원을 네모로 바꿀 수 있는가, 정육면체를 두 배로 만들 수 있는가, 정수의 비로 적히지 않는 길이를 어떻게 다루는가. 곡선으로 둘러싸인 달꼴의 넓이를 직접 구해 보며, 답보다 문제가 오래 산 백 년을 따라간다.",
+   "태그": [
+    "수학사",
+    "기원전 5세기",
+    "아테네",
+    "히포크라테스",
+    "달꼴",
+    "원적문제",
+    "배적문제",
+    "테오도로스",
+    "무리수",
+    "제논",
+    "안티폰",
+    "데모크리토스",
+    "메톤"
+   ],
+   "기여인물": [
+    "person-pythagoras"
+   ],
+   "연대": {
+    "시작": -500,
+    "끝": -401
+   },
+   "시대이슈": [
+    "페르시아와의 전쟁 뒤 아테네가 그리스 문화의 중심으로 떠오름",
+    "말과 지식을 가르치고 돈을 받는 교사들이 도시를 옮겨 다님",
+    "이오니아와 이탈리아 남쪽에서 자란 학문이 아테네로 모임",
+    "세기 끝의 펠로폰네소스 전쟁과 역병이 도시를 흔듦"
+   ],
+   "세계사사건": [
+    {
+     "연도": -480,
+     "사건": "살라미스 해전에서 그리스 연합 함대가 페르시아를 이김",
+     "수학과의연결": "이 무렵 아낙사고라스가 이오니아에서 아테네로 옮겨 온다"
+    },
+    {
+     "연도": -447,
+     "사건": "페리클레스의 주도로 파르테논 신전 공사 시작",
+     "수학과의연결": "히포크라테스가 아테네에 머문 때로 짐작되는 시기와 겹친다"
+    },
+    {
+     "연도": -432,
+     "사건": "메톤이 아테네의 달력에 19년 주기를 들여옴",
+     "수학과의연결": "해와 달의 주기를 정수의 비로 맞춘 일이다"
+    },
+    {
+     "연도": -431,
+     "사건": "아테네와 스파르타의 펠로폰네소스 전쟁 시작",
+     "수학과의연결": "테오도로스와 테아이테토스가 나오는 플라톤의 대화는 이 전쟁이 끝난 뒤, 소크라테스가 죽기 얼마 전의 아테네를 무대로 한다"
+    }
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/bc5-lives.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "기원전 500년부터 370년까지의 가로 띠 그림. 아낙사고라스, 제논, 오이노피데스, 안티폰, 히포크라테스, 테오도로스, 데모크리토스, 히피아스가 산 기간이 차례로 놓였다. 여덟 사람이 모두 겹치는 때는 기원전 460년에서 428년 사이다."
+    },
+    {
+     "파일": "assets/figures/bc5-lune.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "점 O에서 직각으로 뻗은 두 반지름 OA와 OB가 있다. A와 B를 잇는 큰 원의 호와, AB를 지름으로 하는 반원 사이에 초승달 모양의 달꼴이 끼어 있다. 달꼴과 삼각형 OAB의 넓이가 같다."
+    },
+    {
+     "파일": "assets/figures/bc5-polygons.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "같은 원의 안과 밖에 정다각형을 그린 그림 셋. 변이 4개, 8개, 16개로 늘면서 안팎 넓이의 틈이 2, 0.485, 0.121로 줄어든다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "MacTutor, Hippocrates of Chios: 돈을 잃고 기하를 가르친 이야기, 달꼴의 넓이, 비례중항으로 바꾼 배적문제, 처음 엮은 원론, 에우데모스와 심플리키오스",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Hippocrates/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "Wikipedia, Lune of Hippocrates: 달꼴 증명의 순서, 원의 비를 증명했는지에 대한 히스와 뮐러의 견해, 1882년 린데만, 작도되는 달꼴 다섯",
+     "URL": "https://en.wikipedia.org/wiki/Lune_of_Hippocrates",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "MacTutor, Squaring the circle: 감옥의 아낙사고라스(플루타르코스), 아리스토파네스의 희극 『새』, 원을 네모로 만드는 사람이라는 말",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Squaring_the_circle/",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor, Doubling the cube: 델로스의 신탁과 플라톤의 나이 문제, 두 비례중항, 1837년 방첼",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Doubling_the_cube/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "MacTutor, Antiphon the Sophist: 변을 두 배씩 늘리는 다각형, 심플리키오스와 히스와 커퍼드의 다른 읽기, 몇 사람이었나",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Antiphon/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, Bryson of Heraclea: 안팎의 다각형, 알렉산드로스와 테미스티오스의 다른 전언",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Bryson/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "플라톤, 『테아이테토스』(조윗 영역): 3과 5에서 17까지의 제곱근, 정사각형 수와 직사각형 수",
+     "URL": "https://www.gutenberg.org/cache/epub/1726/pg1726.txt",
+     "유형": "1차"
+    },
+    {
+     "번호": 8,
+     "제목": "MacTutor, Theodorus of Cyrene: 2의 제곱근이 빠진 까닭, 번갈아 빼기라는 초이텐의 추측",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Theodorus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Stanford Encyclopedia of Philosophy, Zeno’s Paradoxes: 파르메니데스를 지키려는 논증, 이분과 아킬레스, 유한한 합을 보이는 일의 어려움",
+     "URL": "https://plato.stanford.edu/entries/paradox-zeno/",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "MacTutor, Zeno of Elea: 마흔 개의 역설이 든 책, 아테네 방문에 대한 의심",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Zeno_of_Elea/",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "MacTutor, Democritus of Abdera: 원뿔과 각뿔의 3분의 1, 자른 원뿔의 물음, 사라진 책들",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Democritus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "Wikipedia, Metonic cycle: 19년과 235달, 6940일, 기원전 432년",
+     "URL": "https://en.wikipedia.org/wiki/Metonic_cycle",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "MacTutor, Oenopides of Chios: 59년의 큰 해, 황도의 기울기, 자와 컴퍼스라는 제한에 대한 히스의 추측",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Oenopides/",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "MacTutor, Anaxagoras of Clazomenae: 아테네로 옮긴 때, 해와 달에 대한 말로 갇힌 일, 일식과 월식의 까닭",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Anaxagoras/",
+     "유형": "2차"
+    },
+    {
+     "번호": 15,
+     "제목": "MacTutor, Hippias of Elis: 각을 나누는 곡선, 돈을 받는 강의, 그 곡선이 그의 것인지에 대한 의심",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Hippias/",
+     "유형": "2차"
+    },
+    {
+     "번호": 16,
+     "제목": "Wikipedia, Greek mathematics: 이른 글이 모두 사라졌다는 말, 기원전 4세기 중엽부터의 전언, 5세기 후반의 첫 자취",
+     "URL": "https://en.wikipedia.org/wiki/Greek_mathematics",
+     "유형": "2차"
+    },
+    {
+     "번호": 17,
+     "제목": "Wikipedia, 5th century BC: 살라미스 해전, 파르테논, 펠로폰네소스 전쟁의 해",
+     "URL": "https://en.wikipedia.org/wiki/5th_century_BC",
+     "유형": "2차"
+    },
+    {
+     "번호": 18,
+     "제목": "Wikipedia, Shulba Sutras: 바우다야나 경의 연대와 대각선 규칙",
+     "URL": "https://en.wikipedia.org/wiki/Shulba_Sutras",
+     "유형": "2차"
+    },
+    {
+     "번호": 19,
+     "제목": "Wikipedia, Counting rods: 전국시대 무덤에서 나온 산가지",
+     "URL": "https://en.wikipedia.org/wiki/Counting_rods",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/century-bc5/note.md",
+   "세기전체": [
+    -5
+   ],
+   "자수": 9151,
+   "시각화": 8
   },
   {
    "유형": "개념",
@@ -23422,6 +23642,7 @@
     "person-thales"
    ],
    "-5": [
+    "century-bc5",
     "person-pythagoras"
    ],
    "-4": [
@@ -23802,6 +24023,7 @@
     "century-9c",
     "century-bc2",
     "century-bc3",
+    "century-bc5",
     "concept-trigonometry",
     "episode-huygens-anagram",
     "person-al-kashi",
@@ -23982,6 +24204,7 @@
     "century-3c",
     "century-bc2",
     "century-bc3",
+    "century-bc5",
     "concept-algebra-notation-advanced",
     "concept-analytic-geometry",
     "concept-analytic-geometry-advanced",
@@ -24033,6 +24256,7 @@
     "century-16c",
     "century-9c",
     "century-bc3",
+    "century-bc5",
     "person-bhaskara-ii",
     "person-brahmagupta",
     "person-euclid",
@@ -24386,6 +24610,7 @@
   },
   "교과": {
    "중등수학": [
+    "century-bc5",
     "concept-algebra-notation",
     "concept-ancient-computation",
     "concept-non-euclidean-geometry",
@@ -24406,6 +24631,56 @@
     "person-qin-jiushao",
     "person-saccheri",
     "person-thales"
+   ],
+   "공통수학2": [
+    "century-bc5",
+    "concept-analytic-geometry",
+    "concept-non-euclidean-geometry",
+    "concept-sets-propositions",
+    "person-beltrami",
+    "person-bolyai",
+    "person-boole",
+    "person-cantor",
+    "person-de-morgan",
+    "person-descartes",
+    "person-euclid",
+    "person-galileo",
+    "person-klein",
+    "person-lambert",
+    "person-liu-hui",
+    "person-lobachevsky",
+    "person-noether",
+    "person-oresme",
+    "person-pythagoras",
+    "person-saccheri",
+    "person-sylvester",
+    "person-thales",
+    "person-turing",
+    "person-zhao-shuang"
+   ],
+   "대수": [
+    "century-bc5",
+    "concept-logarithm",
+    "concept-logarithm-advanced",
+    "concept-sequence-induction",
+    "concept-trigonometry",
+    "concept-trigonometry-advanced",
+    "person-aryabhata",
+    "person-beltrami",
+    "person-bolyai",
+    "person-de-morgan",
+    "person-fibonacci",
+    "person-galois",
+    "person-germain",
+    "person-hipparchus",
+    "person-hong-jeong-ha",
+    "person-lambert",
+    "person-legendre",
+    "person-lobachevsky",
+    "person-pitiscus",
+    "person-ptolemy",
+    "person-pythagoras",
+    "person-zhu-shijie"
    ],
    "공통수학1": [
     "concept-algebra-notation",
@@ -24465,31 +24740,6 @@
     "person-noether",
     "person-weierstrass"
    ],
-   "공통수학2": [
-    "concept-analytic-geometry",
-    "concept-non-euclidean-geometry",
-    "concept-sets-propositions",
-    "person-beltrami",
-    "person-bolyai",
-    "person-boole",
-    "person-cantor",
-    "person-de-morgan",
-    "person-descartes",
-    "person-euclid",
-    "person-galileo",
-    "person-klein",
-    "person-lambert",
-    "person-liu-hui",
-    "person-lobachevsky",
-    "person-noether",
-    "person-oresme",
-    "person-pythagoras",
-    "person-saccheri",
-    "person-sylvester",
-    "person-thales",
-    "person-turing",
-    "person-zhao-shuang"
-   ],
    "기하": [
     "concept-analytic-geometry-advanced",
     "concept-conic-sections",
@@ -24532,29 +24782,6 @@
     "person-lagrange",
     "person-napier",
     "person-riemann"
-   ],
-   "대수": [
-    "concept-logarithm",
-    "concept-logarithm-advanced",
-    "concept-sequence-induction",
-    "concept-trigonometry",
-    "concept-trigonometry-advanced",
-    "person-aryabhata",
-    "person-beltrami",
-    "person-bolyai",
-    "person-de-morgan",
-    "person-fibonacci",
-    "person-galois",
-    "person-germain",
-    "person-hipparchus",
-    "person-hong-jeong-ha",
-    "person-lambert",
-    "person-legendre",
-    "person-lobachevsky",
-    "person-pitiscus",
-    "person-ptolemy",
-    "person-pythagoras",
-    "person-zhu-shijie"
    ],
    "확률과 통계": [
     "concept-normal-distribution",
@@ -24622,7 +24849,8 @@
     "century-3c",
     "century-9c",
     "century-bc2",
-    "century-bc3"
+    "century-bc3",
+    "century-bc5"
    ],
    "개념": [
     "concept-algebra-notation",
@@ -24797,6 +25025,7 @@
     "century-9c",
     "century-bc2",
     "century-bc3",
+    "century-bc5",
     "concept-algebra-notation",
     "concept-algebra-notation-advanced",
     "concept-analysis-rigor",
@@ -25691,6 +25920,45 @@
    "소진법": [
     "century-bc3",
     "person-archimedes"
+   ],
+   "기원전 5세기": [
+    "century-bc5"
+   ],
+   "아테네": [
+    "century-bc5"
+   ],
+   "히포크라테스": [
+    "century-bc5"
+   ],
+   "달꼴": [
+    "century-bc5"
+   ],
+   "원적문제": [
+    "century-bc5",
+    "person-saint-vincent"
+   ],
+   "배적문제": [
+    "century-bc5"
+   ],
+   "테오도로스": [
+    "century-bc5"
+   ],
+   "무리수": [
+    "century-bc5",
+    "person-lambert",
+    "person-pythagoras"
+   ],
+   "제논": [
+    "century-bc5"
+   ],
+   "안티폰": [
+    "century-bc5"
+   ],
+   "데모크리토스": [
+    "century-bc5"
+   ],
+   "메톤": [
+    "century-bc5"
    ],
    "기호법": [
     "concept-algebra-notation",
@@ -27434,10 +27702,6 @@
    "에콜폴리테크니크": [
     "person-lagrange"
    ],
-   "무리수": [
-    "person-lambert",
-    "person-pythagoras"
-   ],
    "연분수": [
     "person-lambert"
    ],
@@ -27809,9 +28073,6 @@
     "person-saccheri",
     "person-saint-vincent"
    ],
-   "원적문제": [
-    "person-saint-vincent"
-   ],
    "기하급수": [
     "person-saint-vincent"
    ],
@@ -28056,6 +28317,12 @@
     "person-lobachevsky",
     "person-saccheri",
     "person-thales"
+   ],
+   "person-pythagoras": [
+    "century-bc5",
+    "person-nicomachus",
+    "person-thales",
+    "person-zhao-shuang"
    ],
    "person-descartes": [
     "concept-algebra-notation",
@@ -28754,11 +29021,6 @@
    ],
    "person-theon": [
     "person-hypatia"
-   ],
-   "person-pythagoras": [
-    "person-nicomachus",
-    "person-thales",
-    "person-zhao-shuang"
    ],
    "person-nicomachus": [
     "person-pythagoras"
@@ -30668,6 +30930,12 @@
      "제목": "기원전 3세기",
      "유형": "세기",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
+     "유형": "세기",
+     "경로": "본문"
     },
     {
      "슬러그": "concept-conic-sections",
@@ -33022,6 +33290,12 @@
     {
      "슬러그": "century-bc3",
      "제목": "기원전 3세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
      "유형": "세기",
      "경로": "본문"
     },
@@ -36128,6 +36402,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-al-khwarizmi",
      "제목": "알콰리즈미",
      "유형": "인물",
@@ -36516,6 +36796,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-analytic-geometry",
      "제목": "해석기하",
      "유형": "개념",
@@ -36556,6 +36842,58 @@
      "제목": "존 월리스",
      "유형": "인물",
      "경로": "기여개념"
+    }
+   ],
+   "person-pythagoras": [
+    {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
+     "유형": "세기",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-nicomachus",
+     "제목": "게라사의 니코마코스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-thales",
+     "제목": "탈레스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-zhao-shuang",
+     "제목": "조상",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-thales": [
+    {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-ancient-computation",
+     "제목": "바빌로니아와 이집트의 셈",
+     "유형": "개념",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-euclid",
+     "제목": "유클리드",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
+     "유형": "인물",
+     "경로": "관련인물"
     }
    ],
    "concept-algebra-notation-advanced": [
@@ -37056,26 +37394,6 @@
      "제목": "주세걸",
      "유형": "인물",
      "경로": "본문"
-    }
-   ],
-   "person-thales": [
-    {
-     "슬러그": "concept-ancient-computation",
-     "제목": "바빌로니아와 이집트의 셈",
-     "유형": "개념",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-euclid",
-     "제목": "유클리드",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-pythagoras",
-     "제목": "피타고라스",
-     "유형": "인물",
-     "경로": "관련인물"
     }
    ],
    "person-jakob-bernoulli": [
@@ -38868,24 +39186,12 @@
      "경로": "관련일화"
     }
    ],
-   "person-pythagoras": [
+   "century-bc5": [
     {
-     "슬러그": "person-nicomachus",
-     "제목": "게라사의 니코마코스",
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
      "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-thales",
-     "제목": "탈레스",
-     "유형": "인물",
-     "경로": "관련인물"
-    },
-    {
-     "슬러그": "person-zhao-shuang",
-     "제목": "조상",
-     "유형": "인물",
-     "경로": "관련인물"
+     "경로": "본문"
     }
    ]
   }
@@ -38962,6 +39268,12 @@
   "세기_기원전3세기": "century-bc3",
   "알렉산드리아의 세기": "century-bc3",
   "헬레니즘 수학": "century-bc3",
+  "century-bc5": "century-bc5",
+  "기원전 5세기": "century-bc5",
+  "기원전5세기": "century-bc5",
+  "서기전 5세기": "century-bc5",
+  "세 난제의 세기": "century-bc5",
+  "세기_기원전5세기": "century-bc5",
   "concept-algebra-notation": "concept-algebra-notation",
   "개념_대수 기호법": "concept-algebra-notation",
   "기호법": "concept-algebra-notation",

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-label="기원전 500년부터 370년까지의 가로 띠 그림. 아낙사고라스, 제논, 오이노피데스, 안티폰, 히포크라테스, 테오도로스, 데모크리토스, 히피아스가 산 기간이 차례로 놓였다. 여덟 사람이 모두 겹치는 때는 기원전 460년에서 428년 사이다.">
+  <rect width="680" height="440" fill="#FFFDF7"/>
+  <rect x="310.0" y="66.0" width="120.0" height="318.0" fill="#F0E0CA" stroke="#F0E0CA" stroke-width="0"/>
+  <text x="370.0" y="54.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#9C5A2C" text-anchor="middle" font-weight="600">모두 겹치는 때</text>
+  <line x1="160.0" y1="66.0" x2="160.0" y2="388.0" stroke="#6B6152" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="160.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">500</text>
+  <line x1="272.5" y1="66.0" x2="272.5" y2="388.0" stroke="#6B6152" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="272.5" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">470</text>
+  <line x1="385.0" y1="66.0" x2="385.0" y2="388.0" stroke="#6B6152" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="385.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">440</text>
+  <line x1="497.5" y1="66.0" x2="497.5" y2="388.0" stroke="#6B6152" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="497.5" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">410</text>
+  <line x1="610.0" y1="66.0" x2="610.0" y2="388.0" stroke="#6B6152" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="610.0" y="410.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">380</text>
+  <text x="146.0" y="96.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">아낙사고라스</text>
+  <rect x="163.8" y="81.0" width="266.2" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="134.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">제논</text>
+  <rect x="197.5" y="119.0" width="243.8" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="172.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">오이노피데스</text>
+  <rect x="197.5" y="157.0" width="262.5" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="210.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">안티폰</text>
+  <rect x="235.0" y="195.0" width="258.8" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="248.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">히포크라테스</text>
+  <rect x="272.5" y="233.0" width="225.0" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="286.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">테오도로스</text>
+  <rect x="291.2" y="271.0" width="251.2" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="324.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">데모크리토스</text>
+  <rect x="310.0" y="309.0" width="337.5" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="146.0" y="362.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">히피아스</text>
+  <rect x="310.0" y="347.0" width="225.0" height="20.0" fill="#3F6B7D" stroke="#3F6B7D" stroke-width="0"/>
+  <text x="385.0" y="432.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="15" fill="#6B6152" text-anchor="middle">기원전 (해는 모두 무렵)</text>
+</svg>
