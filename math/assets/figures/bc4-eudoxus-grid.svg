@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-label="가로는 n, 세로는 m인 격자. m 곱하기 루트 2가 n보다 큰 칸과 작은 칸이 계단 모양 경계로 갈리고, 같은 칸은 없다. 5행 7열은 큰 쪽에 든다.">
+  <rect width="680" height="380" fill="#FFFDF7"/>
+  <text x="302.0" y="28.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">n</text>
+  <text x="48.0" y="182.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">m</text>
+  <text x="134.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">1</text>
+  <text x="182.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">2</text>
+  <text x="230.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">3</text>
+  <text x="278.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">4</text>
+  <text x="326.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">5</text>
+  <text x="374.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">6</text>
+  <text x="422.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">7</text>
+  <text x="470.0" y="56.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="middle">8</text>
+  <text x="94.0" y="94.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="end">1</text>
+  <rect x="110.0" y="66.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="158.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="206.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="254.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="302.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="350.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="398.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="446.0" y="66.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <text x="94.0" y="138.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="end">2</text>
+  <rect x="110.0" y="110.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="158.0" y="110.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="206.0" y="110.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="254.0" y="110.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="302.0" y="110.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="350.0" y="110.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="398.0" y="110.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="446.0" y="110.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <text x="94.0" y="182.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="end">3</text>
+  <rect x="110.0" y="154.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="158.0" y="154.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="206.0" y="154.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="254.0" y="154.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="302.0" y="154.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="350.0" y="154.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="398.0" y="154.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="446.0" y="154.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <text x="94.0" y="226.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="end">4</text>
+  <rect x="110.0" y="198.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="158.0" y="198.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="206.0" y="198.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="254.0" y="198.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="302.0" y="198.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="350.0" y="198.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="398.0" y="198.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="446.0" y="198.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <text x="94.0" y="270.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#6B6152" text-anchor="end">5</text>
+  <rect x="110.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="158.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="206.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="254.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="302.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="350.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="398.0" y="242.0" width="48.0" height="44.0" fill="#E3B98F" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="446.0" y="242.0" width="48.0" height="44.0" fill="#DCE7E8" stroke="#FFFDF7" stroke-width="2"/>
+  <rect x="400.0" y="244.0" width="44.0" height="40.0" fill="none" stroke="#221E18" stroke-width="2.6"/>
+  <rect x="520.0" y="100.0" width="22.0" height="22.0" fill="#E3B98F" stroke="#E3B98F" stroke-width="0"/>
+  <text x="552.0" y="117.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start">m√2 &gt; n</text>
+  <rect x="520.0" y="144.0" width="22.0" height="22.0" fill="#DCE7E8" stroke="#DCE7E8" stroke-width="0"/>
+  <text x="552.0" y="161.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="start">m√2 &lt; n</text>
+  <text x="520.0" y="206.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="start" font-weight="600">같은 칸은</text>
+  <text x="520.0" y="230.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="start" font-weight="600">하나도 없다</text>
+  <text x="302.0" y="322.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle">테두리 칸: 5√2는 7보다 크다</text>
+  <text x="302.0" y="350.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle">1.4라면 이 칸이 「같다」가 된다</text>
+</svg>

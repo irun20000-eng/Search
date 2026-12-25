@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="넓이 4인 네모를 두 배로 만들려는 세 번의 시도. 한 변이 4이면 넓이 16, 한 변이 3이면 넓이 9다. 네모 네 개를 붙이고 저마다 대각선을 그으면 가운데에 넓이 8인 기운 네모가 선다.">
+  <rect width="680" height="330" fill="#FFFDF7"/>
+  <rect x="40.0" y="62.0" width="168.0" height="168.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2.4"/>
+  <rect x="40.0" y="146.0" width="84.0" height="84.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2.4"/>
+  <text x="82.0" y="195.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">4</text>
+  <text x="124.0" y="268.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle">한 변 4</text>
+  <text x="124.0" y="296.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">넓이 16</text>
+  <rect x="262.0" y="104.0" width="126.0" height="126.0" fill="#F0E0CA" stroke="#9C5A2C" stroke-width="2.4"/>
+  <rect x="262.0" y="146.0" width="84.0" height="84.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2.4"/>
+  <text x="304.0" y="195.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="20" fill="#3F6B7D" text-anchor="middle" font-weight="600">4</text>
+  <text x="325.0" y="268.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle">한 변 3</text>
+  <text x="325.0" y="296.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#221E18" text-anchor="middle" font-weight="600">넓이 9</text>
+  <rect x="470.0" y="62.0" width="168.0" height="168.0" fill="#FFFDF7" stroke="#6B6152" stroke-width="1.6"/>
+  <rect x="470.0" y="146.0" width="84.0" height="84.0" fill="#DCE7E8" stroke="#3F6B7D" stroke-width="2.4"/>
+<polygon points="554.0,230.0 638.0,146.0 554.0,62.0 470.0,146.0" fill="#E3B98F" stroke="#9C5A2C" stroke-width="2.8" stroke-linejoin="round" fill-opacity="0.65"/>
+  <line x1="554.0" y1="62.0" x2="554.0" y2="230.0" stroke="#6B6152" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="470.0" y1="146.0" x2="638.0" y2="146.0" stroke="#6B6152" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="554.0" y="268.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle">대각선</text>
+  <text x="554.0" y="296.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="19" fill="#9C5A2C" text-anchor="middle" font-weight="600">넓이 8</text>
+</svg>

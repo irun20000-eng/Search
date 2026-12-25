@@ -651,6 +651,266 @@
    "시각화": 8
   },
   {
+   "유형": "세기",
+   "제목": "기원전 4세기",
+   "슬러그": "century-bc4",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "기원전 4세기",
+    "기원전4세기",
+    "서기전 4세기",
+    "에우독소스",
+    "메나이크모스",
+    "아카데메이아의 세기"
+   ],
+   "볼트파일명": "세기_기원전4세기",
+   "세기": [
+    -4
+   ],
+   "분야": [
+    "기하학",
+    "수론",
+    "천문학",
+    "논리학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "대수",
+    "기하"
+   ],
+   "난이도": "개관",
+   "요약": "앞 세기가 남긴 문제에 규칙을 세운 백 년이다. 정수의 비로 적히지 않는 길이의 비를 견주는 법, 끝없이 나누지 않고도 넓이를 못박는 법, 증명이 어디서 시작해야 하는지. 정육면체를 두 배로 만들려다 원뿔을 자른 곡선도 만났다. 세기 끝에는 온전히 남은 가장 오래된 그리스 수학책으로 여겨지는 책이 나온다.",
+   "태그": [
+    "수학사",
+    "기원전 4세기",
+    "아카데메이아",
+    "플라톤",
+    "에우독소스",
+    "비례론",
+    "소진법",
+    "아르키타스",
+    "테아이테토스",
+    "메나이크모스",
+    "원뿔곡선",
+    "정다면체",
+    "아리스토텔레스",
+    "에우데모스",
+    "산표"
+   ],
+   "기여인물": [],
+   "연대": {
+    "시작": -400,
+    "끝": -301
+   },
+   "시대이슈": [
+    "전쟁에서 진 아테네가 힘은 잃었지만 학교의 도시가 됨",
+    "플라톤의 아카데메이아처럼 오래 모여 묻는 자리가 생김",
+    "알렉산드로스의 정복으로 그리스와 이집트와 서아시아가 이어짐",
+    "중국은 전국시대로, 나라마다 셈과 기록을 맡은 사람이 필요해짐"
+   ],
+   "세계사사건": [
+    {
+     "연도": -399,
+     "사건": "아테네 법정이 소크라테스에게 사형을 선고함",
+     "수학과의연결": "테아이테토스가 무리수 이야기를 하는 플라톤의 대화가 이 해를 배경으로 삼는다"
+    },
+    {
+     "연도": -387,
+     "사건": "플라톤이 아테네에 아카데메이아를 엶(이 무렵)",
+     "수학과의연결": "에우독소스가 찾아오고 아리스토텔레스가 스무 해를 머문다"
+    },
+    {
+     "연도": -331,
+     "사건": "가우가멜라 전투에서 알렉산드로스가 페르시아를 꺾음",
+     "수학과의연결": "바빌로니아까지 한 사람의 손에 들어가 두 셈 전통이 이웃이 된다(이 노트의 읽기)"
+    },
+    {
+     "연도": -323,
+     "사건": "알렉산드로스가 바빌론에서 죽고 제국이 나뉨",
+     "수학과의연결": "다음 세기 수학의 무대가 될 이집트의 새 왕조가 이 분열에서 나온다(이 노트의 읽기)"
+    }
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/bc4-double-square.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "넓이 4인 네모를 두 배로 만들려는 세 번의 시도. 한 변이 4이면 넓이 16, 한 변이 3이면 넓이 9다. 네모 네 개를 붙이고 저마다 대각선을 그으면 가운데에 넓이 8인 기운 네모가 선다."
+    },
+    {
+     "파일": "assets/figures/bc4-eudoxus-grid.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "가로는 n, 세로는 m인 격자. m 곱하기 루트 2가 n보다 큰 칸과 작은 칸이 계단 모양 경계로 갈리고, 같은 칸은 없다. 5행 7열은 큰 쪽에 든다."
+    },
+    {
+     "파일": "assets/figures/bc4-menaechmus.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "포물선 두 개가 원점과 또 한 점에서 만난다. 하나는 y가 x의 제곱이고 하나는 y의 제곱이 x의 두 배다. 만나는 점의 x는 약 1.26, y는 약 1.59다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "플라톤, 『메논』(조윗 영역): 네모를 두 배로 만드는 소년, 네 발과 세 발과 대각선",
+     "URL": "https://www.gutenberg.org/cache/epub/1643/pg1643.txt",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Eudoxus of Cnidus: 피레우스에서 걸어 다닌 학생, 비의 정의, 넓이와 부피의 증명, 스물일곱 개의 천구",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Wikipedia, Eudoxus of Cnidus: 408~355에서 390~340으로 바뀐 생몰, 하루 두 번 걸은 아테네 길, 비는 수가 아니라 관계였다는 설명",
+     "URL": "https://en.wikipedia.org/wiki/Eudoxus_of_Cnidus",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor, Theaetetus of Athens: 399년의 대화, 정팔면체와 정이십면체, 원론 10권과 13권, 369년의 전투",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Theaetetus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Stanford Encyclopedia of Philosophy, Archytas: 두 배 정육면체의 첫 풀이, 델로스 이야기의 근거, 음정의 비를 반으로 나눌 수 없다는 증명, 생몰의 폭",
+     "URL": "https://plato.stanford.edu/entries/archytas/",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "MacTutor, Archytas of Tarentum: 일곱 해의 사령관, 플라톤을 구한 편지, 원론 8권",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Archytas/",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "MacTutor, Menaechmus: 두 곡선의 만남, 에우토키오스의 전언, 기하에는 모두에게 한 길뿐이라는 일화",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Menaechmus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 8,
+     "제목": "Wikipedia, Doubling the cube: 플라톤의 꾸중(플루타르코스)과 쓸모없이 추상적이었다는 다른 판, 1837년 방첼",
+     "URL": "https://en.wikipedia.org/wiki/Doubling_the_cube",
+     "유형": "2차"
+    },
+    {
+     "번호": 9,
+     "제목": "Wikipedia, Platonic solid: 『티마이오스』의 원소, 다섯뿐이라는 증명과 테아이테토스",
+     "URL": "https://en.wikipedia.org/wiki/Platonic_solid",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Wikipedia, Concentric spheres: 천구의 개수, 칼리포스와 아리스토텔레스의 덧붙임",
+     "URL": "https://en.wikipedia.org/wiki/Concentric_spheres",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "Stanford Encyclopedia of Philosophy, Aristotle and Mathematics: 증명 없이 받아들이는 출발점, 점으로 이루어지지 않은 선, 무한",
+     "URL": "https://plato.stanford.edu/entries/aristotle-mathematics/",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "Wikipedia, Square root of 2: 아리스토텔레스의 홀수와 짝수 대목",
+     "URL": "https://en.wikipedia.org/wiki/Square_root_of_2",
+     "유형": "2차"
+    },
+    {
+     "번호": 13,
+     "제목": "MacTutor, Eudemus of Rhodes: 산술과 기하와 천문학의 역사, 세 저작",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Eudemus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "MacTutor, Autolycus of Pitane: 남아 있는 가장 이른 책, 유클리드와의 앞뒤 다툼, 정리를 적는 순서",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Autolycus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 15,
+     "제목": "Wikipedia, Autolycus of Pitane: 온전히 남은 가장 오래된 그리스 수학책이라는 평",
+     "URL": "https://en.wikipedia.org/wiki/Autolycus_of_Pitane",
+     "유형": "2차"
+    },
+    {
+     "번호": 16,
+     "제목": "MacTutor, Dinostratus: 사분곡선으로 원을 네모로, 스포로스의 반론",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Dinostratus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 17,
+     "제목": "칭화대학 죽간 『산표』의 구조와 쓰임(중국과학기술사 학술지): 스물한 매, 361칸, 90에서 2분의 1까지",
+     "URL": "https://www.sciengine.com/CAHST/doi/10.3724/SP.J.1461.2017.01001",
+     "유형": "2차"
+    },
+    {
+     "번호": 18,
+     "제목": "Wikipedia, Tsinghua Bamboo Slips: 기원전 305년 앞뒤 30년, 도굴되어 팔린 내력",
+     "URL": "https://en.wikipedia.org/wiki/Tsinghua_Bamboo_Slips",
+     "유형": "2차"
+    },
+    {
+     "번호": 19,
+     "제목": "Theoretical Knowledge in the Mohist Canon: 묵가의 원과 중심과 끝점의 정의",
+     "URL": "https://library.oapen.org/bitstream/id/405d7b57-7bcf-4936-8e2d-50e167c41591/978-3-031-08797-4.pdf",
+     "유형": "2차"
+    },
+    {
+     "번호": 20,
+     "제목": "Stanford Encyclopedia of Philosophy, Mohist Canons: 엮은 때를 기원전 4세기 말에서 3세기 중엽으로 봄, 공리 체계가 없음",
+     "URL": "https://plato.stanford.edu/entries/mohist-canons/",
+     "유형": "2차"
+    },
+    {
+     "번호": 21,
+     "제목": "Ossendrijver, Ancient Babylonian astronomers calculated Jupiter’s position from the area under a time-velocity graph, Science(2016) 초록: 기원전 350년에서 50년 사이의 점토판 넷",
+     "URL": "https://www.science.org/doi/10.1126/science.aad8085",
+     "유형": "1차"
+    },
+    {
+     "번호": 22,
+     "제목": "Wikipedia, 4th century BC: 소크라테스의 재판, 아카데메이아, 가우가멜라, 알렉산드로스의 죽음",
+     "URL": "https://en.wikipedia.org/wiki/4th_century_BC",
+     "유형": "2차"
+    },
+    {
+     "번호": 23,
+     "제목": "Wikipedia, Platonic Academy: 기원전 387년 무렵의 시작, 아리스토텔레스의 스무 해",
+     "URL": "https://en.wikipedia.org/wiki/Platonic_Academy",
+     "유형": "2차"
+    },
+    {
+     "번호": 24,
+     "제목": "Wikipedia, Method of exhaustion: 원론 12권의 여섯 명제, 아르키메데스의 쓰임",
+     "URL": "https://en.wikipedia.org/wiki/Method_of_exhaustion",
+     "유형": "2차"
+    },
+    {
+     "번호": 25,
+     "제목": "MacTutor, Plato: 스스로 큰 발견은 없었으나 증명과 정확한 정의를 고집했다는 평, 기원전 347년의 죽음",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Plato/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/century-bc4/note.md",
+   "세기전체": [
+    -4
+   ],
+   "자수": 9852,
+   "시각화": 9
+  },
+  {
    "유형": "개념",
    "제목": "이차곡선",
    "슬러그": "concept-conic-sections",
@@ -817,7 +1077,7 @@
     17,
     19
    ],
-   "자수": 8148,
+   "자수": 8152,
    "시각화": 7
   },
   {
@@ -1027,7 +1287,7 @@
    "세기전체": [
     -3
    ],
-   "자수": 9342,
+   "자수": 9346,
    "시각화": 7
   },
   {
@@ -23646,6 +23906,7 @@
     "person-pythagoras"
    ],
    "-4": [
+    "century-bc4",
     "concept-conic-sections"
    ],
    "-3": [
@@ -24023,6 +24284,7 @@
     "century-9c",
     "century-bc2",
     "century-bc3",
+    "century-bc4",
     "century-bc5",
     "concept-trigonometry",
     "episode-huygens-anagram",
@@ -24204,6 +24466,7 @@
     "century-3c",
     "century-bc2",
     "century-bc3",
+    "century-bc4",
     "century-bc5",
     "concept-algebra-notation-advanced",
     "concept-analytic-geometry",
@@ -24256,6 +24519,7 @@
     "century-16c",
     "century-9c",
     "century-bc3",
+    "century-bc4",
     "century-bc5",
     "person-bhaskara-ii",
     "person-brahmagupta",
@@ -24361,6 +24625,7 @@
    ],
    "논리학": [
     "century-20c",
+    "century-bc4",
     "concept-sets-propositions",
     "episode-koenigsberg-1930",
     "person-bolzano",
@@ -24610,6 +24875,7 @@
   },
   "교과": {
    "중등수학": [
+    "century-bc4",
     "century-bc5",
     "concept-algebra-notation",
     "concept-ancient-computation",
@@ -24633,6 +24899,7 @@
     "person-thales"
    ],
    "공통수학2": [
+    "century-bc4",
     "century-bc5",
     "concept-analytic-geometry",
     "concept-non-euclidean-geometry",
@@ -24659,6 +24926,7 @@
     "person-zhao-shuang"
    ],
    "대수": [
+    "century-bc4",
     "century-bc5",
     "concept-logarithm",
     "concept-logarithm-advanced",
@@ -24681,6 +24949,35 @@
     "person-ptolemy",
     "person-pythagoras",
     "person-zhu-shijie"
+   ],
+   "기하": [
+    "century-bc4",
+    "concept-analytic-geometry-advanced",
+    "concept-conic-sections",
+    "concept-non-euclidean-geometry",
+    "concept-vector",
+    "person-al-kashi",
+    "person-apollonius",
+    "person-beltrami",
+    "person-bolyai",
+    "person-copernicus",
+    "person-de-moivre",
+    "person-euler",
+    "person-gauss",
+    "person-hamilton",
+    "person-hypatia",
+    "person-kepler",
+    "person-khayyam",
+    "person-klein",
+    "person-lambert",
+    "person-lobachevsky",
+    "person-menelaus",
+    "person-nam-byeong-gil",
+    "person-pappus",
+    "person-poincare",
+    "person-riemann",
+    "person-saccheri",
+    "person-theon"
    ],
    "공통수학1": [
     "concept-algebra-notation",
@@ -24739,34 +25036,6 @@
     "person-newton",
     "person-noether",
     "person-weierstrass"
-   ],
-   "기하": [
-    "concept-analytic-geometry-advanced",
-    "concept-conic-sections",
-    "concept-non-euclidean-geometry",
-    "concept-vector",
-    "person-al-kashi",
-    "person-apollonius",
-    "person-beltrami",
-    "person-bolyai",
-    "person-copernicus",
-    "person-de-moivre",
-    "person-euler",
-    "person-gauss",
-    "person-hamilton",
-    "person-hypatia",
-    "person-kepler",
-    "person-khayyam",
-    "person-klein",
-    "person-lambert",
-    "person-lobachevsky",
-    "person-menelaus",
-    "person-nam-byeong-gil",
-    "person-pappus",
-    "person-poincare",
-    "person-riemann",
-    "person-saccheri",
-    "person-theon"
    ],
    "미적분Ⅱ": [
     "concept-fundamental-theorem",
@@ -24850,6 +25119,7 @@
     "century-9c",
     "century-bc2",
     "century-bc3",
+    "century-bc4",
     "century-bc5"
    ],
    "개념": [
@@ -25025,6 +25295,7 @@
     "century-9c",
     "century-bc2",
     "century-bc3",
+    "century-bc4",
     "century-bc5",
     "concept-algebra-notation",
     "concept-algebra-notation-advanced",
@@ -25913,13 +26184,52 @@
    ],
    "원뿔곡선": [
     "century-bc3",
+    "century-bc4",
     "concept-conic-sections",
     "person-halley",
     "person-khayyam"
    ],
    "소진법": [
     "century-bc3",
+    "century-bc4",
     "person-archimedes"
+   ],
+   "기원전 4세기": [
+    "century-bc4"
+   ],
+   "아카데메이아": [
+    "century-bc4"
+   ],
+   "플라톤": [
+    "century-bc4"
+   ],
+   "에우독소스": [
+    "century-bc4"
+   ],
+   "비례론": [
+    "century-bc4"
+   ],
+   "아르키타스": [
+    "century-bc4"
+   ],
+   "테아이테토스": [
+    "century-bc4"
+   ],
+   "메나이크모스": [
+    "century-bc4",
+    "concept-conic-sections"
+   ],
+   "정다면체": [
+    "century-bc4"
+   ],
+   "아리스토텔레스": [
+    "century-bc4"
+   ],
+   "에우데모스": [
+    "century-bc4"
+   ],
+   "산표": [
+    "century-bc4"
    ],
    "기원전 5세기": [
     "century-bc5"
@@ -26175,9 +26485,6 @@
     "concept-conic-sections"
    ],
    "준선": [
-    "concept-conic-sections"
-   ],
-   "메나이크모스": [
     "concept-conic-sections"
    ],
    "당들랭": [
@@ -28635,7 +28942,7 @@
    "당들랭": [
     "concept-conic-sections"
    ],
-   "메나이크모스": [
+   "century-bc4": [
     "concept-conic-sections"
    ],
    "person-fourier": [
@@ -30930,6 +31237,12 @@
      "제목": "기원전 3세기",
      "유형": "세기",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
     },
     {
      "슬러그": "century-bc5",
@@ -33294,6 +33607,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "century-bc5",
      "제목": "기원전 5세기",
      "유형": "세기",
@@ -34898,6 +35217,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-analysis-rigor",
      "제목": "해석학의 엄밀화",
      "유형": "개념",
@@ -35744,6 +36069,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "concept-integration",
      "제목": "적분법",
      "유형": "개념",
@@ -36402,6 +36733,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
      "슬러그": "century-bc5",
      "제목": "기원전 5세기",
      "유형": "세기",
@@ -36788,10 +37125,30 @@
      "경로": "본문"
     }
    ],
+   "century-bc4": [
+    {
+     "슬러그": "century-bc3",
+     "제목": "기원전 3세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-conic-sections",
+     "제목": "이차곡선",
+     "유형": "개념",
+     "경로": "본문"
+    }
+   ],
    "concept-conic-sections": [
     {
      "슬러그": "century-bc3",
      "제목": "기원전 3세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
      "유형": "세기",
      "경로": "본문"
     },
@@ -36842,6 +37199,58 @@
      "제목": "존 월리스",
      "유형": "인물",
      "경로": "기여개념"
+    }
+   ],
+   "person-oresme": [
+    {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "concept-series",
+     "제목": "무한급수",
+     "유형": "개념",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-al-tusi",
+     "제목": "나시르 알딘 알투시",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-copernicus",
+     "제목": "니콜라우스 코페르니쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-galileo",
+     "제목": "갈릴레오 갈릴레이",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-madhava",
+     "제목": "상가마그라마의 마다바",
+     "유형": "인물",
+     "경로": "본문"
+    }
+   ],
+   "century-bc5": [
+    {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "person-pythagoras": [
@@ -38712,38 +39121,6 @@
      "경로": "본문"
     }
    ],
-   "person-oresme": [
-    {
-     "슬러그": "concept-series",
-     "제목": "무한급수",
-     "유형": "개념",
-     "경로": "기여인물"
-    },
-    {
-     "슬러그": "person-al-tusi",
-     "제목": "나시르 알딘 알투시",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-copernicus",
-     "제목": "니콜라우스 코페르니쿠스",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-galileo",
-     "제목": "갈릴레오 갈릴레이",
-     "유형": "인물",
-     "경로": "본문"
-    },
-    {
-     "슬러그": "person-madhava",
-     "제목": "상가마그라마의 마다바",
-     "유형": "인물",
-     "경로": "본문"
-    }
-   ],
    "person-abel": [
     {
      "슬러그": "concept-series-advanced",
@@ -39185,14 +39562,6 @@
      "유형": "인물",
      "경로": "관련일화"
     }
-   ],
-   "century-bc5": [
-    {
-     "슬러그": "person-pythagoras",
-     "제목": "피타고라스",
-     "유형": "인물",
-     "경로": "본문"
-    }
    ]
   }
  },
@@ -39268,6 +39637,14 @@
   "세기_기원전3세기": "century-bc3",
   "알렉산드리아의 세기": "century-bc3",
   "헬레니즘 수학": "century-bc3",
+  "century-bc4": "century-bc4",
+  "기원전 4세기": "century-bc4",
+  "기원전4세기": "century-bc4",
+  "메나이크모스": "century-bc4",
+  "서기전 4세기": "century-bc4",
+  "세기_기원전4세기": "century-bc4",
+  "아카데메이아의 세기": "century-bc4",
+  "에우독소스": "century-bc4",
   "century-bc5": "century-bc5",
   "기원전 5세기": "century-bc5",
   "기원전5세기": "century-bc5",
