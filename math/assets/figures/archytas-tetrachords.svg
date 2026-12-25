@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-label="완전4도 하나를 세 음정으로 나눈 막대 넷. 피타고라스식 온음계는 9:8, 9:8, 256:243이고, 아르키타스의 온음계는 9:8, 8:7, 28:27, 반음계는 32:27, 243:224, 28:27, 딴이름음계는 5:4, 36:35, 28:27이다. 네 막대의 길이가 같다.">
+  <rect width="680" height="350" fill="#FFFDF7"/>
+  <text x="162.0" y="55.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="end">피타고라스식</text>
+  <text x="162.0" y="76.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="16" fill="#221E18" text-anchor="end">온음계</text>
+  <rect x="176.0" y="40.0" width="192.4" height="40.0" fill="#DCE7E8" stroke="#221E18" stroke-width="1.6"/>
+  <text x="272.2" y="66.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">9:8</text>
+  <rect x="368.4" y="40.0" width="192.4" height="40.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.6"/>
+  <text x="464.6" y="66.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">9:8</text>
+  <rect x="560.9" y="40.0" width="85.1" height="40.0" fill="#E3B98F" stroke="#221E18" stroke-width="1.6"/>
+  <text x="603.4" y="66.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">256:243</text>
+  <text x="162.0" y="132.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">온음계</text>
+  <rect x="176.0" y="106.0" width="192.4" height="40.0" fill="#DCE7E8" stroke="#221E18" stroke-width="1.6"/>
+  <text x="272.2" y="132.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">9:8</text>
+  <rect x="368.4" y="106.0" width="218.2" height="40.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.6"/>
+  <text x="477.5" y="132.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">8:7</text>
+  <rect x="586.6" y="106.0" width="59.4" height="40.0" fill="#E3B98F" stroke="#221E18" stroke-width="1.6"/>
+  <text x="616.3" y="163.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle">28:27</text>
+  <text x="162.0" y="198.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">반음계</text>
+  <rect x="176.0" y="172.0" width="277.6" height="40.0" fill="#DCE7E8" stroke="#221E18" stroke-width="1.6"/>
+  <text x="314.8" y="198.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">32:27</text>
+  <rect x="453.6" y="172.0" width="133.0" height="40.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.6"/>
+  <text x="520.1" y="198.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">243:224</text>
+  <rect x="586.6" y="172.0" width="59.4" height="40.0" fill="#E3B98F" stroke="#221E18" stroke-width="1.6"/>
+  <text x="616.3" y="229.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle">28:27</text>
+  <text x="162.0" y="264.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="end">딴이름음계</text>
+  <rect x="176.0" y="238.0" width="364.6" height="40.0" fill="#DCE7E8" stroke="#221E18" stroke-width="1.6"/>
+  <text x="358.3" y="264.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#221E18" text-anchor="middle" font-weight="600">5:4</text>
+  <rect x="540.6" y="238.0" width="46.0" height="40.0" fill="#F0E0CA" stroke="#221E18" stroke-width="1.6"/>
+  <text x="563.6" y="295.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle">36:35</text>
+  <rect x="586.6" y="238.0" width="59.4" height="40.0" fill="#E3B98F" stroke="#221E18" stroke-width="1.6"/>
+  <text x="616.3" y="295.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="13" fill="#221E18" text-anchor="middle">28:27</text>
+  <text x="411.0" y="330.0" font-family="EB Garamond, Georgia, 'Noto Serif KR', 'Noto Serif CJK KR', NanumMyeongjo, Batang, AppleMyungjo, serif" font-size="17" fill="#9C5A2C" text-anchor="middle" font-weight="600">네 막대 모두 완전4도, 4:3</text>
+</svg>

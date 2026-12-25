@@ -362,7 +362,8 @@
    "관련인물": [
     "person-thales",
     "person-nicomachus",
-    "person-zhao-shuang"
+    "person-zhao-shuang",
+    "person-archytas"
    ],
    "이미지": [
     {
@@ -427,7 +428,7 @@
     -6,
     -5
    ],
-   "자수": 7448,
+   "자수": 7452,
    "시각화": 6
   },
   {
@@ -647,7 +648,7 @@
    "세기전체": [
     -5
    ],
-   "자수": 9151,
+   "자수": 9155,
    "시각화": 8
   },
   {
@@ -659,7 +660,6 @@
     "기원전 4세기",
     "기원전4세기",
     "서기전 4세기",
-    "에우독소스",
     "메나이크모스",
     "아카데메이아의 세기"
    ],
@@ -698,7 +698,10 @@
     "에우데모스",
     "산표"
    ],
-   "기여인물": [],
+   "기여인물": [
+    "person-eudoxus",
+    "person-archytas"
+   ],
    "연대": {
     "시작": -400,
     "끝": -301
@@ -907,7 +910,7 @@
    "세기전체": [
     -4
    ],
-   "자수": 9983,
+   "자수": 9991,
    "시각화": 9
   },
   {
@@ -1079,6 +1082,290 @@
    ],
    "자수": 8152,
    "시각화": 7
+  },
+  {
+   "유형": "인물",
+   "제목": "아르키타스",
+   "슬러그": "person-archytas",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "아르키타스",
+    "타렌툼의 아르키타스",
+    "Archytas",
+    "Archytas of Tarentum"
+   ],
+   "볼트파일명": "인물_아르키타스",
+   "세기": [
+    -4
+   ],
+   "분야": [
+    "기하학",
+    "음악 이론",
+    "역학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "대수",
+    "기하"
+   ],
+   "난이도": "표준",
+   "요약": "한 번도 지지 않은 장군이 음정의 비를 셈하고 정육면체를 두 배로 만들었다. 반으로 나눌 수 없는 온음, 악사들의 조율을 그대로 적은 이상한 분수, 직각삼각형을 겹쳐 얻는 세제곱근, 우주의 끝에서 지팡이를 내미는 물음을 직접 셈하고 따라가 본다.",
+   "태그": [
+    "수학사",
+    "아르키타스",
+    "타렌툼",
+    "피타고라스 학파",
+    "비례중항",
+    "조화평균",
+    "음계",
+    "테트라코드",
+    "두 배 정육면체",
+    "세제곱근",
+    "사고실험",
+    "기원전 4세기"
+   ],
+   "생몰": {
+    "출생": -428,
+    "사망": -350,
+    "출생지": "타렌툼"
+   },
+   "기여개념": [],
+   "관련인물": [
+    "person-eudoxus",
+    "person-pythagoras",
+    "person-eratosthenes"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/archytas-tetrachords.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "완전4도 하나를 세 음정으로 나눈 막대 넷. 피타고라스식 온음계는 9:8, 9:8, 256:243이고, 아르키타스의 온음계는 9:8, 8:7, 28:27, 반음계는 32:27, 243:224, 28:27, 딴이름음계는 5:4, 36:35, 28:27이다. 네 막대의 길이가 같다."
+    },
+    {
+     "파일": "assets/figures/archytas-right-triangles.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "한 꼭짓점에서 벌어진 두 반직선 사이에 수선을 세 번 내려 닮은 직각삼각형을 겹친 그림. 꼭짓점까지의 길이가 2, 약 1.59, 약 1.26, 1로 줄어든다. 벌어진 각은 약 37.5도다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "Stanford Encyclopedia of Philosophy, Archytas: 생애와 남은 조각글, 배적문제, 음정과 음계, 네 학문, 나무 비둘기, 우주의 끝, 뒷날의 평가",
+     "URL": "https://plato.stanford.edu/entries/archytas/",
+     "유형": "2차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Archytas of Tarentum: 조화평균이라는 이름, 정치와 셈에 대한 조각글, 배우는 법",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Archytas/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "디오게네스 라에르티오스, 『유명한 철학자들의 생애』 8권(힉스 영역): 일곱 번의 장군, 같은 이름의 네 사람, 플라톤과 주고받았다는 편지",
+     "URL": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII",
+     "유형": "1차"
+    },
+    {
+     "번호": 4,
+     "제목": "MacTutor, Doubling the cube: 에우토키오스가 옮긴 풀이의 원문, 세 겉면의 식",
+     "URL": "https://mathshistory.st-andrews.ac.uk/HistTopics/Doubling_the_cube/",
+     "유형": "2차"
+    },
+    {
+     "번호": 5,
+     "제목": "Wikipedia, Archytas: 겔리우스와 파보리누스가 전하는 나무 비둘기",
+     "URL": "https://en.wikipedia.org/wiki/Archytas",
+     "유형": "2차"
+    },
+    {
+     "번호": 6,
+     "제목": "Wikipedia, Tetrachord: 네 음으로 된 틀과 세 갈래",
+     "URL": "https://en.wikipedia.org/wiki/Tetrachord",
+     "유형": "2차"
+    },
+    {
+     "번호": 7,
+     "제목": "Stanford Encyclopedia of Philosophy, Pythagoras: 확실한 첫 수학자로서의 아르키타스",
+     "URL": "https://plato.stanford.edu/entries/pythagoras/",
+     "유형": "2차"
+    }
+   ],
+   "path": "notes/person-archytas/note.md",
+   "세기전체": [
+    -4
+   ],
+   "자수": 7163,
+   "시각화": 6
+  },
+  {
+   "유형": "인물",
+   "제목": "에우독소스",
+   "슬러그": "person-eudoxus",
+   "날짜": "2026-12-25",
+   "별칭": [
+    "에우독소스",
+    "크니도스의 에우독소스",
+    "Eudoxus",
+    "Eudoxus of Cnidus"
+   ],
+   "볼트파일명": "인물_에우독소스",
+   "세기": [
+    -4
+   ],
+   "분야": [
+    "기하학",
+    "천문학"
+   ],
+   "교과": [
+    "중등수학",
+    "공통수학2",
+    "대수",
+    "미적분1",
+    "미적분2"
+   ],
+   "난이도": "표준",
+   "요약": "책은 한 권도 남지 않았는데 생각은 『원론』 안에 살아 있다고 여겨지는 사람. 길이를 수로 적지 않고도 넓이의 비를 말하는 법, 각뿔이 3분의 1인 까닭, 공만 굴려 행성을 뒤로 보내는 법을 직접 셈해 보고, 그 모형이 화성 앞에서 막히는 자리까지 따라간다.",
+   "태그": [
+    "수학사",
+    "에우독소스",
+    "크니도스",
+    "비례론",
+    "소진법",
+    "귀류법",
+    "등비급수",
+    "각뿔",
+    "동심천구",
+    "역행",
+    "기원전 4세기"
+   ],
+   "생몰": {
+    "출생": -390,
+    "사망": -340,
+    "출생지": "크니도스"
+   },
+   "기여개념": [],
+   "관련인물": [
+    "person-archytas",
+    "person-archimedes",
+    "person-dedekind",
+    "person-hipparchus"
+   ],
+   "이미지": [
+    {
+     "파일": "assets/figures/eudoxus-triangles.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "높이가 같은 삼각형을 이어 붙인 두 줄. 윗줄은 밑변 1인 삼각형 셋으로 밑변의 합이 3이고, 아랫줄은 밑변 루트 2인 삼각형 둘로 합이 약 2.83이다. 밑변의 합이 긴 윗줄이 넓이도 크다."
+    },
+    {
+     "파일": "assets/figures/eudoxus-quarters.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "정사각형을 넷으로 나누어 한 칸을 칠하고, 남긴 한 칸을 다시 넷으로 나누어 한 칸을 칠하기를 되풀이한 그림. 칠한 칸은 전체의 4분의 1, 16분의 1, 64분의 1이고 모두 더하면 3분의 1이 된다."
+    },
+    {
+     "파일": "assets/figures/eudoxus-retrograde.svg",
+     "출처": "직접 제작",
+     "라이선스": "CC0",
+     "설명": "시간에 따라 행성이 별자리를 따라 간 각도를 그린 두 곡선. 축을 13도 기울인 목성은 올라가다 내려오는 구간이 두 번 있고, 축을 30도 기울인 화성은 느려질 뿐 내려오지 않는다. 두 곡선의 세로 눈금은 서로 다르다."
+    }
+   ],
+   "출처": [
+    {
+     "번호": 1,
+     "제목": "디오게네스 라에르티오스, 『유명한 철학자들의 생애』 8권(힉스 영역): 피레우스에서 오간 두 달, 이집트의 한 해 넉 달, 황소의 혀, 쉰세 해",
+     "URL": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII",
+     "유형": "1차"
+    },
+    {
+     "번호": 2,
+     "제목": "MacTutor, Eudoxus of Cnidus: 키지코스의 학교, 비례론과 데데킨트, 넓이와 부피의 증명, 사라진 책들, 천구와 관측",
+     "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/",
+     "유형": "2차"
+    },
+    {
+     "번호": 3,
+     "제목": "Wikipedia, Eudoxus of Cnidus: 두 벌의 생몰, 행성마다 네 개의 공, 밝기의 문제, 책 이름들",
+     "URL": "https://en.wikipedia.org/wiki/Eudoxus_of_Cnidus",
+     "유형": "2차"
+    },
+    {
+     "번호": 4,
+     "제목": "유클리드, 『원론』 5권 정의 5(조이스 판과 해설): 같은 비의 정의, 넓이의 비와 밑변의 비",
+     "URL": "http://aleph0.clarku.edu/~djoyce/java/elements/bookV/defV5.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 5,
+     "제목": "유클리드, 『원론』 6권 명제 1(조이스 판): 높이가 같은 삼각형의 넓이는 밑변에 비례한다",
+     "URL": "http://aleph0.clarku.edu/~djoyce/java/elements/bookVI/propVI1.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 6,
+     "제목": "유클리드, 『원론』 10권 명제 1(조이스 판과 해설): 절반보다 많이 덜어 내기를 되풀이하면",
+     "URL": "http://aleph0.clarku.edu/~djoyce/java/elements/bookX/propX1.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 7,
+     "제목": "유클리드, 『원론』 12권 명제 3(조이스 판): 각뿔을 두 각뿔과 두 각기둥으로 나누기",
+     "URL": "http://aleph0.clarku.edu/~djoyce/java/elements/bookXII/propXII3.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 8,
+     "제목": "유클리드, 『원론』 12권 명제 7(조이스 판): 삼각기둥을 같은 각뿔 셋으로 나누기",
+     "URL": "http://aleph0.clarku.edu/~djoyce/java/elements/bookXII/propXII7.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 9,
+     "제목": "Wikipedia, Concentric spheres: 공의 개수와 맡은 일, 8자 곡선이라는 심플리키오스의 전언",
+     "URL": "https://en.wikipedia.org/wiki/Concentric_spheres",
+     "유형": "2차"
+    },
+    {
+     "번호": 10,
+     "제목": "Wikipedia, Mars: 공전 주기 686.98일, 회합 주기 779.94일",
+     "URL": "https://en.wikipedia.org/wiki/Mars",
+     "유형": "2차"
+    },
+    {
+     "번호": 11,
+     "제목": "Wikipedia, Jupiter: 공전 주기 4332.59일, 회합 주기 398.88일",
+     "URL": "https://en.wikipedia.org/wiki/Jupiter",
+     "유형": "2차"
+    },
+    {
+     "번호": 12,
+     "제목": "아리스토텔레스, 『니코마코스 윤리학』 10권(로스 영역): 쾌락이 좋은 것이라는 에우독소스의 논증과 그의 인품",
+     "URL": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html",
+     "유형": "1차"
+    },
+    {
+     "번호": 13,
+     "제목": "Wikipedia, Kampyle of Eudoxus: 그의 이름이 붙은 곡선의 식",
+     "URL": "https://en.wikipedia.org/wiki/Kampyle_of_Eudoxus",
+     "유형": "2차"
+    },
+    {
+     "번호": 14,
+     "제목": "유클리드, 『원론』 12권 명제 5(조이스 판): 높이가 같은 삼각뿔의 부피는 밑넓이에 비례한다",
+     "URL": "http://aleph0.clarku.edu/~djoyce/java/elements/bookXII/propXII5.html",
+     "유형": "1차"
+    }
+   ],
+   "path": "notes/person-eudoxus/note.md",
+   "세기전체": [
+    -4
+   ],
+   "자수": 6866,
+   "시각화": 6
   },
   {
    "유형": "세기",
@@ -1874,6 +2161,9 @@
    "관련일화": [
     "episode-bernoulli-tomb"
    ],
+   "관련인물": [
+    "person-eudoxus"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/archimedes-sphere-cylinder.svg",
@@ -2010,6 +2300,9 @@
     "사망": -194,
     "출생지": "키레네"
    },
+   "관련인물": [
+    "person-archytas"
+   ],
    "이미지": [
     {
      "파일": "assets/figures/eratosthenes-carried-by-others.svg",
@@ -2768,7 +3061,8 @@
     "concept-trigonometry"
    ],
    "관련인물": [
-    "person-hypatia"
+    "person-hypatia",
+    "person-eudoxus"
    ],
    "이미지": [
     {
@@ -20185,7 +20479,8 @@
     "person-gauss",
     "person-riemann",
     "person-galois",
-    "person-noether"
+    "person-noether",
+    "person-eudoxus"
    ],
    "이미지": [
     {
@@ -23907,7 +24202,9 @@
    ],
    "-4": [
     "century-bc4",
-    "concept-conic-sections"
+    "concept-conic-sections",
+    "person-archytas",
+    "person-eudoxus"
    ],
    "-3": [
     "century-bc3",
@@ -24299,6 +24596,7 @@
     "person-choi-seok-jeong",
     "person-copernicus",
     "person-eratosthenes",
+    "person-eudoxus",
     "person-euler",
     "person-galileo",
     "person-gauss",
@@ -24481,6 +24779,7 @@
     "episode-descartes-fly",
     "person-apollonius",
     "person-archimedes",
+    "person-archytas",
     "person-barrow",
     "person-beltrami",
     "person-bhaskara-ii",
@@ -24489,6 +24788,7 @@
     "person-cavalieri",
     "person-descartes",
     "person-euclid",
+    "person-eudoxus",
     "person-galileo",
     "person-gauss",
     "person-halley",
@@ -24557,6 +24857,7 @@
     "concept-differential-equation-advanced",
     "episode-newton-apple",
     "person-archimedes",
+    "person-archytas",
     "person-cauchy",
     "person-dalembert",
     "person-euler",
@@ -24709,6 +25010,11 @@
    "원뿔곡선": [
     "person-apollonius"
    ],
+   "음악 이론": [
+    "person-archytas",
+    "person-nicomachus",
+    "person-pythagoras"
+   ],
    "원주율": [
     "person-aryabhata",
     "person-zhang-heng",
@@ -24822,10 +25128,6 @@
    "구면삼각법": [
     "person-menelaus"
    ],
-   "음악 이론": [
-    "person-nicomachus",
-    "person-pythagoras"
-   ],
    "좌표": [
     "person-oresme"
    ],
@@ -24881,6 +25183,7 @@
     "concept-ancient-computation",
     "concept-non-euclidean-geometry",
     "person-archimedes",
+    "person-archytas",
     "person-beltrami",
     "person-bhaskara-ii",
     "person-bolyai",
@@ -24888,6 +25191,7 @@
     "person-choi-seok-jeong",
     "person-eratosthenes",
     "person-euclid",
+    "person-eudoxus",
     "person-hong-jeong-ha",
     "person-hypatia",
     "person-lambert",
@@ -24904,6 +25208,7 @@
     "concept-analytic-geometry",
     "concept-non-euclidean-geometry",
     "concept-sets-propositions",
+    "person-archytas",
     "person-beltrami",
     "person-bolyai",
     "person-boole",
@@ -24911,6 +25216,7 @@
     "person-de-morgan",
     "person-descartes",
     "person-euclid",
+    "person-eudoxus",
     "person-galileo",
     "person-klein",
     "person-lambert",
@@ -24933,10 +25239,12 @@
     "concept-sequence-induction",
     "concept-trigonometry",
     "concept-trigonometry-advanced",
+    "person-archytas",
     "person-aryabhata",
     "person-beltrami",
     "person-bolyai",
     "person-de-morgan",
+    "person-eudoxus",
     "person-fibonacci",
     "person-galois",
     "person-germain",
@@ -24958,6 +25266,7 @@
     "concept-vector",
     "person-al-kashi",
     "person-apollonius",
+    "person-archytas",
     "person-beltrami",
     "person-bolyai",
     "person-copernicus",
@@ -25102,6 +25411,12 @@
    ],
    "수학Ⅰ": [
     "person-dirichlet"
+   ],
+   "미적분1": [
+    "person-eudoxus"
+   ],
+   "미적분2": [
+    "person-eudoxus"
    ]
   },
   "유형": {
@@ -25179,6 +25494,7 @@
     "person-al-tusi",
     "person-apollonius",
     "person-archimedes",
+    "person-archytas",
     "person-aryabhata",
     "person-barrow",
     "person-bayes",
@@ -25207,6 +25523,7 @@
     "person-dirichlet",
     "person-eratosthenes",
     "person-euclid",
+    "person-eudoxus",
     "person-euler",
     "person-fermat",
     "person-fibonacci",
@@ -25349,6 +25666,7 @@
     "person-al-tusi",
     "person-apollonius",
     "person-archimedes",
+    "person-archytas",
     "person-aryabhata",
     "person-barrow",
     "person-bayes",
@@ -25373,6 +25691,7 @@
     "person-dirichlet",
     "person-eratosthenes",
     "person-euclid",
+    "person-eudoxus",
     "person-euler",
     "person-fermat",
     "person-fibonacci",
@@ -26192,10 +26511,13 @@
    "소진법": [
     "century-bc3",
     "century-bc4",
-    "person-archimedes"
+    "person-archimedes",
+    "person-eudoxus"
    ],
    "기원전 4세기": [
-    "century-bc4"
+    "century-bc4",
+    "person-archytas",
+    "person-eudoxus"
    ],
    "아카데메이아": [
     "century-bc4"
@@ -26204,13 +26526,16 @@
     "century-bc4"
    ],
    "에우독소스": [
-    "century-bc4"
+    "century-bc4",
+    "person-eudoxus"
    ],
    "비례론": [
-    "century-bc4"
+    "century-bc4",
+    "person-eudoxus"
    ],
    "아르키타스": [
-    "century-bc4"
+    "century-bc4",
+    "person-archytas"
    ],
    "테아이테토스": [
     "century-bc4"
@@ -26925,6 +27250,7 @@
    ],
    "귀류법": [
     "concept-sets-propositions",
+    "person-eudoxus",
     "person-saccheri",
     "person-turing"
    ],
@@ -27200,6 +27526,35 @@
    ],
    "시라쿠사": [
     "person-archimedes"
+   ],
+   "타렌툼": [
+    "person-archytas"
+   ],
+   "피타고라스 학파": [
+    "person-archytas",
+    "person-pythagoras"
+   ],
+   "비례중항": [
+    "person-archytas"
+   ],
+   "조화평균": [
+    "person-archytas"
+   ],
+   "음계": [
+    "person-archytas"
+   ],
+   "테트라코드": [
+    "person-archytas"
+   ],
+   "두 배 정육면체": [
+    "person-archytas"
+   ],
+   "세제곱근": [
+    "person-archytas",
+    "person-pythagoras"
+   ],
+   "사고실험": [
+    "person-archytas"
    ],
    "아리아바티야": [
     "person-aryabhata"
@@ -27560,6 +27915,21 @@
    ],
    "기하학적대수": [
     "person-euclid"
+   ],
+   "크니도스": [
+    "person-eudoxus"
+   ],
+   "등비급수": [
+    "person-eudoxus"
+   ],
+   "각뿔": [
+    "person-eudoxus"
+   ],
+   "동심천구": [
+    "person-eudoxus"
+   ],
+   "역행": [
+    "person-eudoxus"
    ],
    "오일러항등식": [
     "person-euler"
@@ -28294,16 +28664,10 @@
    "피타고라스": [
     "person-pythagoras"
    ],
-   "피타고라스 학파": [
-    "person-pythagoras"
-   ],
    "음정": [
     "person-pythagoras"
    ],
    "비": [
-    "person-pythagoras"
-   ],
-   "세제곱근": [
     "person-pythagoras"
    ],
    "삼각수": [
@@ -28615,7 +28979,8 @@
    "person-archimedes": [
     "century-bc3",
     "concept-integration",
-    "episode-bernoulli-tomb"
+    "episode-bernoulli-tomb",
+    "person-eudoxus"
    ],
    "person-euclid": [
     "century-bc3",
@@ -28625,8 +28990,22 @@
     "person-saccheri",
     "person-thales"
    ],
+   "person-archytas": [
+    "century-bc4",
+    "person-eratosthenes",
+    "person-eudoxus",
+    "person-pythagoras"
+   ],
+   "person-eudoxus": [
+    "century-bc4",
+    "person-archimedes",
+    "person-archytas",
+    "person-dedekind",
+    "person-hipparchus"
+   ],
    "person-pythagoras": [
     "century-bc5",
+    "person-archytas",
     "person-nicomachus",
     "person-thales",
     "person-zhao-shuang"
@@ -28704,6 +29083,7 @@
     "episode-dedekind-nov24",
     "person-cantor",
     "person-dirichlet",
+    "person-eudoxus",
     "person-galois",
     "person-gauss",
     "person-noether",
@@ -29256,6 +29636,7 @@
    ],
    "person-hipparchus": [
     "concept-trigonometry",
+    "person-eudoxus",
     "person-hypatia"
    ],
    "person-pitiscus": [
@@ -29305,6 +29686,9 @@
     "person-diophantus",
     "person-hipparchus",
     "person-theon"
+   ],
+   "person-eratosthenes": [
+    "person-archytas"
    ],
    "person-turing": [
     "person-cantor",
@@ -30217,6 +30601,12 @@
     {
      "슬러그": "person-copernicus",
      "제목": "니콜라우스 코페르니쿠스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
      "유형": "인물",
      "경로": "본문"
     },
@@ -31285,6 +31675,12 @@
      "제목": "보나벤투라 카발리에리",
      "유형": "인물",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-germain",
@@ -33769,6 +34165,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-heine",
      "제목": "에두아르트 하이네",
      "유형": "인물",
@@ -35295,6 +35697,12 @@
      "경로": "관련인물"
     },
     {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-galois",
      "제목": "에바리스트 갈루아",
      "유형": "인물",
@@ -36577,6 +36985,12 @@
      "경로": "기여인물"
     },
     {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-halley",
      "제목": "에드먼드 핼리",
      "유형": "인물",
@@ -37051,6 +37465,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-archytas",
+     "제목": "아르키타스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
      "슬러그": "person-nicomachus",
      "제목": "게라사의 니코마코스",
      "유형": "인물",
@@ -37137,6 +37557,18 @@
      "제목": "이차곡선",
      "유형": "개념",
      "경로": "본문"
+    },
+    {
+     "슬러그": "person-archytas",
+     "제목": "아르키타스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
+     "유형": "인물",
+     "경로": "본문"
     }
    ],
    "concept-conic-sections": [
@@ -37201,6 +37633,70 @@
      "경로": "기여개념"
     }
    ],
+   "person-eudoxus": [
+    {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "century-bc5",
+     "제목": "기원전 5세기",
+     "유형": "세기",
+     "경로": "본문"
+    },
+    {
+     "슬러그": "person-archimedes",
+     "제목": "아르키메데스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-archytas",
+     "제목": "아르키타스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-dedekind",
+     "제목": "리하르트 데데킨트",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-hipparchus",
+     "제목": "히파르코스",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
+   "person-archytas": [
+    {
+     "슬러그": "century-bc4",
+     "제목": "기원전 4세기",
+     "유형": "세기",
+     "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-eratosthenes",
+     "제목": "키레네의 에라토스테네스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-eudoxus",
+     "제목": "에우독소스",
+     "유형": "인물",
+     "경로": "관련인물"
+    },
+    {
+     "슬러그": "person-pythagoras",
+     "제목": "피타고라스",
+     "유형": "인물",
+     "경로": "관련인물"
+    }
+   ],
    "person-oresme": [
     {
      "슬러그": "century-bc4",
@@ -37247,6 +37743,12 @@
      "경로": "본문"
     },
     {
+     "슬러그": "person-archytas",
+     "제목": "아르키타스",
+     "유형": "인물",
+     "경로": "본문"
+    },
+    {
      "슬러그": "person-pythagoras",
      "제목": "피타고라스",
      "유형": "인물",
@@ -37259,6 +37761,12 @@
      "제목": "기원전 5세기",
      "유형": "세기",
      "경로": "기여인물"
+    },
+    {
+     "슬러그": "person-archytas",
+     "제목": "아르키타스",
+     "유형": "인물",
+     "경로": "관련인물"
     },
     {
      "슬러그": "person-nicomachus",
@@ -39644,7 +40152,6 @@
   "서기전 4세기": "century-bc4",
   "세기_기원전4세기": "century-bc4",
   "아카데메이아의 세기": "century-bc4",
-  "에우독소스": "century-bc4",
   "century-bc5": "century-bc5",
   "기원전 5세기": "century-bc5",
   "기원전5세기": "century-bc5",
@@ -40125,6 +40632,12 @@
   "아르키메데스": "person-archimedes",
   "아르키메데스의 원리": "person-archimedes",
   "인물_아르키메데스": "person-archimedes",
+  "Archytas": "person-archytas",
+  "Archytas of Tarentum": "person-archytas",
+  "person-archytas": "person-archytas",
+  "아르키타스": "person-archytas",
+  "인물_아르키타스": "person-archytas",
+  "타렌툼의 아르키타스": "person-archytas",
   "Aryabhata": "person-aryabhata",
   "Aryabhata I": "person-aryabhata",
   "Aryabhata the Elder": "person-aryabhata",
@@ -40363,6 +40876,12 @@
   "유클리드": "person-euclid",
   "유클리드의 원론": "person-euclid",
   "인물_유클리드": "person-euclid",
+  "Eudoxus": "person-eudoxus",
+  "Eudoxus of Cnidus": "person-eudoxus",
+  "person-eudoxus": "person-eudoxus",
+  "에우독소스": "person-eudoxus",
+  "인물_에우독소스": "person-eudoxus",
+  "크니도스의 에우독소스": "person-eudoxus",
   "Leonhard Euler": "person-euler",
   "person-euler": "person-euler",
   "레온하르트 오일러": "person-euler",

@@ -20,6 +20,7 @@
 기여개념: [concept-integration]
 관련일화: [episode-bernoulli-tomb]
 
+관련인물: [person-eudoxus]
 이미지:
   - 파일: assets/figures/archimedes-sphere-cylinder.svg
     설명: 원기둥에 꼭 맞게 들어간 구 — 부피는 원기둥의 3분의 2, 겉넓이도 밑면을 포함한 원기둥 겉넓이의 3분의 2
