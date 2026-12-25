@@ -30,7 +30,9 @@
   "#n=pigeonhole-principle": "[2026-11-26] 비둘기집 원리 — 이해편.md",
   "#n=hofstadters-law": "[2026-11-24] 호프스태터의 법칙 — 이해편.md",
   "#n=pareto-principle": "[2026-12-10] 파레토 원리 — 이해편.md",
-  "#n=coastline-paradox": "[2026-12-17] 해안선 역설 — 이해편.md"
+  "#n=coastline-paradox": "[2026-12-17] 해안선 역설 — 이해편.md",
+  "#n=postels-law": "[2026-12-24] 포스텔의 법칙 — 이해편.md",
+  "#n=series-reliability": "[2026-12-22] 연쇄 확률 — 이해편.md"
  },
  "guides": {
   "#g=openrouter-api-start": "20260808_OpenRouter_API로_AI_활용하기_—_키_하나로_GPT·클로드·제미나이_다_쓰기.md",
