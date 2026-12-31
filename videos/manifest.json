@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-31",
  "categories": [
   {
    "key": "knowledge",
@@ -27,6 +27,31 @@
   }
  ],
  "videos": [
+  {
+   "id": "WJ3XiCHrQZ8",
+   "title": "내 컴퓨터도 고쳐주는 Aside 숨은 기능 5가지 | 어사이드 Computer Use",
+   "channel": "시리얼 Sireal",
+   "published": "2026-12-11",
+   "added": "2026-12-31",
+   "duration": 960,
+   "cat": "agent",
+   "tags": [
+    "Aside",
+    "어사이드",
+    "AI브라우저",
+    "Ask Aside",
+    "PDF 주석",
+    "Computer Use",
+    "Karabiner",
+    "인프런 MCP",
+    "MCP 연결",
+    "Lasso",
+    "ELI5",
+    "이미지 검색"
+   ],
+   "one": "시리얼은 Aside에서 잘 알려지지 않은 기능 다섯 가지를 직접 써 보며 소개하는데, 탭마다 별도 Ask Aside 채팅을 둘지 모든 탭에서 같은 채팅을 쓸지 고르는 설정, PDF를 Aside에서 열어 형광펜·텍스트·서명 주석을 달고 변경 사항 포함으로 저장하는 기능, Computer Use로 Karabiner를 점검해 Delete 키가 두 번 눌리는 문제를 해결한 사례, 인프런 MCP를 Aside에 연결해 강의를 검색·복습하는 방법, 그리고 Lasso로 텍스트 번역·ELI5 액션을 쓰고 화면에 원을 그려 코드 복사와 이미지 검색을 하는 순서까지 차례로 보여 준다.",
+   "path": "notes/WJ3XiCHrQZ8.md"
+  },
   {
    "id": "gQglLQirrDI",
    "title": "클로드 세션 5개 이상 돌린다면? 클로드 듀엣 일주일만 써 보세요",
