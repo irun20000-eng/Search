@@ -1,6 +1,29 @@
 {
- "count": 33,
+ "count": 34,
  "notes": [
+  {
+   "slug": "ramsey-party-problem",
+   "title": "램지의 파티 문제(Theorem on friends and strangers) — 이해편(입문·딥)",
+   "date": "2026-12-31",
+   "depth": "deep",
+   "level": "이해편(입문·딥)",
+   "tags": [
+    "수학",
+    "조합론",
+    "램지이론",
+    "램지수",
+    "비둘기집원리",
+    "그래프이론",
+    "존재증명",
+    "에르되시",
+    "발견노트",
+    "이해편"
+   ],
+   "cardnews": "발견 노트 12편 · 여섯 명이면 반드시 셋이 걸린다",
+   "chars": 8704,
+   "pic": "ramsey-party-problem.png",
+   "path": "concept/notes/ramsey-party-problem.md"
+  },
   {
    "slug": "postels-law",
    "title": "포스텔의 법칙(Postel's Law) — 이해편(입문·딥)",
